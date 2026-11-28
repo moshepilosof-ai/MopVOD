@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-11736/",
    "series_id": "11736",
-   "updated": "2026-11-21 21:13",
+   "updated": "2026-11-28 22:27",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "חדשות שבת | 28.11.26",
+       "logo": "https://www.kan.org.il/media/3fujijvv/חדשות-השבת.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270054/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-28",
+       "plot": "מהדורת החדשות המרכזית של כאן 11 בשבת. כותרות סוף השבוע וכתבות המגזין עם הנושאים שנוגעים לכולנו.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-11736/1124145/",
+       "id": "1124145"
+      },
       {
        "name": "חדשות השבת | 21.11.26",
        "logo": "https://www.kan.org.il/media/0hhfu54n/חדשות-השבת-2111.jpg",
