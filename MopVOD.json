@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-11-28 00:03",
+ "updated": "2026-11-28 12:30",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-11-27 10:34",
+   "updated": "2026-11-28 09:47",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-11-27 10:34",
+   "updated": "2026-11-28 09:47",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -4363,7 +4363,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 7,
    "seasons": 1,
-   "updated": "2026-11-27 10:12",
+   "updated": "2026-11-28 09:30",
    "newest": null,
    "oldest": null
   },
@@ -4372,7 +4372,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-11-27 10:34",
+   "updated": "2026-11-28 09:47",
    "newest": null,
    "oldest": null
   },
