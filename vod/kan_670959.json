@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/archive1/vod/p-670959/",
    "series_id": "670959",
-   "updated": "2026-10-28 13:26",
+   "updated": "2026-11-29 12:41",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
+      {
+       "name": "שום פלפל ושמן זית | פרק 16 - 19.05.2004",
+       "logo": "https://www.kan.org.il/media/5brpbi50/bb05318713.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2268940/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-25",
+       "plot": "ז'אק כהן מתארח אצל חיים במטבח למפגש מתובל בטעמי ילדות ובסיפורים מבית אבא בירושלים",
+       "page": "https://www.kan.org.il/content/archive1/vod/p-670959/s1/1123273/",
+       "id": "1123273",
+       "season": 1
+      },
       {
        "name": "שום פלפל ושמן זית | פרק 15 - 08.05.2008",
        "logo": "https://www.kan.org.il/media/fp2okqz3/שום-פלפל-טוביה-צפיר.jpg",
