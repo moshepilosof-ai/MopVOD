@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-11-28 22:32",
+   "updated": "2026-11-29 22:34",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "כש-10 אנשים מתחרים על דירה אחת: מה יעצור את הזינוק במחירי השכירות?",
+       "logo": "https://www.kan.org.il/media/qrdbymun/כתבה-4-אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270223/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-29",
+       "plot": "כשעשרה אנשים רוצים בית אחד - אין שום דבר שעוצר את בעלי הדירות מהעלאת מחירים. איך הקיפאון במכירת הנדל\"ן הוביל להצפה של שוק השכירות, ולמה ההתייקרות יכולה לזנק לשיא נוסף?",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1124574/",
+       "id": "1124574",
+       "season": 2
+      },
       {
        "name": "איך כבשו הכיסונים את הלב והחך של הישראלים?",
        "logo": "https://www.kan.org.il/media/jwblmzmv/כיסונים-אתר.png",
