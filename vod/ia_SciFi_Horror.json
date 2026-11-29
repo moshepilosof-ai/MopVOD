@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-11-28 09:47",
+   "updated": "2026-11-29 09:52",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3402,17 +3402,6 @@
        "resolve": "archive"
       },
       {
-       "name": "All The Colors Of The Dark 1972",
-       "logo": "https://archive.org/services/img/all-the-colors-of-the-dark-1972_202405",
-       "url": "https://archive.org/details/all-the-colors-of-the-dark-1972_202405",
-       "date": "1972-01-01",
-       "plot": "A woman recovering from a car accident in which she lost her unborn child finds herself pursued by a coven of devil worshipers after taking part in a ritual.",
-       "page": "https://archive.org/details/all-the-colors-of-the-dark-1972_202405",
-       "id": "all-the-colors-of-the-dark-1972_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Amuck 1972",
        "logo": "https://archive.org/services/img/amuck-1972",
        "url": "https://archive.org/details/amuck-1972",
@@ -3420,6 +3409,17 @@
        "plot": "The secretary of a writer and his wife investigates the disappearance of her lover and finds herself the target of the couple's erotic desires and a murder plot.",
        "page": "https://archive.org/details/amuck-1972",
        "id": "amuck-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "All The Colors Of The Dark 1972",
+       "logo": "https://archive.org/services/img/all-the-colors-of-the-dark-1972_202405",
+       "url": "https://archive.org/details/all-the-colors-of-the-dark-1972_202405",
+       "date": "1972-01-01",
+       "plot": "A woman recovering from a car accident in which she lost her unborn child finds herself pursued by a coven of devil worshipers after taking part in a ritual.",
+       "page": "https://archive.org/details/all-the-colors-of-the-dark-1972_202405",
+       "id": "all-the-colors-of-the-dark-1972_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -3523,17 +3523,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Death Line 1972",
-       "logo": "https://archive.org/services/img/death-line-1972",
-       "url": "https://archive.org/details/death-line-1972",
-       "date": "1972-01-01",
-       "plot": "When a government official disappears in the London underground tunnels, and several reports of missing people in the same location, Scotland Yard start to take the matter seriously, along with a couple who stumble into a victim by accident.",
-       "page": "https://archive.org/details/death-line-1972",
-       "id": "death-line-1972",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Tower Of Evil 1972",
        "logo": "https://archive.org/services/img/tower-of-evil-1972",
        "url": "https://archive.org/details/tower-of-evil-1972",
@@ -3541,6 +3530,17 @@
        "plot": "An archeologist searching for ancient treasure accompanies police to a remote island where a series of murders took place only to discover a deranged killer still resides there.",
        "page": "https://archive.org/details/tower-of-evil-1972",
        "id": "tower-of-evil-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Death Line 1972",
+       "logo": "https://archive.org/services/img/death-line-1972",
+       "url": "https://archive.org/details/death-line-1972",
+       "date": "1972-01-01",
+       "plot": "When a government official disappears in the London underground tunnels, and several reports of missing people in the same location, Scotland Yard start to take the matter seriously, along with a couple who stumble into a victim by accident.",
+       "page": "https://archive.org/details/death-line-1972",
+       "id": "death-line-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -3765,17 +3765,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Countess Dracula 1971",
-       "logo": "https://archive.org/services/img/countess-dracula-1971_20240614",
-       "url": "https://archive.org/details/countess-dracula-1971_20240614",
-       "date": "1971-01-01",
-       "plot": "In 17th-century Hungary, a sinister elderly widow Countess Elisabeth Nádasdy maintains her misleading youthful appearance by bathing in the blood of virgins regularly supplied to her by faithful servant.",
-       "page": "https://archive.org/details/countess-dracula-1971_20240614",
-       "id": "countess-dracula-1971_20240614",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Devil's Nightmare, The 1971",
        "logo": "https://archive.org/services/img/devils-nightmare-the-1971",
        "url": "https://archive.org/details/devils-nightmare-the-1971",
@@ -3783,6 +3772,17 @@
        "plot": "Variation on the Exorcist craze of the 70's. The owner of a castles ancestors made a deal with the devil and now every generation produces a succubus. Erika Blanc plays the latest incarnation though her victims succumb more to the seven deadly sins. Dubbed English",
        "page": "https://archive.org/details/devils-nightmare-the-1971",
        "id": "devils-nightmare-the-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Countess Dracula 1971",
+       "logo": "https://archive.org/services/img/countess-dracula-1971_20240614",
+       "url": "https://archive.org/details/countess-dracula-1971_20240614",
+       "date": "1971-01-01",
+       "plot": "In 17th-century Hungary, a sinister elderly widow Countess Elisabeth Nádasdy maintains her misleading youthful appearance by bathing in the blood of virgins regularly supplied to her by faithful servant.",
+       "page": "https://archive.org/details/countess-dracula-1971_20240614",
+       "id": "countess-dracula-1971_20240614",
        "duration": null,
        "resolve": "archive"
       },
@@ -3864,17 +3864,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Butcher Of Binbrook 1971",
-       "logo": "https://archive.org/services/img/the-butcher-of-binbrook-1971",
-       "url": "https://archive.org/details/the-butcher-of-binbrook-1971",
-       "date": "1971-01-01",
-       "plot": "On his return to his crumbling families castle, a young man discovers the gruesome results of his brother's unholy experiments.",
-       "page": "https://archive.org/details/the-butcher-of-binbrook-1971",
-       "id": "the-butcher-of-binbrook-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Crucible Of Terror 1971",
        "logo": "https://archive.org/services/img/crucible-of-terror-1971_202509",
        "url": "https://archive.org/details/crucible-of-terror-1971_202509",
@@ -3882,6 +3871,17 @@
        "plot": "An obsessed sculptor kills a young woman to make a perfect bronze sculpture of her. Years later at his secluded home a number of people become trapped in a web of revenge, murder and horror.",
        "page": "https://archive.org/details/crucible-of-terror-1971_202509",
        "id": "crucible-of-terror-1971_202509",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Butcher Of Binbrook 1971",
+       "logo": "https://archive.org/services/img/the-butcher-of-binbrook-1971",
+       "url": "https://archive.org/details/the-butcher-of-binbrook-1971",
+       "date": "1971-01-01",
+       "plot": "On his return to his crumbling families castle, a young man discovers the gruesome results of his brother's unholy experiments.",
+       "page": "https://archive.org/details/the-butcher-of-binbrook-1971",
+       "id": "the-butcher-of-binbrook-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -4221,17 +4221,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Night of the Living Dead",
-       "logo": "https://archive.org/services/img/notld_201610",
-       "url": "https://archive.org/details/notld_201610",
-       "date": "1968-01-01",
-       "plot": "Title: Night of the Living Dead Summary: A ragtag group of Pennsylvanians barricade themselves in an old farmhouse to remain safe from a bloodthirsty, flesh-eating breed of monsters who are ravaging the East Coast of the United States. Directed by: George A. Romero Actors: Production Company: Image Ten Release Date: 4 October 1968 (USA) Aspect Ratio: 1.37 : 1 Barbra and Johnny visit their father's grave in a remote cemetery when they are suddenly set upon by zombies. Barbra manages to get away and takes refuge in what seems to be an abandoned farm house. She is soon joined by Ben who stopped a",
-       "page": "https://archive.org/details/notld_201610",
-       "id": "notld_201610",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dracula Has Risen From The Grave 1968",
        "logo": "https://archive.org/services/img/dracula-has-risen-from-the-grave-1968_202406",
        "url": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
@@ -4239,6 +4228,17 @@
        "plot": "While exorcising Draculas castle a priest unknowingly brings the Count back from the dead. Once awakened, Dracula forces the priest to assist him and seeks out the Monsignor's beautiful daughter as his next victim.",
        "page": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
        "id": "dracula-has-risen-from-the-grave-1968_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Night of the Living Dead",
+       "logo": "https://archive.org/services/img/notld_201610",
+       "url": "https://archive.org/details/notld_201610",
+       "date": "1968-01-01",
+       "plot": "Title: Night of the Living Dead Summary: A ragtag group of Pennsylvanians barricade themselves in an old farmhouse to remain safe from a bloodthirsty, flesh-eating breed of monsters who are ravaging the East Coast of the United States. Directed by: George A. Romero Actors: Production Company: Image Ten Release Date: 4 October 1968 (USA) Aspect Ratio: 1.37 : 1 Barbra and Johnny visit their father's grave in a remote cemetery when they are suddenly set upon by zombies. Barbra manages to get away and takes refuge in what seems to be an abandoned farm house. She is soon joined by Ben who stopped a",
+       "page": "https://archive.org/details/notld_201610",
+       "id": "notld_201610",
        "duration": null,
        "resolve": "archive"
       },
@@ -5068,17 +5068,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Diary Of A Madman (1963)",
-       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
-       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "date": "1963-01-01",
-       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
-       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "id": "diary.-of.-a.-madman.-1963",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Twice Told Tales (1963)",
        "logo": "https://archive.org/services/img/twice-told-tales-1963",
        "url": "https://archive.org/details/twice-told-tales-1963",
@@ -5108,6 +5097,17 @@
        "plot": "Title: The Ghost Summary: A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the dead to haunt them. Directed by: Riccardo Freda Actors: Barbara Steele, Peter Baldwin, Elio Jotta Production Company: Panda Societa per L'Industria Cinematografica Release Date: 30 March 1963 (Italy) Aspect Ratio: 1.85 : 1 A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the d",
        "page": "https://archive.org/details/tg63998",
        "id": "tg63998",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Diary Of A Madman (1963)",
+       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
+       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "date": "1963-01-01",
+       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
+       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "id": "diary.-of.-a.-madman.-1963",
        "duration": null,
        "resolve": "archive"
       },
@@ -5673,6 +5673,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Tell-Tale Heart",
        "logo": "https://archive.org/services/img/ttth77844109",
        "url": "https://archive.org/details/ttth77844109",
@@ -5702,17 +5713,6 @@
        "plot": "Película sobre brujería con la presencia del siempre inquietante Christopher Lee, que dos años antes se había estrenado como el nuevo Conde Drácula. La película (que en su origen iba a ser una serie de televisión protagonizada por Boris Karloff) se llamó inicialmente City of the Dead , pero no sería estrenada hasta 1963 bajo el título de Horror Hotel .",
        "page": "https://archive.org/details/ElHotelDelTerror1960Espanol",
        "id": "ElHotelDelTerror1960Espanol",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
-       "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -9030,17 +9030,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
-       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
-       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "date": null,
-       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
-       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "id": "eyes-without-a-face-1960-restored-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Ghoul - better copy",
        "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
        "url": "https://archive.org/details/TheGhoul-BetterCopy",
@@ -9049,6 +9038,17 @@
        "page": "https://archive.org/details/TheGhoul-BetterCopy",
        "id": "TheGhoul-BetterCopy",
        "duration": "1:20:12",
+       "resolve": "archive"
+      },
+      {
+       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
+       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
+       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "date": null,
+       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
+       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "id": "eyes-without-a-face-1960-restored-720p-hd",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9228,6 +9228,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Carnival of Souls ( iPod Video Version )",
+       "logo": "https://archive.org/services/img/carnival_of_souls",
+       "url": "https://archive.org/details/carnival_of_souls",
+       "date": null,
+       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
+       "page": "https://archive.org/details/carnival_of_souls",
+       "id": "carnival_of_souls",
+       "duration": "01:22:59",
+       "resolve": "archive"
+      },
+      {
        "name": "The Vampire Bat (1933)",
        "logo": "https://archive.org/services/img/TheVampireBat1933_68",
        "url": "https://archive.org/details/TheVampireBat1933_68",
@@ -9404,14 +9415,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Carnival of Souls ( iPod Video Version )",
-       "logo": "https://archive.org/services/img/carnival_of_souls",
-       "url": "https://archive.org/details/carnival_of_souls",
+       "name": "Creature from the Haunted Sea",
+       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
+       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
        "date": null,
-       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
-       "page": "https://archive.org/details/carnival_of_souls",
-       "id": "carnival_of_souls",
-       "duration": "01:22:59",
+       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
+       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
+       "id": "creaturefromthehauntedsea_1961",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9423,17 +9434,6 @@
        "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "duration": "3:36:58",
-       "resolve": "archive"
-      },
-      {
-       "name": "Creature from the Haunted Sea",
-       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
-       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "date": null,
-       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
-       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "id": "creaturefromthehauntedsea_1961",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9778,17 +9778,6 @@
        "resolve": "archive"
       },
       {
-       "name": "City of the Dead (Horror Hotel)",
-       "logo": "https://archive.org/services/img/HorrorHotel",
-       "url": "https://archive.org/details/HorrorHotel",
-       "date": null,
-       "plot": "This film has fallen into the Public Domain.",
-       "page": "https://archive.org/details/HorrorHotel",
-       "id": "HorrorHotel",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Deadtime Stories",
        "logo": "https://archive.org/services/img/deadtime-stories-1986",
        "url": "https://archive.org/details/deadtime-stories-1986",
@@ -9796,6 +9785,17 @@
        "plot": "A babysitting uncle tells his charges three horror stories - about a killer witch, Little Red Riding Hood and a werewolf, and \"Goldi Lox\" and the three bears.",
        "page": "https://archive.org/details/deadtime-stories-1986",
        "id": "deadtime-stories-1986",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "City of the Dead (Horror Hotel)",
+       "logo": "https://archive.org/services/img/HorrorHotel",
+       "url": "https://archive.org/details/HorrorHotel",
+       "date": null,
+       "plot": "This film has fallen into the Public Domain.",
+       "page": "https://archive.org/details/HorrorHotel",
+       "id": "HorrorHotel",
        "duration": null,
        "resolve": "archive"
       },
@@ -10196,6 +10196,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Naked You Die 1968",
+       "logo": "https://archive.org/services/img/naked-you-die-1968",
+       "url": "https://archive.org/details/naked-you-die-1968",
+       "date": null,
+       "plot": "After a mysterious trunk arrives at a prestigious girls boarding school, its staff and students are targeted by a shadowy killer.",
+       "page": "https://archive.org/details/naked-you-die-1968",
+       "id": "naked-you-die-1968",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Shocker Internet Drive In Week 133: \"Sensational Santo\" Double Feature",
        "logo": "https://archive.org/services/img/week-133",
        "url": "https://archive.org/details/week-133",
@@ -10240,17 +10251,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Naked You Die 1968",
-       "logo": "https://archive.org/services/img/naked-you-die-1968",
-       "url": "https://archive.org/details/naked-you-die-1968",
-       "date": null,
-       "plot": "After a mysterious trunk arrives at a prestigious girls boarding school, its staff and students are targeted by a shadowy killer.",
-       "page": "https://archive.org/details/naked-you-die-1968",
-       "id": "naked-you-die-1968",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Night Of The Devils 1972",
        "logo": "https://archive.org/services/img/night-of-the-devils-1972",
        "url": "https://archive.org/details/night-of-the-devils-1972",
@@ -10273,17 +10273,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
-       "logo": "https://archive.org/services/img/Week99",
-       "url": "https://archive.org/details/Week99",
-       "date": null,
-       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
-       "page": "https://archive.org/details/Week99",
-       "id": "Week99",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Crucible Of Terror 1971",
        "logo": "https://archive.org/services/img/crucible-of-terror-1971",
        "url": "https://archive.org/details/crucible-of-terror-1971",
@@ -10291,6 +10280,17 @@
        "plot": "A deranged sculptor who creates particularly lifelike bronze sculptures edges to the brink of artistic success when the art market latches onto one of his masterpieces. No one realises that he is a maniac who uses real women as moulds for his sculptures, but lurking inside his latest work is a live model hell-bent on avenging her submersion in liquid bronze.",
        "page": "https://archive.org/details/crucible-of-terror-1971",
        "id": "crucible-of-terror-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
+       "logo": "https://archive.org/services/img/Week99",
+       "url": "https://archive.org/details/Week99",
+       "date": null,
+       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
+       "page": "https://archive.org/details/Week99",
+       "id": "Week99",
        "duration": null,
        "resolve": "archive"
       },
@@ -10350,17 +10350,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Now The Screaming Starts",
-       "logo": "https://archive.org/services/img/amicus-and-now-the-screaming-starts",
-       "url": "https://archive.org/details/amicus-and-now-the-screaming-starts",
-       "date": null,
-       "plot": "England 1795: the young Catherine just married Charles Fengriffen and moves into his castle. She becomes victim of an old curse that lays on the family. On her wedding night she's raped by a ghost and gets pregnant.",
-       "page": "https://archive.org/details/amicus-and-now-the-screaming-starts",
-       "id": "amicus-and-now-the-screaming-starts",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Drive In Massacre (1976) Horror",
        "logo": "https://archive.org/services/img/drive-in-massacre-1976-horror-mystery-full-length-movie",
        "url": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
@@ -10368,6 +10357,17 @@
        "plot": "Two police detectives try to catch a serial killer who is stalking a rural California drive-in theater, randomly killing people with a sword.",
        "page": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
        "id": "drive-in-massacre-1976-horror-mystery-full-length-movie",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Now The Screaming Starts",
+       "logo": "https://archive.org/services/img/amicus-and-now-the-screaming-starts",
+       "url": "https://archive.org/details/amicus-and-now-the-screaming-starts",
+       "date": null,
+       "plot": "England 1795: the young Catherine just married Charles Fengriffen and moves into his castle. She becomes victim of an old curse that lays on the family. On her wedding night she's raped by a ghost and gets pregnant.",
+       "page": "https://archive.org/details/amicus-and-now-the-screaming-starts",
+       "id": "amicus-and-now-the-screaming-starts",
        "duration": null,
        "resolve": "archive"
       },
@@ -10449,6 +10449,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Doctor Of Doom (1963)",
+       "logo": "https://archive.org/services/img/doctor-of-doom-1963-full-movie",
+       "url": "https://archive.org/details/doctor-of-doom-1963-full-movie",
+       "date": null,
+       "plot": "Through blood-spattered annals of the Dark Ages walk the undead.",
+       "page": "https://archive.org/details/doctor-of-doom-1963-full-movie",
+       "id": "doctor-of-doom-1963-full-movie",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Curse Of The Doll People",
        "logo": "https://archive.org/services/img/the-curse-of-the-doll-people",
        "url": "https://archive.org/details/the-curse-of-the-doll-people",
@@ -10467,17 +10478,6 @@
        "plot": "A tribal priest returns from the dead to take his revenge on non-believers.",
        "page": "https://archive.org/details/lord-shango-1975",
        "id": "lord-shango-1975",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Doctor Of Doom (1963)",
-       "logo": "https://archive.org/services/img/doctor-of-doom-1963-full-movie",
-       "url": "https://archive.org/details/doctor-of-doom-1963-full-movie",
-       "date": null,
-       "plot": "Through blood-spattered annals of the Dark Ages walk the undead.",
-       "page": "https://archive.org/details/doctor-of-doom-1963-full-movie",
-       "id": "doctor-of-doom-1963-full-movie",
        "duration": null,
        "resolve": "archive"
       },
