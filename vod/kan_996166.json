@@ -6,11 +6,31 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/dig/digital/p-996166/",
    "series_id": "996166",
-   "updated": "2026-11-25 13:26",
+   "updated": "2026-12-01 06:07",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
+      {
+       "name": "נהגת מלווה | אנאל",
+       "logo": "https://www.kan.org.il/media/ozbo1mj2/2270636_1796079464027.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270636/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-01",
+       "plot": "",
+       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1125006/",
+       "id": "1125006",
+       "season": 1
+      },
+      {
+       "name": "אובססיביים | הכירו את ליעד הנינג'ה",
+       "logo": "https://www.kan.org.il/media/j34d5d3s/2268642_1796079126487.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2268642/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-01",
+       "plot": "",
+       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1125005/",
+       "id": "1125005",
+       "season": 1
+      },
       {
        "name": "ריי נכנסה להיריון בתיכון",
        "logo": "https://www.kan.org.il/media/2dveqp0d/2268182_1795599997217.jpg",
@@ -469,26 +489,6 @@
        "plot": "",
        "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1088616/",
        "id": "1088616",
-       "season": 1
-      },
-      {
-       "name": "מ-1 עד 10, כמה אתם מדברים עם חברים שלכם על סקס?",
-       "logo": "https://www.kan.org.il/media/mivkxrzt/dp_fomo_3846_sihot_talk-with-friends-copy_02.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2234611/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-08-11",
-       "plot": "",
-       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1087937/",
-       "id": "1087937",
-       "season": 1
-      },
-      {
-       "name": "איך מתמודדים עם שינויים שהגוף עובר?",
-       "logo": "https://www.kan.org.il/media/mz2f4xtx/2234382_1786368806192.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2234382/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-08-10",
-       "plot": "",
-       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1087659/",
-       "id": "1087659",
        "season": 1
       }
      ]

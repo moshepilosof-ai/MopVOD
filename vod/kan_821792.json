@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-821792/",
    "series_id": "821792",
-   "updated": "2026-11-29 22:23",
+   "updated": "2026-12-01 06:09",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "גליק ותמר | 30.11.2026",
+       "logo": "https://www.kan.org.il/media/5cfmlzpc/גליק-ותמר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270629/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-30",
+       "plot": "מגזין אקטואליה יומי. יפעת גליק וקרן רפאלי עם כותרות החדשות, ראיונות עומק, אנשי השעה, והרגעים האנושיים שמרכיבים את המציאות הישראלית.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-821792/1124847/",
+       "id": "1124847"
+      },
       {
        "name": "יפעת גליק ואנה פינס | 29.11.26",
        "logo": "https://www.kan.org.il/media/nqcbagu5/גליק-ותמר.png",
