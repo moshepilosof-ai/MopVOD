@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-1075348/",
    "series_id": "1075348",
-   "updated": "2026-11-29 22:26",
+   "updated": "2026-12-02 07:21",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
+      {
+       "name": "הכוורת | פרק 56",
+       "logo": "https://www.kan.org.il/media/dikbcc5n/לאתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2266440/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-17",
+       "plot": "סטודנט לרפואה, גימלאית, ומנהל מחלקת מחקר עם מוחות מבריקים מגייסים את כל הידע שלהם, וגם לא מעט אסטרטגיה, כדי לפצח את הכוורת. רק אחד מהם יכול לנצח את הכוורת ולחזור עם כסף הביתה. שעשועון טריוויה בהנחיית שלמור שטרוזמן",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1120409/",
+       "id": "1120409",
+       "season": 1
+      },
       {
        "name": "הכוורת | פרק 55",
        "logo": "https://www.kan.org.il/media/ml1kmaqt/artboard-1.jpg",
@@ -499,16 +509,6 @@
        "plot": "שלושה מתמודדים, שלושה סיבובים וכוורת אחת. מי יצליח לעקוץ את הכוורת? משחק טריוויה לכל המשפחה בהנחיית שלמור שטרוזמן\nהערב בכוורת שלושה מתמודדים ינסו לפצח את הכוורת. הם יצליחו או ייעקצו?",
        "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1079487/",
        "id": "1079487",
-       "season": 1
-      },
-      {
-       "name": "הכוורת | פרק 6",
-       "logo": "https://www.kan.org.il/media/exkbzaim/לאתר.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2227535/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-07-20",
-       "plot": "מומחית למוסיקה, במאית שהיא גם זמרת וחובב ג'אגלינג ינסו לפצח את הכוורת",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1079036/",
-       "id": "1079036",
        "season": 1
       }
      ]
