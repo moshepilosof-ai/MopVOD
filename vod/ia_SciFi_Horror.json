@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-01 18:30",
+   "updated": "2026-12-02 23:42",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -4018,6 +4018,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Scream And Scream Again 1970",
+       "logo": "https://archive.org/services/img/scream-and-scream-again-1970_202511",
+       "url": "https://archive.org/details/scream-and-scream-again-1970_202511",
+       "date": "1970-01-01",
+       "plot": "A serial killer in London claims his victims, including several young women, and drains them for blood. The police follow the leads and reach a house owned by a deranged scientist.",
+       "page": "https://archive.org/details/scream-and-scream-again-1970_202511",
+       "id": "scream-and-scream-again-1970_202511",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "吸血鬼の人形 The Vampire Doll 1970",
        "logo": "https://archive.org/services/img/the-vampire-doll-1970_202507",
        "url": "https://archive.org/details/the-vampire-doll-1970_202507",
@@ -4036,17 +4047,6 @@
        "plot": "A woman and her niece, heirs to a large family manor soon discover their new home is a breeding ground for the supernatural.",
        "page": "https://archive.org/details/the-house-that-would-not-die-1970",
        "id": "the-house-that-would-not-die-1970",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Scream And Scream Again 1970",
-       "logo": "https://archive.org/services/img/scream-and-scream-again-1970_202511",
-       "url": "https://archive.org/details/scream-and-scream-again-1970_202511",
-       "date": "1970-01-01",
-       "plot": "A serial killer in London claims his victims, including several young women, and drains them for blood. The police follow the leads and reach a house owned by a deranged scientist.",
-       "page": "https://archive.org/details/scream-and-scream-again-1970_202511",
-       "id": "scream-and-scream-again-1970_202511",
        "duration": null,
        "resolve": "archive"
       }
@@ -4463,6 +4463,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Dracula Prince Of Darkness 1966",
+       "logo": "https://archive.org/services/img/dracula-prince-of-darkness-1966_20240606",
+       "url": "https://archive.org/details/dracula-prince-of-darkness-1966_20240606",
+       "date": "1966-01-01",
+       "plot": "An entire decade after his demise, the blasphemous Count Dracula is resurrected by his servant and preys on four unsuspecting English tourists who have taken shelter in his castle.",
+       "page": "https://archive.org/details/dracula-prince-of-darkness-1966_20240606",
+       "id": "dracula-prince-of-darkness-1966_20240606",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Curse of the Swamp Creature",
        "logo": "https://archive.org/services/img/Curse_of_the_Swamp_Creature",
        "url": "https://archive.org/details/Curse_of_the_Swamp_Creature",
@@ -4482,17 +4493,6 @@
        "page": "https://archive.org/details/SheBeast",
        "id": "SheBeast",
        "duration": "1:18:54",
-       "resolve": "archive"
-      },
-      {
-       "name": "Dracula Prince Of Darkness 1966",
-       "logo": "https://archive.org/services/img/dracula-prince-of-darkness-1966_20240606",
-       "url": "https://archive.org/details/dracula-prince-of-darkness-1966_20240606",
-       "date": "1966-01-01",
-       "plot": "An entire decade after his demise, the blasphemous Count Dracula is resurrected by his servant and preys on four unsuspecting English tourists who have taken shelter in his castle.",
-       "page": "https://archive.org/details/dracula-prince-of-darkness-1966_20240606",
-       "id": "dracula-prince-of-darkness-1966_20240606",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -4903,17 +4903,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Blood And Black Lace 1964",
-       "logo": "https://archive.org/services/img/blood-and-black-lace-1964_202407",
-       "url": "https://archive.org/details/blood-and-black-lace-1964_202407",
-       "date": "1964-01-01",
-       "plot": "A masked, shadowy killer stalks and brutally murders the models of a scandalous fashion house in Rome.",
-       "page": "https://archive.org/details/blood-and-black-lace-1964_202407",
-       "id": "blood-and-black-lace-1964_202407",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Kwaidan (1964)",
        "logo": "https://archive.org/services/img/kwaidan-1964_202510",
        "url": "https://archive.org/details/kwaidan-1964_202510",
@@ -4921,6 +4910,17 @@
        "plot": "Kwaidan is a 1964 Japanese anthology horror film directed by Masaki Kobayashi. It is based on stories from Lafcadio Hearn's collections of Japanese folk tales, mainly Kwaidan: Stories and Studies of Strange Things, for which it is named. The film consists of four separate and unrelated stories. Kwaidan is an archaic transliteration of the term kaidan, meaning \"ghost story\". The film consists of four separate stories based on Japanese folklore, primarily drawn from Lafcadio Hearn's writings. The tales include \"The Black Hair,\" about a samurai haunted by his past, \"The Woman of the Snow,\" featur",
        "page": "https://archive.org/details/kwaidan-1964_202510",
        "id": "kwaidan-1964_202510",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Blood And Black Lace 1964",
+       "logo": "https://archive.org/services/img/blood-and-black-lace-1964_202407",
+       "url": "https://archive.org/details/blood-and-black-lace-1964_202407",
+       "date": "1964-01-01",
+       "plot": "A masked, shadowy killer stalks and brutally murders the models of a scandalous fashion house in Rome.",
+       "page": "https://archive.org/details/blood-and-black-lace-1964_202407",
+       "id": "blood-and-black-lace-1964_202407",
        "duration": null,
        "resolve": "archive"
       },
@@ -5651,6 +5651,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Leech Woman",
        "logo": "https://archive.org/services/img/the-leech-woman",
        "url": "https://archive.org/details/the-leech-woman",
@@ -5684,13 +5695,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "name": "El Hotel Del Terror -1960- español",
+       "logo": "https://archive.org/services/img/ElHotelDelTerror1960Espanol",
+       "url": "https://archive.org/details/ElHotelDelTerror1960Espanol",
        "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
+       "plot": "Película sobre brujería con la presencia del siempre inquietante Christopher Lee, que dos años antes se había estrenado como el nuevo Conde Drácula. La película (que en su origen iba a ser una serie de televisión protagonizada por Boris Karloff) se llamó inicialmente City of the Dead , pero no sería estrenada hasta 1963 bajo el título de Horror Hotel .",
+       "page": "https://archive.org/details/ElHotelDelTerror1960Espanol",
+       "id": "ElHotelDelTerror1960Espanol",
        "duration": null,
        "resolve": "archive"
       },
@@ -5702,17 +5713,6 @@
        "plot": "\"House of Usher\" is a film adaptation of Edgar Allan Poe's classic short story. Directed by Roger Corman, it explores themes of madness, isolation, and the supernatural. The film follows the troubled journey of Philip Winthrop, who travels to the eerie Usher estate to propose to his beloved, Madeline Usher. Philip is unaware of the dark history and strange atmosphere surrounding the Usher family. He arrives at the crumbling mansion, greeted by an unsettling ambiance and the ominous presence of Roderick Usher, Madeline’s brother. Roderick is tormented by family curses and the deathly surroundin",
        "page": "https://archive.org/details/house.of.-usher-1960",
        "id": "house.of.-usher-1960",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "El Hotel Del Terror -1960- español",
-       "logo": "https://archive.org/services/img/ElHotelDelTerror1960Espanol",
-       "url": "https://archive.org/details/ElHotelDelTerror1960Espanol",
-       "date": "1960-01-01",
-       "plot": "Película sobre brujería con la presencia del siempre inquietante Christopher Lee, que dos años antes se había estrenado como el nuevo Conde Drácula. La película (que en su origen iba a ser una serie de televisión protagonizada por Boris Karloff) se llamó inicialmente City of the Dead , pero no sería estrenada hasta 1963 bajo el título de Horror Hotel .",
-       "page": "https://archive.org/details/ElHotelDelTerror1960Espanol",
-       "id": "ElHotelDelTerror1960Espanol",
        "duration": null,
        "resolve": "archive"
       },
@@ -6673,17 +6673,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Frozen Ghost (1945)",
-       "logo": "https://archive.org/services/img/the.-frozen.-ghost.-1945",
-       "url": "https://archive.org/details/the.-frozen.-ghost.-1945",
-       "date": "1945-01-01",
-       "plot": "The Frozen Ghost is a 1945 horror film directed by Harold Young. The movie stars Lon Chaney Jr. as a mentalist named Gregory Lamb , who becomes embroiled in a series of mysterious murders linked to a ghost that allegedly haunts his theater. After experiencing a tragic incident during a performance, Lamb becomes convinced he is responsible for the deaths occurring around him. This inner turmoil drives the narrative as he investigates the supernatural happenings.",
-       "page": "https://archive.org/details/the.-frozen.-ghost.-1945",
-       "id": "the.-frozen.-ghost.-1945",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Isle Of The Dead 1945",
        "logo": "https://archive.org/services/img/isle-of-the-dead-1954",
        "url": "https://archive.org/details/isle-of-the-dead-1954",
@@ -6691,6 +6680,17 @@
        "plot": "During the 1912 war, as plague was spreading on a lonely Greek island, a woman suspects a young girl of being a vorvolaka, a vampiric kind of demon, and a death spree erupts.",
        "page": "https://archive.org/details/isle-of-the-dead-1954",
        "id": "isle-of-the-dead-1954",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Frozen Ghost (1945)",
+       "logo": "https://archive.org/services/img/the.-frozen.-ghost.-1945",
+       "url": "https://archive.org/details/the.-frozen.-ghost.-1945",
+       "date": "1945-01-01",
+       "plot": "The Frozen Ghost is a 1945 horror film directed by Harold Young. The movie stars Lon Chaney Jr. as a mentalist named Gregory Lamb , who becomes embroiled in a series of mysterious murders linked to a ghost that allegedly haunts his theater. After experiencing a tragic incident during a performance, Lamb becomes convinced he is responsible for the deaths occurring around him. This inner turmoil drives the narrative as he investigates the supernatural happenings.",
+       "page": "https://archive.org/details/the.-frozen.-ghost.-1945",
+       "id": "the.-frozen.-ghost.-1945",
        "duration": null,
        "resolve": "archive"
       },
@@ -6794,17 +6794,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Invisible Man's Revenge",
-       "logo": "https://archive.org/services/img/the-invisible-mans-revenge",
-       "url": "https://archive.org/details/the-invisible-mans-revenge",
-       "date": "1944-01-01",
-       "plot": "An eccentric scientist helps a fugitive from the law become invisible, unwittingly giving him the power to exact revenge on his former friends.",
-       "page": "https://archive.org/details/the-invisible-mans-revenge",
-       "id": "the-invisible-mans-revenge",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Uninvited (1944)",
        "logo": "https://archive.org/services/img/the.-uninvited.-1944_202512",
        "url": "https://archive.org/details/the.-uninvited.-1944_202512",
@@ -6812,6 +6801,17 @@
        "plot": "\"The Uninvited\" is a classic supernatural horror film directed by Lewis Allen . This film is notable for its chilling atmosphere and engaging storytelling, making it one of the early standout haunted house films in American cinema. The story revolves around a brother and sister, Roderick (played by Ray Milland ) and Pamela (played by Gail Russell ), who purchase a beautiful but eerie mansion on the coast of England. Soon after moving in, they encounter supernatural occurrences and a haunting spirit, which they learn is tied to the tragic history of the house, specifically involving a young wom",
        "page": "https://archive.org/details/the.-uninvited.-1944_202512",
        "id": "the.-uninvited.-1944_202512",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Invisible Man's Revenge",
+       "logo": "https://archive.org/services/img/the-invisible-mans-revenge",
+       "url": "https://archive.org/details/the-invisible-mans-revenge",
+       "date": "1944-01-01",
+       "plot": "An eccentric scientist helps a fugitive from the law become invisible, unwittingly giving him the power to exact revenge on his former friends.",
+       "page": "https://archive.org/details/the-invisible-mans-revenge",
+       "id": "the-invisible-mans-revenge",
        "duration": null,
        "resolve": "archive"
       },
@@ -8447,6 +8447,17 @@
        "resolve": "archive"
       },
       {
+       "name": "VAMPYR (1932)",
+       "logo": "https://archive.org/services/img/Vampyr1932",
+       "url": "https://archive.org/details/Vampyr1932",
+       "date": null,
+       "plot": "Classic surreal horror movie. An arthouse type of film. This is an unrestored print with non English subtitles. CASTLE OF DOOM an Americanize version dubbed in English is also here in the Archives.",
+       "page": "https://archive.org/details/Vampyr1932",
+       "id": "Vampyr1932",
+       "duration": "1:12:49",
+       "resolve": "archive"
+      },
+      {
        "name": "The Phantom Carriage",
        "logo": "https://archive.org/services/img/ThePhantomCarriage",
        "url": "https://archive.org/details/ThePhantomCarriage",
@@ -8469,17 +8480,6 @@
        "resolve": "archive"
       },
       {
-       "name": "VAMPYR (1932)",
-       "logo": "https://archive.org/services/img/Vampyr1932",
-       "url": "https://archive.org/details/Vampyr1932",
-       "date": null,
-       "plot": "Classic surreal horror movie. An arthouse type of film. This is an unrestored print with non English subtitles. CASTLE OF DOOM an Americanize version dubbed in English is also here in the Archives.",
-       "page": "https://archive.org/details/Vampyr1932",
-       "id": "Vampyr1932",
-       "duration": "1:12:49",
-       "resolve": "archive"
-      },
-      {
        "name": "MAG 104 movie",
        "logo": "https://archive.org/services/img/Mag104Movie",
        "url": "https://archive.org/details/Mag104Movie",
@@ -8488,17 +8488,6 @@
        "page": "https://archive.org/details/Mag104Movie",
        "id": "Mag104Movie",
        "duration": "1:27:59",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Vampire Bat (1933)",
-       "logo": "https://archive.org/services/img/TheVampireBat1933",
-       "url": "https://archive.org/details/TheVampireBat1933",
-       "date": null,
-       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
-       "page": "https://archive.org/details/TheVampireBat1933",
-       "id": "TheVampireBat1933",
-       "duration": "59:45",
        "resolve": "archive"
       },
       {
@@ -8521,6 +8510,17 @@
        "page": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
        "id": "TheLittleShopOfHorrors1960_765",
        "duration": "1:11:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Vampire Bat (1933)",
+       "logo": "https://archive.org/services/img/TheVampireBat1933",
+       "url": "https://archive.org/details/TheVampireBat1933",
+       "date": null,
+       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
+       "page": "https://archive.org/details/TheVampireBat1933",
+       "id": "TheVampireBat1933",
+       "duration": "59:45",
        "resolve": "archive"
       },
       {
@@ -8568,17 +8568,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In Week 3 - Frankenstein Double Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
-       "date": null,
-       "plot": "Welcome back to \"Shocker Internet Drive In\", reliving the great old days of warm summer nights, popcorn, bad movies and backseat love. Tonight we present a great Frankenstein double feature. After a rare (\"racist\") Bugs Bunny cartoon, we present that Italian trash classic \"Lady Frankenstein\" (parental discreation is advised) followed by the equally crazy \"Jesse James Meets Frankenstein's Daughter\"! Of course, as always, our feature includes the usual movie previews and drive-in advertisements. For more information, don't forget to visit our website: Movie Website: http://shockerdrivein.dx.am o",
-       "page": "https://archive.org/details/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
-       "id": "ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
-       "duration": "3:05:29",
-       "resolve": "archive"
-      },
-      {
        "name": "Jesse James Meets Frankenstein's Daughter (1966)",
        "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
        "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
@@ -8587,6 +8576,17 @@
        "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
        "id": "JesseJamesMeetsFrankensteinsDaughter1966",
        "duration": "1:23:07",
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In Week 3 - Frankenstein Double Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
+       "date": null,
+       "plot": "Welcome back to \"Shocker Internet Drive In\", reliving the great old days of warm summer nights, popcorn, bad movies and backseat love. Tonight we present a great Frankenstein double feature. After a rare (\"racist\") Bugs Bunny cartoon, we present that Italian trash classic \"Lady Frankenstein\" (parental discreation is advised) followed by the equally crazy \"Jesse James Meets Frankenstein's Daughter\"! Of course, as always, our feature includes the usual movie previews and drive-in advertisements. For more information, don't forget to visit our website: Movie Website: http://shockerdrivein.dx.am o",
+       "page": "https://archive.org/details/ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
+       "id": "ShockerInternetDriveInWeek3-FrankensteinDoubleFeature",
+       "duration": "3:05:29",
        "resolve": "archive"
       },
       {
@@ -8634,28 +8634,6 @@
        "resolve": "archive"
       },
       {
-       "name": "I Eat Your Skin (1970)",
-       "logo": "https://archive.org/services/img/IEatYourSkin1970",
-       "url": "https://archive.org/details/IEatYourSkin1970",
-       "date": null,
-       "plot": "This story of mad scientists, voodoo, and zombies was made in 1964 but wasn't released until 1970 when it was put on a double bill with \"I Drink Your Blood\".",
-       "page": "https://archive.org/details/IEatYourSkin1970",
-       "id": "IEatYourSkin1970",
-       "duration": "1:20:49",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Hands of Orlac (1924)",
-       "logo": "https://archive.org/services/img/TheHandsOfOrlac1924",
-       "url": "https://archive.org/details/TheHandsOfOrlac1924",
-       "date": null,
-       "plot": "Orlacs HÃ¤nde (English language title: \"The Hands of Orlac\"; French title: \"Les Mains d'Orlac\") is an Austrian silent film of 1924. This late Expressionist work, produced by Robert Wiene, has been remade twice.",
-       "page": "https://archive.org/details/TheHandsOfOrlac1924",
-       "id": "TheHandsOfOrlac1924",
-       "duration": "1:52:44",
-       "resolve": "archive"
-      },
-      {
        "name": "Creature Of Destruction",
        "logo": "https://archive.org/services/img/CreatureOfDestruction",
        "url": "https://archive.org/details/CreatureOfDestruction",
@@ -8667,6 +8645,17 @@
        "resolve": "archive"
       },
       {
+       "name": "I Eat Your Skin (1970)",
+       "logo": "https://archive.org/services/img/IEatYourSkin1970",
+       "url": "https://archive.org/details/IEatYourSkin1970",
+       "date": null,
+       "plot": "This story of mad scientists, voodoo, and zombies was made in 1964 but wasn't released until 1970 when it was put on a double bill with \"I Drink Your Blood\".",
+       "page": "https://archive.org/details/IEatYourSkin1970",
+       "id": "IEatYourSkin1970",
+       "duration": "1:20:49",
+       "resolve": "archive"
+      },
+      {
        "name": "The Driller Killer - 96 Minute Uncut Version",
        "logo": "https://archive.org/services/img/TheDrillerKiller",
        "url": "https://archive.org/details/TheDrillerKiller",
@@ -8675,6 +8664,17 @@
        "page": "https://archive.org/details/TheDrillerKiller",
        "id": "TheDrillerKiller",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Hands of Orlac (1924)",
+       "logo": "https://archive.org/services/img/TheHandsOfOrlac1924",
+       "url": "https://archive.org/details/TheHandsOfOrlac1924",
+       "date": null,
+       "plot": "Orlacs HÃ¤nde (English language title: \"The Hands of Orlac\"; French title: \"Les Mains d'Orlac\") is an Austrian silent film of 1924. This late Expressionist work, produced by Robert Wiene, has been remade twice.",
+       "page": "https://archive.org/details/TheHandsOfOrlac1924",
+       "id": "TheHandsOfOrlac1924",
+       "duration": "1:52:44",
        "resolve": "archive"
       },
       {
@@ -8865,17 +8865,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Little Shop of Horrors (1960)",
-       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960",
-       "url": "https://archive.org/details/TheLittleShopOfHorrors1960",
-       "date": null,
-       "plot": "Ultimately, The Little Shop of Horrors is the story of one man and his plant. The man is harmless enough, the plant though, is another matter entirely. You can learn more about The Little Shop of Horrors at A Passion for Horror",
-       "page": "https://archive.org/details/TheLittleShopOfHorrors1960",
-       "id": "TheLittleShopOfHorrors1960",
-       "duration": "1:12:33",
-       "resolve": "archive"
-      },
-      {
        "name": "War of The Monsters 1966",
        "logo": "https://archive.org/services/img/WarOfTheMonsters1966_106",
        "url": "https://archive.org/details/WarOfTheMonsters1966_106",
@@ -8884,6 +8873,17 @@
        "page": "https://archive.org/details/WarOfTheMonsters1966_106",
        "id": "WarOfTheMonsters1966_106",
        "duration": "1:28:30",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Little Shop of Horrors (1960)",
+       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960",
+       "url": "https://archive.org/details/TheLittleShopOfHorrors1960",
+       "date": null,
+       "plot": "Ultimately, The Little Shop of Horrors is the story of one man and his plant. The man is harmless enough, the plant though, is another matter entirely. You can learn more about The Little Shop of Horrors at A Passion for Horror",
+       "page": "https://archive.org/details/TheLittleShopOfHorrors1960",
+       "id": "TheLittleShopOfHorrors1960",
+       "duration": "1:12:33",
        "resolve": "archive"
       },
       {
@@ -9030,17 +9030,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Ghoul - better copy",
-       "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
-       "url": "https://archive.org/details/TheGhoul-BetterCopy",
-       "date": null,
-       "plot": "better resolution and 12 minutes longer than the previously uploaded version. Written by Rupert Downing (adaptation), Leonard Hines (play)",
-       "page": "https://archive.org/details/TheGhoul-BetterCopy",
-       "id": "TheGhoul-BetterCopy",
-       "duration": "1:20:12",
-       "resolve": "archive"
-      },
-      {
        "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
        "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
        "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
@@ -9049,6 +9038,17 @@
        "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
        "id": "eyes-without-a-face-1960-restored-720p-hd",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Ghoul - better copy",
+       "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
+       "url": "https://archive.org/details/TheGhoul-BetterCopy",
+       "date": null,
+       "plot": "better resolution and 12 minutes longer than the previously uploaded version. Written by Rupert Downing (adaptation), Leonard Hines (play)",
+       "page": "https://archive.org/details/TheGhoul-BetterCopy",
+       "id": "TheGhoul-BetterCopy",
+       "duration": "1:20:12",
        "resolve": "archive"
       },
       {
@@ -9173,17 +9173,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hands Of A Stranger",
-       "logo": "https://archive.org/services/img/HandsOfAStranger",
-       "url": "https://archive.org/details/HandsOfAStranger",
-       "date": null,
-       "plot": "[1962]starring Paul Lukather ,James Stapleton A concert pianist loses his hands in a car crash, but a surgeon gives him new ones. The experimental medical procedure goes awry when the new hands drive the pianist mad.",
-       "page": "https://archive.org/details/HandsOfAStranger",
-       "id": "HandsOfAStranger",
-       "duration": "1:25:18",
-       "resolve": "archive"
-      },
-      {
        "name": "Dr Jekyll and Mr Hyde (1913)",
        "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
        "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
@@ -9192,6 +9181,17 @@
        "page": "https://archive.org/details/DrJekyllAndMrHyde1913",
        "id": "DrJekyllAndMrHyde1913",
        "duration": "26:41",
+       "resolve": "archive"
+      },
+      {
+       "name": "Hands Of A Stranger",
+       "logo": "https://archive.org/services/img/HandsOfAStranger",
+       "url": "https://archive.org/details/HandsOfAStranger",
+       "date": null,
+       "plot": "[1962]starring Paul Lukather ,James Stapleton A concert pianist loses his hands in a car crash, but a surgeon gives him new ones. The experimental medical procedure goes awry when the new hands drive the pianist mad.",
+       "page": "https://archive.org/details/HandsOfAStranger",
+       "id": "HandsOfAStranger",
+       "duration": "1:25:18",
        "resolve": "archive"
       },
       {
@@ -9228,17 +9228,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Carnival of Souls ( iPod Video Version )",
-       "logo": "https://archive.org/services/img/carnival_of_souls",
-       "url": "https://archive.org/details/carnival_of_souls",
-       "date": null,
-       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
-       "page": "https://archive.org/details/carnival_of_souls",
-       "id": "carnival_of_souls",
-       "duration": "01:22:59",
-       "resolve": "archive"
-      },
-      {
        "name": "The Vampire Bat (1933)",
        "logo": "https://archive.org/services/img/TheVampireBat1933_68",
        "url": "https://archive.org/details/TheVampireBat1933_68",
@@ -9247,6 +9236,17 @@
        "page": "https://archive.org/details/TheVampireBat1933_68",
        "id": "TheVampireBat1933_68",
        "duration": "59:42",
+       "resolve": "archive"
+      },
+      {
+       "name": "Carnival of Souls ( iPod Video Version )",
+       "logo": "https://archive.org/services/img/carnival_of_souls",
+       "url": "https://archive.org/details/carnival_of_souls",
+       "date": null,
+       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
+       "page": "https://archive.org/details/carnival_of_souls",
+       "id": "carnival_of_souls",
+       "duration": "01:22:59",
        "resolve": "archive"
       },
       {
@@ -9338,17 +9338,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bloody Pit Of Horror",
-       "logo": "https://archive.org/services/img/BloodyPitOfHorror_201508",
-       "url": "https://archive.org/details/BloodyPitOfHorror_201508",
-       "date": null,
-       "plot": "This film has fallen into the Public Domain.",
-       "page": "https://archive.org/details/BloodyPitOfHorror_201508",
-       "id": "BloodyPitOfHorror_201508",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR",
        "logo": "https://archive.org/services/img/MANOSBLOODYPITHORROR",
        "url": "https://archive.org/details/MANOSBLOODYPITHORROR",
@@ -9356,6 +9345,17 @@
        "plot": "A COMPLETE DVD. Features custom menu either poster art or still shot from one of the movies overlaid with an audio track. Burning process is beyond easy: Download zipped folder, open it, extract the VIDEO_TS folder and burn to disc, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This disc features MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR as well the preview and intermission reels. Enjoy the show! Made from stuff that's already here.",
        "page": "https://archive.org/details/MANOSBLOODYPITHORROR",
        "id": "MANOSBLOODYPITHORROR",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bloody Pit Of Horror",
+       "logo": "https://archive.org/services/img/BloodyPitOfHorror_201508",
+       "url": "https://archive.org/details/BloodyPitOfHorror_201508",
+       "date": null,
+       "plot": "This film has fallen into the Public Domain.",
+       "page": "https://archive.org/details/BloodyPitOfHorror_201508",
+       "id": "BloodyPitOfHorror_201508",
        "duration": null,
        "resolve": "archive"
       },
@@ -9415,17 +9415,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Creature from the Haunted Sea",
-       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
-       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "date": null,
-       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
-       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "id": "creaturefromthehauntedsea_1961",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
        "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
@@ -9434,6 +9423,17 @@
        "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "duration": "3:36:58",
+       "resolve": "archive"
+      },
+      {
+       "name": "Creature from the Haunted Sea",
+       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
+       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
+       "date": null,
+       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
+       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
+       "id": "creaturefromthehauntedsea_1961",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9778,17 +9778,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
-       "logo": "https://archive.org/services/img/Week68",
-       "url": "https://archive.org/details/Week68",
-       "date": null,
-       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
-       "page": "https://archive.org/details/Week68",
-       "id": "Week68",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "City of the Dead (Horror Hotel)",
        "logo": "https://archive.org/services/img/HorrorHotel",
        "url": "https://archive.org/details/HorrorHotel",
@@ -9796,6 +9785,17 @@
        "plot": "This film has fallen into the Public Domain.",
        "page": "https://archive.org/details/HorrorHotel",
        "id": "HorrorHotel",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
+       "logo": "https://archive.org/services/img/Week68",
+       "url": "https://archive.org/details/Week68",
+       "date": null,
+       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
+       "page": "https://archive.org/details/Week68",
+       "id": "Week68",
        "duration": null,
        "resolve": "archive"
       },
@@ -9866,17 +9866,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Special Volume",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowSpecialVolume",
-       "url": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
-       "date": null,
-       "plot": "The Count returns with this encore edition of Shock Show. Our feature's are the 1960 gem \"THE AMAZING TRANSPARENT MAN\" with a chapter of \"Radar Men from The Moon\". A bloody good show! Happy Viewing.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
-       "id": "CountSchlockulasShockShowSpecialVolume",
-       "duration": "1:25:05",
-       "resolve": "archive"
-      },
-      {
        "name": "DARWAZA",
        "logo": "https://archive.org/services/img/DARWAZA",
        "url": "https://archive.org/details/DARWAZA",
@@ -9896,6 +9885,17 @@
        "page": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
        "id": "ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
        "duration": "3:22:28",
+       "resolve": "archive"
+      },
+      {
+       "name": "Count Schlockula's Shock Show Special Volume",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowSpecialVolume",
+       "url": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
+       "date": null,
+       "plot": "The Count returns with this encore edition of Shock Show. Our feature's are the 1960 gem \"THE AMAZING TRANSPARENT MAN\" with a chapter of \"Radar Men from The Moon\". A bloody good show! Happy Viewing.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
+       "id": "CountSchlockulasShockShowSpecialVolume",
+       "duration": "1:25:05",
        "resolve": "archive"
       },
       {

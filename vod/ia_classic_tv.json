@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-01 18:30",
+   "updated": "2026-12-02 23:42",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -383,6 +383,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Fantasy Island - Malcolm McDowell, Fyvush Finkel",
+       "logo": "https://archive.org/services/img/fantasy-island-1.07",
+       "url": "https://archive.org/details/fantasy-island-1.07",
+       "date": "1998-01-01",
+       "plot": "ABC broadcast",
+       "page": "https://archive.org/details/fantasy-island-1.07",
+       "id": "fantasy-island-1.07",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Die Harald Schmidt Show",
        "logo": "https://archive.org/services/img/87577577",
        "url": "https://archive.org/details/87577577",
@@ -390,6 +401,17 @@
        "plot": "Hier findet ihr Folgen der Harald Schmidt Show aus dem Jahr 1998. Ich wünsche euch eine gute Unterhaltung und vor allem viel Spaß. Euer weitze45",
        "page": "https://archive.org/details/87577577",
        "id": "87577577",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Life of Birds (1998 TV documentary series)",
+       "logo": "https://archive.org/services/img/thelifeofbirds1998BBC",
+       "url": "https://archive.org/details/thelifeofbirds1998BBC",
+       "date": "1998-01-01",
+       "plot": "David Attenborough's comprehensive and richly detailed study of birds, examining the variety of different species and their ways of life.",
+       "page": "https://archive.org/details/thelifeofbirds1998BBC",
+       "id": "thelifeofbirds1998BBC",
        "duration": null,
        "resolve": "archive"
       },
@@ -1202,17 +1224,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Lovejoy",
-       "logo": "https://archive.org/services/img/Lovejoy",
-       "url": "https://archive.org/details/Lovejoy",
-       "date": "1986-01-01",
-       "plot": "The Complete Lovejoy UK TV Series UK Lovejoy TV Summary \"Lovejoy\" is a British television comedy-drama mystery series that aired from 1986 to 1994. It is based on the character Lovejoy, a roguish antiques dealer, created by British author John Grant (under the pen name Jonathan Gash). The series revolves around Lovejoy, portrayed by actor Ian McShane, who has a reputation for being an amiable but disreputable dealer. He's not just an antique dealer but also a \"divvie\" – someone who possesses an almost supernatural ability to recognize exceptional items as well as to discern genuine antiques fr",
-       "page": "https://archive.org/details/Lovejoy",
-       "id": "Lovejoy",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Hogan Family (1986) S01-S06",
        "logo": "https://archive.org/services/img/hogan-family-1986-s01-s06",
        "url": "https://archive.org/details/hogan-family-1986-s01-s06",
@@ -1220,6 +1231,17 @@
        "plot": "Hogan Family (1986) Season 1 to 6",
        "page": "https://archive.org/details/hogan-family-1986-s01-s06",
        "id": "hogan-family-1986-s01-s06",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Lovejoy",
+       "logo": "https://archive.org/services/img/Lovejoy",
+       "url": "https://archive.org/details/Lovejoy",
+       "date": "1986-01-01",
+       "plot": "The Complete Lovejoy UK TV Series UK Lovejoy TV Summary \"Lovejoy\" is a British television comedy-drama mystery series that aired from 1986 to 1994. It is based on the character Lovejoy, a roguish antiques dealer, created by British author John Grant (under the pen name Jonathan Gash). The series revolves around Lovejoy, portrayed by actor Ian McShane, who has a reputation for being an amiable but disreputable dealer. He's not just an antique dealer but also a \"divvie\" – someone who possesses an almost supernatural ability to recognize exceptional items as well as to discern genuine antiques fr",
+       "page": "https://archive.org/details/Lovejoy",
+       "id": "Lovejoy",
        "duration": null,
        "resolve": "archive"
       },
@@ -1499,17 +1521,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hill Street Blues Season 7",
-       "logo": "https://archive.org/services/img/hill.street.blues.s-07",
-       "url": "https://archive.org/details/hill.street.blues.s-07",
-       "date": "1981-01-01",
-       "plot": "The Complete and Final Season of Hill Street Blues",
-       "page": "https://archive.org/details/hill.street.blues.s-07",
-       "id": "hill.street.blues.s-07",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Filthy Rich (1982-83)",
        "logo": "https://archive.org/services/img/filthy-rich-1982-s-01e-01",
        "url": "https://archive.org/details/filthy-rich-1982-s-01e-01",
@@ -1517,6 +1528,17 @@
        "plot": "Filthy Rich is a send-up of prime-time soap operas is from creator Linda Bloodworth-Thomason which stars Dixie Carter and Delta Burke, all of whom went on to work on Designing Women . CBS had cold feet about the hour-long pilot, which was shot in early 1981 sat on the shelf for a full year, but they liked it enough that they kept the cast under contract and ordered a second pilot ( Town and Country ) the next year. The network ultimately passed, but gave the two pilots an obligatory airing in the summer of 1982 over three weeks on Monday nights alongside reruns of M*A*S*H . To their surprise, ",
        "page": "https://archive.org/details/filthy-rich-1982-s-01e-01",
        "id": "filthy-rich-1982-s-01e-01",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hill Street Blues Season 7",
+       "logo": "https://archive.org/services/img/hill.street.blues.s-07",
+       "url": "https://archive.org/details/hill.street.blues.s-07",
+       "date": "1981-01-01",
+       "plot": "The Complete and Final Season of Hill Street Blues",
+       "page": "https://archive.org/details/hill.street.blues.s-07",
+       "id": "hill.street.blues.s-07",
        "duration": null,
        "resolve": "archive"
       },
@@ -2565,17 +2587,6 @@
        "resolve": "archive"
       },
       {
-       "name": "1967 TV Soap: ''Love is a Many Splendored Thing'' - 1st of December 1967",
-       "logo": "https://archive.org/services/img/1967_PD_Soapie",
-       "url": "https://archive.org/details/1967_PD_Soapie",
-       "date": "1967-01-01",
-       "plot": "An episode of \"Love is a Many Splendored Thing\" from the 1st of December, 1967. This episode also features original commercials and Network IDs.",
-       "page": "https://archive.org/details/1967_PD_Soapie",
-       "id": "1967_PD_Soapie",
-       "duration": "28:37",
-       "resolve": "archive"
-      },
-      {
        "name": "Captain Scarlet : 1967 TV Series : All Episodes",
        "logo": "https://archive.org/services/img/captain-scarlet-tv-series",
        "url": "https://archive.org/details/captain-scarlet-tv-series",
@@ -2584,6 +2595,17 @@
        "page": "https://archive.org/details/captain-scarlet-tv-series",
        "id": "captain-scarlet-tv-series",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "1967 TV Soap: ''Love is a Many Splendored Thing'' - 1st of December 1967",
+       "logo": "https://archive.org/services/img/1967_PD_Soapie",
+       "url": "https://archive.org/details/1967_PD_Soapie",
+       "date": "1967-01-01",
+       "plot": "An episode of \"Love is a Many Splendored Thing\" from the 1st of December, 1967. This episode also features original commercials and Network IDs.",
+       "page": "https://archive.org/details/1967_PD_Soapie",
+       "id": "1967_PD_Soapie",
+       "duration": "28:37",
        "resolve": "archive"
       },
       {
@@ -3148,17 +3170,6 @@
        "resolve": "archive"
       },
       {
-       "name": "\"Thriller\" The Return of Andrew Bentley",
-       "logo": "https://archive.org/services/img/KarloffThriller",
-       "url": "https://archive.org/details/KarloffThriller",
-       "date": "1961-01-01",
-       "plot": "Season 2 Episode 12 This is the only episode of the Thriller series to enter the Public Domain. It stars and is directed by John Newland of One Step Beyond fame.",
-       "page": "https://archive.org/details/KarloffThriller",
-       "id": "KarloffThriller",
-       "duration": "50 mins",
-       "resolve": "archive"
-      },
-      {
        "name": "Mister Ed Season 1",
        "logo": "https://archive.org/services/img/mister-ed-s-01",
        "url": "https://archive.org/details/mister-ed-s-01",
@@ -3167,6 +3178,17 @@
        "page": "https://archive.org/details/mister-ed-s-01",
        "id": "mister-ed-s-01",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "\"Thriller\" The Return of Andrew Bentley",
+       "logo": "https://archive.org/services/img/KarloffThriller",
+       "url": "https://archive.org/details/KarloffThriller",
+       "date": "1961-01-01",
+       "plot": "Season 2 Episode 12 This is the only episode of the Thriller series to enter the Public Domain. It stars and is directed by John Newland of One Step Beyond fame.",
+       "page": "https://archive.org/details/KarloffThriller",
+       "id": "KarloffThriller",
+       "duration": "50 mins",
        "resolve": "archive"
       },
       {
@@ -3244,28 +3266,6 @@
        "page": "https://archive.org/details/OneStepBeyondEarthquake",
        "id": "OneStepBeyondEarthquake",
        "duration": "25 mins",
-       "resolve": "archive"
-      },
-      {
-       "name": "Outlaws: The Fortune Stone",
-       "logo": "https://archive.org/services/img/Outlaws--Fortune_Stone",
-       "url": "https://archive.org/details/Outlaws--Fortune_Stone",
-       "date": "1960-01-01",
-       "plot": "The guest stars in this episode are Gerald Mohr and Dianne Foster. [Note: the video quality is poor.] Originally aired 15 December 1960 (Season 1, Episode 9). Don't bother downloading the h.264 file; the Cinepack file from which it is derived is smaller.",
-       "page": "https://archive.org/details/Outlaws--Fortune_Stone",
-       "id": "Outlaws--Fortune_Stone",
-       "duration": "45:43",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Slowest Gun in the West",
-       "logo": "https://archive.org/services/img/slowestguninthewest1960",
-       "url": "https://archive.org/details/slowestguninthewest1960",
-       "date": "1960-01-01",
-       "plot": "A 1960 television film starring Phil Silvers and guest starring Jack Benny. It is a spoof of TV westerns. Notice the interestingly used laugh-track. Note: This is a television special, not a pilot.",
-       "page": "https://archive.org/details/slowestguninthewest1960",
-       "id": "slowestguninthewest1960",
-       "duration": "53:08",
        "resolve": "archive"
       }
      ]
@@ -3912,17 +3912,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Classic Coca-Cola Commercial from 1954",
-       "logo": "https://archive.org/services/img/Coke_Commercial",
-       "url": "https://archive.org/details/Coke_Commercial",
-       "date": "1954-01-01",
-       "plot": "Classic 50's Commercial for Coca-Cola, originally broadcast 1954.",
-       "page": "https://archive.org/details/Coke_Commercial",
-       "id": "Coke_Commercial",
-       "duration": "Approx 56 Seconds",
-       "resolve": "archive"
-      },
-      {
        "name": "Sherlock Holmes - The Case of the Texas Cowgirl",
        "logo": "https://archive.org/services/img/SherlockHolmes-TheCaseoftheTexasCowgirl",
        "url": "https://archive.org/details/SherlockHolmes-TheCaseoftheTexasCowgirl",
@@ -3931,6 +3920,17 @@
        "page": "https://archive.org/details/SherlockHolmes-TheCaseoftheTexasCowgirl",
        "id": "SherlockHolmes-TheCaseoftheTexasCowgirl",
        "duration": "27:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "Classic Coca-Cola Commercial from 1954",
+       "logo": "https://archive.org/services/img/Coke_Commercial",
+       "url": "https://archive.org/details/Coke_Commercial",
+       "date": "1954-01-01",
+       "plot": "Classic 50's Commercial for Coca-Cola, originally broadcast 1954.",
+       "page": "https://archive.org/details/Coke_Commercial",
+       "id": "Coke_Commercial",
+       "duration": "Approx 56 Seconds",
        "resolve": "archive"
       },
       {
@@ -4638,17 +4638,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Watch with Mother - Andy Pandy (The Cart)",
-       "logo": "https://archive.org/services/img/watch_with_mother_andy_pandy",
-       "url": "https://archive.org/details/watch_with_mother_andy_pandy",
-       "date": "1952-01-01",
-       "plot": "Watch with Mother - Andy Pandy: The Cart British show for young children first shown as part of the ‘Watch with Mother’ strand. First transmitted on the BBC on the 8th July 1952. In the Public Domain under the UK 50 year broadcast copyright laws.",
-       "page": "https://archive.org/details/watch_with_mother_andy_pandy",
-       "id": "watch_with_mother_andy_pandy",
-       "duration": "16:43",
-       "resolve": "archive"
-      },
-      {
        "name": "Classic Fifties Commercial: General Electric Dish Washer (1952)",
        "logo": "https://archive.org/services/img/GE_Dish_Washer",
        "url": "https://archive.org/details/GE_Dish_Washer",
@@ -4657,6 +4646,17 @@
        "page": "https://archive.org/details/GE_Dish_Washer",
        "id": "GE_Dish_Washer",
        "duration": "1:13",
+       "resolve": "archive"
+      },
+      {
+       "name": "Watch with Mother - Andy Pandy (The Cart)",
+       "logo": "https://archive.org/services/img/watch_with_mother_andy_pandy",
+       "url": "https://archive.org/details/watch_with_mother_andy_pandy",
+       "date": "1952-01-01",
+       "plot": "Watch with Mother - Andy Pandy: The Cart British show for young children first shown as part of the ‘Watch with Mother’ strand. First transmitted on the BBC on the 8th July 1952. In the Public Domain under the UK 50 year broadcast copyright laws.",
+       "page": "https://archive.org/details/watch_with_mother_andy_pandy",
+       "id": "watch_with_mother_andy_pandy",
+       "duration": "16:43",
        "resolve": "archive"
       },
       {
@@ -4737,17 +4737,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dragnet ( 1951)",
-       "logo": "https://archive.org/services/img/Dragnet1951",
-       "url": "https://archive.org/details/Dragnet1951",
-       "date": "1951-01-01",
-       "plot": "All the episodes of the original Dragnet I have, most gotten from here. If you have one that I am missing please let me know. Note: as long as this note is here I am seeding the torrent for this collection, please consider using the torrent and seeding it yourself to help Archive.org save on bandwidth.",
-       "page": "https://archive.org/details/Dragnet1951",
-       "id": "Dragnet1951",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Jackie Gleason on \"Cavalcade of Stars\"",
        "logo": "https://archive.org/services/img/Cavalcade_Of_Stars",
        "url": "https://archive.org/details/Cavalcade_Of_Stars",
@@ -4756,6 +4745,17 @@
        "page": "https://archive.org/details/Cavalcade_Of_Stars",
        "id": "Cavalcade_Of_Stars",
        "duration": "Approx 9 Minutes",
+       "resolve": "archive"
+      },
+      {
+       "name": "Dragnet ( 1951)",
+       "logo": "https://archive.org/services/img/Dragnet1951",
+       "url": "https://archive.org/details/Dragnet1951",
+       "date": "1951-01-01",
+       "plot": "All the episodes of the original Dragnet I have, most gotten from here. If you have one that I am missing please let me know. Note: as long as this note is here I am seeding the torrent for this collection, please consider using the torrent and seeding it yourself to help Archive.org save on bandwidth.",
+       "page": "https://archive.org/details/Dragnet1951",
+       "id": "Dragnet1951",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -5363,17 +5363,6 @@
        "resolve": "archive"
       },
       {
-       "name": "1960 Presidential Campaign Election Commercials",
-       "logo": "https://archive.org/services/img/Election_Ads",
-       "url": "https://archive.org/details/Election_Ads",
-       "date": null,
-       "plot": "1960 Presidential Campaign Election Commercials John F Kennedy, Richard M Nixon",
-       "page": "https://archive.org/details/Election_Ads",
-       "id": "Election_Ads",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Benny Hill Show",
        "logo": "https://archive.org/services/img/the-benny-hill-show",
        "url": "https://archive.org/details/the-benny-hill-show",
@@ -5381,6 +5370,17 @@
        "plot": "The Benny Hill Show - The alternative comedian Ben Elton made a headline-grabbing allegation, both on the TV show Saturday Live and in the pages of Q magazine (in its January 1987 issue), that The Benny Hill Show incited crimes and misdemeanours. \"We know in Britain, women can't even walk safe in a park anymore. That, for me, is worrying.\" - A spokesman for the Broadcasting Standards Authority commented that \"the convention is becoming increasingly offensive [...] It's not as funny as it was to have half-naked girls chased across the screen by a dirty old man.\" - John Howard Davies , the head ",
        "page": "https://archive.org/details/the-benny-hill-show",
        "id": "the-benny-hill-show",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "1960 Presidential Campaign Election Commercials",
+       "logo": "https://archive.org/services/img/Election_Ads",
+       "url": "https://archive.org/details/Election_Ads",
+       "date": null,
+       "plot": "1960 Presidential Campaign Election Commercials John F Kennedy, Richard M Nixon",
+       "page": "https://archive.org/details/Election_Ads",
+       "id": "Election_Ads",
        "duration": null,
        "resolve": "archive"
       },
@@ -5418,17 +5418,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Beverly Hillbillies : Home For Christmas",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep13_Home_For_Christmas",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep13_Home_For_Christmas",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep13 Home For Christmas",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep13_Home_For_Christmas",
-       "id": "Beverly_Hillbillies_Ep13_Home_For_Christmas",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Bas les masques - Mon Corps En Vacances - 1994",
        "logo": "https://archive.org/services/img/1994-xx-xx-m-dumas-mon-corps-en-vacances",
        "url": "https://archive.org/details/1994-xx-xx-m-dumas-mon-corps-en-vacances",
@@ -5436,6 +5425,28 @@
        "plot": "Mireille DUMAS présente l'émission depuis Saint Tropez et développe la relation que les vacanciers entretiennent avec leur physique et leur image pendant les vacances. - EN TOUTE LIBERTE A L'ILE DU LEVANT : à l'Ile du Levant, interviewes de jeunes naturistes sur leur motivations, leurs expériences du naturisme. Mireille DUMAS interviewe un couple de naturistes et leurs enfants sur leurs motivations profondes, la relation qu'ils entretiennent avec leur physique et leur image dénudée, les relations avec les autres et pour les enfants les relations avec leurs copains. Reportage de la famille en v",
        "page": "https://archive.org/details/1994-xx-xx-m-dumas-mon-corps-en-vacances",
        "id": "1994-xx-xx-m-dumas-mon-corps-en-vacances",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "MTV's Downtown Complete Season 1 (1999)",
+       "logo": "https://archive.org/services/img/mtvs-downtown_202209",
+       "url": "https://archive.org/details/mtvs-downtown_202209",
+       "date": null,
+       "plot": "Downtown is an American animated series and sitcom on MTV on urban life, based on interviews with real people. The show, created by Chris Prynoski, follows a diverse and multiracial cast who live in New York City, and presents their everyday lives. In 2000, Downtown was nominated for a Primetime Emmy Award for Outstanding Animated Program for the episode \"Before and After\". Downtown aired 13 episodes from August to November 1999. LOOK ON MY ACCOUNT FOR MORE CONTENT",
+       "page": "https://archive.org/details/mtvs-downtown_202209",
+       "id": "mtvs-downtown_202209",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Beverly Hillbillies : Home For Christmas",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep13_Home_For_Christmas",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep13_Home_For_Christmas",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep13 Home For Christmas",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep13_Home_For_Christmas",
+       "id": "Beverly_Hillbillies_Ep13_Home_For_Christmas",
        "duration": null,
        "resolve": "archive"
       },
@@ -5459,17 +5470,6 @@
        "page": "https://archive.org/details/Bonanza-BloodOnTheLand",
        "id": "Bonanza-BloodOnTheLand",
        "duration": "49:22",
-       "resolve": "archive"
-      },
-      {
-       "name": "MTV's Downtown Complete Season 1 (1999)",
-       "logo": "https://archive.org/services/img/mtvs-downtown_202209",
-       "url": "https://archive.org/details/mtvs-downtown_202209",
-       "date": null,
-       "plot": "Downtown is an American animated series and sitcom on MTV on urban life, based on interviews with real people. The show, created by Chris Prynoski, follows a diverse and multiracial cast who live in New York City, and presents their everyday lives. In 2000, Downtown was nominated for a Primetime Emmy Award for Outstanding Animated Program for the episode \"Before and After\". Downtown aired 13 episodes from August to November 1999. LOOK ON MY ACCOUNT FOR MORE CONTENT",
-       "page": "https://archive.org/details/mtvs-downtown_202209",
-       "id": "mtvs-downtown_202209",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -5513,6 +5513,17 @@
        "plot": "Beverly Hillbillies Ep06 Trick Or Treat",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep06_Trick_Or_Treat",
        "id": "Beverly_Hillbillies_Ep06_Trick_Or_Treat",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Doctor Who S03 (1965-1966)",
+       "logo": "https://archive.org/services/img/doctorwho_s03_v2",
+       "url": "https://archive.org/details/doctorwho_s03_v2",
+       "date": null,
+       "plot": "Third season of Doctor Who with the First Doctor.",
+       "page": "https://archive.org/details/doctorwho_s03_v2",
+       "id": "doctorwho_s03_v2",
        "duration": null,
        "resolve": "archive"
       },
@@ -5638,17 +5649,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Doctor Who S03 (1965-1966)",
-       "logo": "https://archive.org/services/img/doctorwho_s03_v2",
-       "url": "https://archive.org/details/doctorwho_s03_v2",
-       "date": null,
-       "plot": "Third season of Doctor Who with the First Doctor.",
-       "page": "https://archive.org/details/doctorwho_s03_v2",
-       "id": "doctorwho_s03_v2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "A Wife For Andy",
        "logo": "https://archive.org/services/img/Andy_Griffith_A_Wife_For_Andy",
        "url": "https://archive.org/details/Andy_Griffith_A_Wife_For_Andy",
@@ -5682,6 +5682,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Alias Smith And Jones (1971-1973) - Complete Series",
+       "logo": "https://archive.org/services/img/Alias-Smith-And-Jones-1973",
+       "url": "https://archive.org/details/Alias-Smith-And-Jones-1973",
+       "date": null,
+       "plot": "All 50 episodes across 3 seasons. Alias Smith and Jones was a western show that aired between the years 1971 and 1973 on ABC.",
+       "page": "https://archive.org/details/Alias-Smith-And-Jones-1973",
+       "id": "Alias-Smith-And-Jones-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Buried Treasure",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Buried_Treasure",
        "url": "https://archive.org/details/Cisco_Kid_-_Buried_Treasure",
@@ -5693,6 +5704,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ON THE BUSES (1969-73) (Full Series)",
+       "logo": "https://archive.org/services/img/on-the-buses-1969-73",
+       "url": "https://archive.org/details/on-the-buses-1969-73",
+       "date": null,
+       "plot": "Jack-the-lad bus driver and conductor Stan and Jack enjoy the female employees more than their work and Inspector Blake is relentless in his attempts to make their lives a misery.",
+       "page": "https://archive.org/details/on-the-buses-1969-73",
+       "id": "on-the-buses-1969-73",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Andy Griffith The Bighouse",
        "logo": "https://archive.org/services/img/Andy_Griffith_The_Bighouse",
        "url": "https://archive.org/details/Andy_Griffith_The_Bighouse",
@@ -5700,17 +5722,6 @@
        "plot": "Andy Griffith Episode, The Bighouse",
        "page": "https://archive.org/details/Andy_Griffith_The_Bighouse",
        "id": "Andy_Griffith_The_Bighouse",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Alias Smith And Jones (1971-1973) - Complete Series",
-       "logo": "https://archive.org/services/img/Alias-Smith-And-Jones-1973",
-       "url": "https://archive.org/details/Alias-Smith-And-Jones-1973",
-       "date": null,
-       "plot": "All 50 episodes across 3 seasons. Alias Smith and Jones was a western show that aired between the years 1971 and 1973 on ABC.",
-       "page": "https://archive.org/details/Alias-Smith-And-Jones-1973",
-       "id": "Alias-Smith-And-Jones-1973",
        "duration": null,
        "resolve": "archive"
       },
@@ -5733,17 +5744,6 @@
        "plot": "Fourth season of Doctor Who with the First and Second Doctor.",
        "page": "https://archive.org/details/doctorwho_s04",
        "id": "doctorwho_s04",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ON THE BUSES (1969-73) (Full Series)",
-       "logo": "https://archive.org/services/img/on-the-buses-1969-73",
-       "url": "https://archive.org/details/on-the-buses-1969-73",
-       "date": null,
-       "plot": "Jack-the-lad bus driver and conductor Stan and Jack enjoy the female employees more than their work and Inspector Blake is relentless in his attempts to make their lives a misery.",
-       "page": "https://archive.org/details/on-the-buses-1969-73",
-       "id": "on-the-buses-1969-73",
        "duration": null,
        "resolve": "archive"
       },
@@ -5990,17 +5990,6 @@
        "resolve": "archive"
       },
       {
-       "name": "LIS",
-       "logo": "https://archive.org/services/img/L_I_S",
-       "url": "https://archive.org/details/L_I_S",
-       "date": null,
-       "plot": "LIS",
-       "page": "https://archive.org/details/L_I_S",
-       "id": "L_I_S",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Viv Visits Lucy",
        "logo": "https://archive.org/services/img/TLS_Viv_Visits_Lucy",
        "url": "https://archive.org/details/TLS_Viv_Visits_Lucy",
@@ -6030,6 +6019,17 @@
        "plot": "The Lucy Show ep Lucy Meets Robert Goulet",
        "page": "https://archive.org/details/TLS_Lucy_Meets_Robert_Goulet",
        "id": "TLS_Lucy_Meets_Robert_Goulet",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "LIS",
+       "logo": "https://archive.org/services/img/L_I_S",
+       "url": "https://archive.org/details/L_I_S",
+       "date": null,
+       "plot": "LIS",
+       "page": "https://archive.org/details/L_I_S",
+       "id": "L_I_S",
        "duration": null,
        "resolve": "archive"
       },
@@ -6122,17 +6122,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Sharp Shootin' Annie",
-       "logo": "https://archive.org/services/img/Annie_Oakley_Sharp_Shootin_Annie",
-       "url": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
-       "date": null,
-       "plot": "Annie Oakley Ep. Sharp Shootin' Annie",
-       "page": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
-       "id": "Annie_Oakley_Sharp_Shootin_Annie",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Avengers - Complete Season 4 (24 Episodes) (restored, colorized) (1966, TV series)",
        "logo": "https://archive.org/services/img/the-avengers-s-4e-1",
        "url": "https://archive.org/details/the-avengers-s-4e-1",
@@ -6140,6 +6129,17 @@
        "plot": "The Avengers is a British espionage television series, created in 1961, that ran for 161 episodes until 1969. It initially focused on David Keel (Ian Hendry), aided by John Steed (Patrick Macnee). Hendry left after the first series; Steed then became the main character, partnered with a succession of assistants. His most famous assistants were intelligent, stylish, and assertive women: Cathy Gale (Honor Blackman), Emma Peel (Diana Rigg), and Tara King (Linda Thorson). Dresses and suits for the series were made by Pierre Cardin. The Avengers was shown in more than 90 countries. ITV produced a s",
        "page": "https://archive.org/details/the-avengers-s-4e-1",
        "id": "the-avengers-s-4e-1",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Sharp Shootin' Annie",
+       "logo": "https://archive.org/services/img/Annie_Oakley_Sharp_Shootin_Annie",
+       "url": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
+       "date": null,
+       "plot": "Annie Oakley Ep. Sharp Shootin' Annie",
+       "page": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
+       "id": "Annie_Oakley_Sharp_Shootin_Annie",
        "duration": null,
        "resolve": "archive"
       },
@@ -6155,17 +6155,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bonanza - Death At Dawn",
-       "logo": "https://archive.org/services/img/Bonanza-DeathAtDawn",
-       "url": "https://archive.org/details/Bonanza-DeathAtDawn",
-       "date": null,
-       "plot": "Set in Nevada in the 1860's, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and",
-       "page": "https://archive.org/details/Bonanza-DeathAtDawn",
-       "id": "Bonanza-DeathAtDawn",
-       "duration": "49:37",
-       "resolve": "archive"
-      },
-      {
        "name": "Road To Nariobi",
        "logo": "https://archive.org/services/img/Jack_Benny_-_Road_To_Nariobi",
        "url": "https://archive.org/details/Jack_Benny_-_Road_To_Nariobi",
@@ -6174,6 +6163,17 @@
        "page": "https://archive.org/details/Jack_Benny_-_Road_To_Nariobi",
        "id": "Jack_Benny_-_Road_To_Nariobi",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bonanza - Death At Dawn",
+       "logo": "https://archive.org/services/img/Bonanza-DeathAtDawn",
+       "url": "https://archive.org/details/Bonanza-DeathAtDawn",
+       "date": null,
+       "plot": "Set in Nevada in the 1860's, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and",
+       "page": "https://archive.org/details/Bonanza-DeathAtDawn",
+       "id": "Bonanza-DeathAtDawn",
+       "duration": "49:37",
        "resolve": "archive"
       },
       {
@@ -6261,6 +6261,17 @@
        "plot": "The Lucy Show ep Lucy and the Efficiency Expert",
        "page": "https://archive.org/details/TLS_Lucy_And_The_Efficiency_Expert",
        "id": "TLS_Lucy_And_The_Efficiency_Expert",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Alfred Hitchcock Presents - Complete Season 1 (39 Episodes) (restored, colorized) (1955, TV series)",
+       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "url": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "date": null,
+       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
+       "page": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "id": "alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -6419,17 +6430,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Opie and the Spoiled Kid",
-       "logo": "https://archive.org/services/img/Andy_Griffith_Opie_and_the_Spoiled_Kid",
-       "url": "https://archive.org/details/Andy_Griffith_Opie_and_the_Spoiled_Kid",
-       "date": null,
-       "plot": "Andy Griffith Episode, Opie and the Spoiled Kid",
-       "page": "https://archive.org/details/Andy_Griffith_Opie_and_the_Spoiled_Kid",
-       "id": "Andy_Griffith_Opie_and_the_Spoiled_Kid",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Outer Limits - Complete Season 1 (32 Episodes) (restored. colorized) (1963, TV Series)",
        "logo": "https://archive.org/services/img/the-outer-limits-s-1e-1-1963-colorized",
        "url": "https://archive.org/details/the-outer-limits-s-1e-1-1963-colorized",
@@ -6437,6 +6437,17 @@
        "plot": "The Outer Limits is an American television series that was broadcast on ABC . It is often compared to The Twilight Zone , but with a greater emphasis on science fiction stories (rather than stories of fantasy or the supernatural ). It is an anthology of self-contained episodes, sometimes with plot twists at their ends. In 1997, the episode \" The Zanti Misfits \" was ranked #98 on TV Guide's 100 Greatest Episodes of All Time. It was revived in 1995 , until its cancellation in 2002. In April 2019, a new revival was stated to be in development at a premium cable network. (Source: Wikipedia)",
        "page": "https://archive.org/details/the-outer-limits-s-1e-1-1963-colorized",
        "id": "the-outer-limits-s-1e-1-1963-colorized",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Opie and the Spoiled Kid",
+       "logo": "https://archive.org/services/img/Andy_Griffith_Opie_and_the_Spoiled_Kid",
+       "url": "https://archive.org/details/Andy_Griffith_Opie_and_the_Spoiled_Kid",
+       "date": null,
+       "plot": "Andy Griffith Episode, Opie and the Spoiled Kid",
+       "page": "https://archive.org/details/Andy_Griffith_Opie_and_the_Spoiled_Kid",
+       "id": "Andy_Griffith_Opie_and_the_Spoiled_Kid",
        "duration": null,
        "resolve": "archive"
       },
@@ -6672,13 +6683,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Big Producer",
-       "logo": "https://archive.org/services/img/Dragnet_The_Big_Producer",
-       "url": "https://archive.org/details/Dragnet_The_Big_Producer",
+       "name": "Robin_Hood_55_-_The_Dream",
+       "logo": "https://archive.org/services/img/Robin_Hood_55_-_The_Dream",
+       "url": "https://archive.org/details/Robin_Hood_55_-_The_Dream",
        "date": null,
-       "plot": "The Big Producer from the 1950's series Dragnet",
-       "page": "https://archive.org/details/Dragnet_The_Big_Producer",
-       "id": "Dragnet_The_Big_Producer",
+       "plot": "The Adventures Of Robin Hood season 2 ep16",
+       "page": "https://archive.org/details/Robin_Hood_55_-_The_Dream",
+       "id": "Robin_Hood_55_-_The_Dream",
        "duration": null,
        "resolve": "archive"
       },
@@ -6694,13 +6705,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Robin_Hood_55_-_The_Dream",
-       "logo": "https://archive.org/services/img/Robin_Hood_55_-_The_Dream",
-       "url": "https://archive.org/details/Robin_Hood_55_-_The_Dream",
+       "name": "The Big Producer",
+       "logo": "https://archive.org/services/img/Dragnet_The_Big_Producer",
+       "url": "https://archive.org/details/Dragnet_The_Big_Producer",
        "date": null,
-       "plot": "The Adventures Of Robin Hood season 2 ep16",
-       "page": "https://archive.org/details/Robin_Hood_55_-_The_Dream",
-       "id": "Robin_Hood_55_-_The_Dream",
+       "plot": "The Big Producer from the 1950's series Dragnet",
+       "page": "https://archive.org/details/Dragnet_The_Big_Producer",
+       "id": "Dragnet_The_Big_Producer",
        "duration": null,
        "resolve": "archive"
       },
@@ -6716,17 +6727,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bonanza - The Gunmen",
-       "logo": "https://archive.org/services/img/Bonanza-TheGunmen",
-       "url": "https://archive.org/details/Bonanza-TheGunmen",
-       "date": null,
-       "plot": "Set in Nevada in the 1860s, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and ",
-       "page": "https://archive.org/details/Bonanza-TheGunmen",
-       "id": "Bonanza-TheGunmen",
-       "duration": "49:05",
-       "resolve": "archive"
-      },
-      {
        "name": "Sherlock Holmes - The Case of Harry Crocker",
        "logo": "https://archive.org/services/img/SherlockHolmes-TheCaseOfHarryCrocker",
        "url": "https://archive.org/details/SherlockHolmes-TheCaseOfHarryCrocker",
@@ -6735,6 +6735,17 @@
        "page": "https://archive.org/details/SherlockHolmes-TheCaseOfHarryCrocker",
        "id": "SherlockHolmes-TheCaseOfHarryCrocker",
        "duration": "26:06",
+       "resolve": "archive"
+      },
+      {
+       "name": "Bonanza - The Gunmen",
+       "logo": "https://archive.org/services/img/Bonanza-TheGunmen",
+       "url": "https://archive.org/details/Bonanza-TheGunmen",
+       "date": null,
+       "plot": "Set in Nevada in the 1860s, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and ",
+       "page": "https://archive.org/details/Bonanza-TheGunmen",
+       "id": "Bonanza-TheGunmen",
+       "duration": "49:05",
        "resolve": "archive"
       },
       {
@@ -6859,17 +6870,6 @@
        "resolve": "archive"
       },
       {
-       "name": "ALF (Complete Series)",
-       "logo": "https://archive.org/services/img/alf-complete",
-       "url": "https://archive.org/details/alf-complete",
-       "date": null,
-       "plot": "Every Episode of ALF (1986-1990)",
-       "page": "https://archive.org/details/alf-complete",
-       "id": "alf-complete",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Invisible Man - Secret Experiment (1958)",
        "logo": "https://archive.org/services/img/InvisibleMan-SecretExperiment1958",
        "url": "https://archive.org/details/InvisibleMan-SecretExperiment1958",
@@ -6877,6 +6877,17 @@
        "plot": "First episode of the 1958 British television series \"H.G. Wells' The Invisible Man\". Not really anything to do with the Novel, the series is a fantasy-espionage series - like Danger Man or the Avengers with the added invisibility gimick.",
        "page": "https://archive.org/details/InvisibleMan-SecretExperiment1958",
        "id": "InvisibleMan-SecretExperiment1958",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "ALF (Complete Series)",
+       "logo": "https://archive.org/services/img/alf-complete",
+       "url": "https://archive.org/details/alf-complete",
+       "date": null,
+       "plot": "Every Episode of ALF (1986-1990)",
+       "page": "https://archive.org/details/alf-complete",
+       "id": "alf-complete",
        "duration": null,
        "resolve": "archive"
       },
@@ -7024,6 +7035,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Golden Palace",
+       "logo": "https://archive.org/services/img/the-golden-palace",
+       "url": "https://archive.org/details/the-golden-palace",
+       "date": null,
+       "plot": "The Golden Palace is an American sitcom television series produced as a sequel to The Golden Girls without Bea Arthur, that originally aired on CBS from September 1992 to May 1993. Not as popular as its predecessor, the series aired for a single 24-episode season and was cancelled by CBS. The Golden Palace begins where The Golden Girls had ended, in the quartet's now-sold Miami house. With Dorothy Zbornak having married and left in the previous series finale, the three remaining roommates (Sophia Petrillo, Rose Nylund, and Blanche Devereaux) decide to invest in a Miami hotel that is up for sal",
+       "page": "https://archive.org/details/the-golden-palace",
+       "id": "the-golden-palace",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Jed Buys Stock",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
@@ -7046,13 +7068,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Vegas$ - Season 2 - TV Series - MP4",
-       "logo": "https://archive.org/services/img/vegas-season-2-tv-series-mp4",
-       "url": "https://archive.org/details/vegas-season-2-tv-series-mp4",
+       "name": "Buck Rogers season 2",
+       "logo": "https://archive.org/services/img/buck-rogers-s-2-episode-06-the-golden-man-3",
+       "url": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
        "date": null,
-       "plot": "Vegas$ - Season 2 - TV Series - MP4 Video Size: 640x480 -- Vegas (stylized as Vega$) is an American private detective crime drama television series that aired on ABC from April 25, 1978, to June 3, 1981. Vega$ was produced by Aaron Spelling, and created by Michael Mann. The series (with the exception of special episodes filmed in Hawaii and San Francisco) was filmed in its entirety in Las Vegas, Nevada. The show stars Robert Urich as private detective Dan Tanna, who drove to his assignments around the streets of Las Vegas in a red 1957 Ford Thunderbird convertible. Working for a wide variety o",
-       "page": "https://archive.org/details/vegas-season-2-tv-series-mp4",
-       "id": "vegas-season-2-tv-series-mp4",
+       "plot": "Season 2 of buck Rogers .",
+       "page": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
+       "id": "buck-rogers-s-2-episode-06-the-golden-man-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -7068,6 +7090,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Vegas$ - Season 2 - TV Series - MP4",
+       "logo": "https://archive.org/services/img/vegas-season-2-tv-series-mp4",
+       "url": "https://archive.org/details/vegas-season-2-tv-series-mp4",
+       "date": null,
+       "plot": "Vegas$ - Season 2 - TV Series - MP4 Video Size: 640x480 -- Vegas (stylized as Vega$) is an American private detective crime drama television series that aired on ABC from April 25, 1978, to June 3, 1981. Vega$ was produced by Aaron Spelling, and created by Michael Mann. The series (with the exception of special episodes filmed in Hawaii and San Francisco) was filmed in its entirety in Las Vegas, Nevada. The show stars Robert Urich as private detective Dan Tanna, who drove to his assignments around the streets of Las Vegas in a red 1957 Ford Thunderbird convertible. Working for a wide variety o",
+       "page": "https://archive.org/details/vegas-season-2-tv-series-mp4",
+       "id": "vegas-season-2-tv-series-mp4",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Mickey Rooney Show Misc 01",
        "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_01",
        "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_01",
@@ -7075,6 +7108,17 @@
        "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 01 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_01",
        "id": "The_Mickey_Rooney_Show_Misc_ep_01",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Twilight Zone – Complete Season 3 (37 episodes) (restored, colorized) (1961, TV series)",
+       "logo": "https://archive.org/services/img/the-twilight-zone-s-3e-1-colorized-720p-hd",
+       "url": "https://archive.org/details/the-twilight-zone-s-3e-1-colorized-720p-hd",
+       "date": null,
+       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
+       "page": "https://archive.org/details/the-twilight-zone-s-3e-1-colorized-720p-hd",
+       "id": "the-twilight-zone-s-3e-1-colorized-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -7101,17 +7145,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jethro Goes To School",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep08 Jethro Goes To School",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
-       "id": "Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "\"The Adventures of Ozzie and Harriet\" 1956 Christmas episode",
        "logo": "https://archive.org/services/img/Ozzie_and_Harriet_Christmas",
        "url": "https://archive.org/details/Ozzie_and_Harriet_Christmas",
@@ -7120,6 +7153,17 @@
        "page": "https://archive.org/details/Ozzie_and_Harriet_Christmas",
        "id": "Ozzie_and_Harriet_Christmas",
        "duration": "Approx 30 Minutes",
+       "resolve": "archive"
+      },
+      {
+       "name": "Jethro Goes To School",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep08 Jethro Goes To School",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
+       "id": "Beverly_Hillbillies_Ep08_Jethro_Goes_To_School",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -7145,17 +7189,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Twilight Zone – Complete Season 3 (37 episodes) (restored, colorized) (1961, TV series)",
-       "logo": "https://archive.org/services/img/the-twilight-zone-s-3e-1-colorized-720p-hd",
-       "url": "https://archive.org/details/the-twilight-zone-s-3e-1-colorized-720p-hd",
-       "date": null,
-       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
-       "page": "https://archive.org/details/the-twilight-zone-s-3e-1-colorized-720p-hd",
-       "id": "the-twilight-zone-s-3e-1-colorized-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Newhart Season 1",
        "logo": "https://archive.org/services/img/NewhartSeries",
        "url": "https://archive.org/details/NewhartSeries",
@@ -7163,17 +7196,6 @@
        "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
        "page": "https://archive.org/details/NewhartSeries",
        "id": "NewhartSeries",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Buck Rogers season 2",
-       "logo": "https://archive.org/services/img/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "url": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "date": null,
-       "plot": "Season 2 of buck Rogers .",
-       "page": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "id": "buck-rogers-s-2-episode-06-the-golden-man-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -7200,17 +7222,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Flash Gordon VCD",
-       "logo": "https://archive.org/services/img/Flash_Gordon_VCD-001",
-       "url": "https://archive.org/details/Flash_Gordon_VCD-001",
-       "date": null,
-       "plot": "Intergalactic super-hero Flash Gordon teams up with the brilliant Dr. Zharkov and the lovely Dale Arden to fight evil-doers wherever they are. They take on androids, death rays, and nasty arch-criminals bent on taking over the world. Have no fear, Flash is here! Episodes: 1 Flash Gordon and the Planet of Death (1954) 2 Deadline at Noon (1955) 3 Subworld Revenge (1955) This is the mpg file used to make my Flash_Gordon_VCD-001 Nero Image file Torrent.",
-       "page": "https://archive.org/details/Flash_Gordon_VCD-001",
-       "id": "Flash_Gordon_VCD-001",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Big Cast",
        "logo": "https://archive.org/services/img/Dragnet_TheBigCast",
        "url": "https://archive.org/details/Dragnet_TheBigCast",
@@ -7218,6 +7229,17 @@
        "plot": "The Big Cast from the 1950's series Dragnet.",
        "page": "https://archive.org/details/Dragnet_TheBigCast",
        "id": "Dragnet_TheBigCast",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hill street blues Season 5",
+       "logo": "https://archive.org/services/img/hill.street.blues.s-05",
+       "url": "https://archive.org/details/hill.street.blues.s-05",
+       "date": null,
+       "plot": "The Complete Season 5",
+       "page": "https://archive.org/details/hill.street.blues.s-05",
+       "id": "hill.street.blues.s-05",
        "duration": null,
        "resolve": "archive"
       },
@@ -7244,17 +7266,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hill street blues Season 5",
-       "logo": "https://archive.org/services/img/hill.street.blues.s-05",
-       "url": "https://archive.org/details/hill.street.blues.s-05",
-       "date": null,
-       "plot": "The Complete Season 5",
-       "page": "https://archive.org/details/hill.street.blues.s-05",
-       "id": "hill.street.blues.s-05",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Andys English Valet",
        "logo": "https://archive.org/services/img/Andy_Griffith_Andys_English_Valet",
        "url": "https://archive.org/details/Andy_Griffith_Andys_English_Valet",
@@ -7273,6 +7284,17 @@
        "plot": "A sexy action series about the activities of seven female detectives working in the detective agency 'Super Girl Seven', led by Yuko Hirose (played by Yoko Nogiwa), who quit her job as a police officer.",
        "page": "https://archive.org/details/47_20230622",
        "id": "47_20230622",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Flash Gordon VCD",
+       "logo": "https://archive.org/services/img/Flash_Gordon_VCD-001",
+       "url": "https://archive.org/details/Flash_Gordon_VCD-001",
+       "date": null,
+       "plot": "Intergalactic super-hero Flash Gordon teams up with the brilliant Dr. Zharkov and the lovely Dale Arden to fight evil-doers wherever they are. They take on androids, death rays, and nasty arch-criminals bent on taking over the world. Have no fear, Flash is here! Episodes: 1 Flash Gordon and the Planet of Death (1954) 2 Deadline at Noon (1955) 3 Subworld Revenge (1955) This is the mpg file used to make my Flash_Gordon_VCD-001 Nero Image file Torrent.",
+       "page": "https://archive.org/details/Flash_Gordon_VCD-001",
+       "id": "Flash_Gordon_VCD-001",
        "duration": null,
        "resolve": "archive"
       },
@@ -7464,17 +7486,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Elly Races Jethrine",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep11 Elly Races Jethrine",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
-       "id": "Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet : The Big Oskar",
        "logo": "https://archive.org/services/img/Dragnet_The_Big_Oskar",
        "url": "https://archive.org/details/Dragnet_The_Big_Oskar",
@@ -7482,6 +7493,17 @@
        "plot": "The Big Oskar from the 1950's series Dragnet",
        "page": "https://archive.org/details/Dragnet_The_Big_Oskar",
        "id": "Dragnet_The_Big_Oskar",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Elly Races Jethrine",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep11 Elly Races Jethrine",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
+       "id": "Beverly_Hillbillies_Ep11_Elly_Races_Jethrine",
        "duration": null,
        "resolve": "archive"
       },
@@ -7508,17 +7530,6 @@
        "resolve": "archive"
       },
       {
-       "name": "RED NIGHTMARE 1962",
-       "logo": "https://archive.org/services/img/RedMenace",
-       "url": "https://archive.org/details/RedMenace",
-       "date": null,
-       "plot": "Host Jack Webb tells of what America would be like under communism. Produced in the early sixties,this is a frightening tale of a typical American family, and what that same family would look like under the \"Red Nightmare\". Just the facts. mam. One note: After reviewing some of the comments made concerning this film, I feel compelled to state the following: Before anyone criticizes this film, you have to judge it in terms of the the time it was produced. Anyone of us who lived through the cold war can well remember the strong concern (or fear or paranoia if you like) that was ever present at t",
-       "page": "https://archive.org/details/RedMenace",
-       "id": "RedMenace",
-       "duration": "28:43",
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet: The Big Children",
        "logo": "https://archive.org/services/img/DragnetTheBigChildren",
        "url": "https://archive.org/details/DragnetTheBigChildren",
@@ -7530,6 +7541,17 @@
        "resolve": "archive"
       },
       {
+       "name": "RED NIGHTMARE 1962",
+       "logo": "https://archive.org/services/img/RedMenace",
+       "url": "https://archive.org/details/RedMenace",
+       "date": null,
+       "plot": "Host Jack Webb tells of what America would be like under communism. Produced in the early sixties,this is a frightening tale of a typical American family, and what that same family would look like under the \"Red Nightmare\". Just the facts. mam. One note: After reviewing some of the comments made concerning this film, I feel compelled to state the following: Before anyone criticizes this film, you have to judge it in terms of the the time it was produced. Anyone of us who lived through the cold war can well remember the strong concern (or fear or paranoia if you like) that was ever present at t",
+       "page": "https://archive.org/details/RedMenace",
+       "id": "RedMenace",
+       "duration": "28:43",
+       "resolve": "archive"
+      },
+      {
        "name": "Sherlock Holmes 1954-55",
        "logo": "https://archive.org/services/img/SherlockHolmes1954-55",
        "url": "https://archive.org/details/SherlockHolmes1954-55",
@@ -7537,61 +7559,6 @@
        "plot": "Sherlock Holmes episodes starring Ronald Howard. The only American Sherlock Holmes. I don't think Lucy counts.",
        "page": "https://archive.org/details/SherlockHolmes1954-55",
        "id": "SherlockHolmes1954-55",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Maid Marion",
-       "logo": "https://archive.org/services/img/Robin_Hood_05_Maid_Marian",
-       "url": "https://archive.org/details/Robin_Hood_05_Maid_Marian",
-       "date": null,
-       "plot": "The Adventures Of Robin Hood ep 05 Maid Marion",
-       "page": "https://archive.org/details/Robin_Hood_05_Maid_Marian",
-       "id": "Robin_Hood_05_Maid_Marian",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "''You Bet Your Life with Groucho Marx'' - Secret Word Clock",
-       "logo": "https://archive.org/services/img/You_Bet_Your_Life_Clock",
-       "url": "https://archive.org/details/You_Bet_Your_Life_Clock",
-       "date": null,
-       "plot": "An episode of Groucho Marx's popular 1950's Television series, \"You Bet Your Life\", which aired from 1950 to 1961. A 'comedic quiz show\", it proved an instant hit with both viewers and critics. As the series was produced on film, many episodes still exist. Even today, you can find this series in repeats due to it's public domain status. This episode is complete with DeSoto commercials. It was one of many non-rigged quiz shows of the 1950's which suffered in the ratings due to the scandals surrounding \"Twenty One\", \"The $64,000 Question\" and \"Dotto\".",
-       "page": "https://archive.org/details/You_Bet_Your_Life_Clock",
-       "id": "You_Bet_Your_Life_Clock",
-       "duration": "29:30",
-       "resolve": "archive"
-      },
-      {
-       "name": "Miss Television 1950 Contest",
-       "logo": "https://archive.org/services/img/MissTelevision1950Contest",
-       "url": "https://archive.org/details/MissTelevision1950Contest",
-       "date": null,
-       "plot": "Miss U.S.Television 1950 Grand Finals.",
-       "page": "https://archive.org/details/MissTelevision1950Contest",
-       "id": "MissTelevision1950Contest",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Golden Palace",
-       "logo": "https://archive.org/services/img/the-golden-palace",
-       "url": "https://archive.org/details/the-golden-palace",
-       "date": null,
-       "plot": "The Golden Palace is an American sitcom television series produced as a sequel to The Golden Girls without Bea Arthur, that originally aired on CBS from September 1992 to May 1993. Not as popular as its predecessor, the series aired for a single 24-episode season and was cancelled by CBS. The Golden Palace begins where The Golden Girls had ended, in the quartet's now-sold Miami house. With Dorothy Zbornak having married and left in the previous series finale, the three remaining roommates (Sophia Petrillo, Rose Nylund, and Blanche Devereaux) decide to invest in a Miami hotel that is up for sal",
-       "page": "https://archive.org/details/the-golden-palace",
-       "id": "the-golden-palace",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Hard Rock Trail",
-       "logo": "https://archive.org/services/img/Annie_Oakley_Hard_Rock_Trail",
-       "url": "https://archive.org/details/Annie_Oakley_Hard_Rock_Trail",
-       "date": null,
-       "plot": "Annie Oakley Ep Hard Rock Trail",
-       "page": "https://archive.org/details/Annie_Oakley_Hard_Rock_Trail",
-       "id": "Annie_Oakley_Hard_Rock_Trail",
        "duration": null,
        "resolve": "archive"
       },
@@ -7607,6 +7574,50 @@
        "resolve": "archive"
       },
       {
+       "name": "Maid Marion",
+       "logo": "https://archive.org/services/img/Robin_Hood_05_Maid_Marian",
+       "url": "https://archive.org/details/Robin_Hood_05_Maid_Marian",
+       "date": null,
+       "plot": "The Adventures Of Robin Hood ep 05 Maid Marion",
+       "page": "https://archive.org/details/Robin_Hood_05_Maid_Marian",
+       "id": "Robin_Hood_05_Maid_Marian",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Miss Television 1950 Contest",
+       "logo": "https://archive.org/services/img/MissTelevision1950Contest",
+       "url": "https://archive.org/details/MissTelevision1950Contest",
+       "date": null,
+       "plot": "Miss U.S.Television 1950 Grand Finals.",
+       "page": "https://archive.org/details/MissTelevision1950Contest",
+       "id": "MissTelevision1950Contest",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "''You Bet Your Life with Groucho Marx'' - Secret Word Clock",
+       "logo": "https://archive.org/services/img/You_Bet_Your_Life_Clock",
+       "url": "https://archive.org/details/You_Bet_Your_Life_Clock",
+       "date": null,
+       "plot": "An episode of Groucho Marx's popular 1950's Television series, \"You Bet Your Life\", which aired from 1950 to 1961. A 'comedic quiz show\", it proved an instant hit with both viewers and critics. As the series was produced on film, many episodes still exist. Even today, you can find this series in repeats due to it's public domain status. This episode is complete with DeSoto commercials. It was one of many non-rigged quiz shows of the 1950's which suffered in the ratings due to the scandals surrounding \"Twenty One\", \"The $64,000 Question\" and \"Dotto\".",
+       "page": "https://archive.org/details/You_Bet_Your_Life_Clock",
+       "id": "You_Bet_Your_Life_Clock",
+       "duration": "29:30",
+       "resolve": "archive"
+      },
+      {
+       "name": "Hard Rock Trail",
+       "logo": "https://archive.org/services/img/Annie_Oakley_Hard_Rock_Trail",
+       "url": "https://archive.org/details/Annie_Oakley_Hard_Rock_Trail",
+       "date": null,
+       "plot": "Annie Oakley Ep Hard Rock Trail",
+       "page": "https://archive.org/details/Annie_Oakley_Hard_Rock_Trail",
+       "id": "Annie_Oakley_Hard_Rock_Trail",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "NBC News (17/March/1949)",
        "logo": "https://archive.org/services/img/NbcNews17march1949",
        "url": "https://archive.org/details/NbcNews17march1949",
@@ -7618,17 +7629,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jeds Dilemma",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep17 Jeds Dilemma",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
-       "id": "Beverly_Hillbillies_Ep17_Jeds_Dilemma",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet: The Big Lamp",
        "logo": "https://archive.org/services/img/DragnetTheBigLamp",
        "url": "https://archive.org/details/DragnetTheBigLamp",
@@ -7637,6 +7637,17 @@
        "page": "https://archive.org/details/DragnetTheBigLamp",
        "id": "DragnetTheBigLamp",
        "duration": "25:40",
+       "resolve": "archive"
+      },
+      {
+       "name": "Jeds Dilemma",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep17 Jeds Dilemma",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep17_Jeds_Dilemma",
+       "id": "Beverly_Hillbillies_Ep17_Jeds_Dilemma",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -7680,17 +7691,6 @@
        "plot": "Beverly Hillbillies Ep15 Jed Rescues Pearl",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep15_Jed_Rescues_Pearl",
        "id": "Beverly_Hillbillies_Ep15_Jed_Rescues_Pearl",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Alfred Hitchcock Presents - Complete Season 1 (39 Episodes) (restored, colorized) (1955, TV series)",
-       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "url": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "date": null,
-       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
-       "page": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "id": "alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -7794,13 +7794,13 @@
        "resolve": "archive"
       },
       {
-       "name": "No Place Like Home",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "name": "Tales From The Darkside S01 (1983-1985) [EN]",
+       "logo": "https://archive.org/services/img/tales-from-the-darkside-s01-en",
+       "url": "https://archive.org/details/tales-from-the-darkside-s01-en",
        "date": null,
-       "plot": "Beverly Hillbillies Ep14 No Place Like Home",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
-       "id": "Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "plot": "Tales from the Darkside - S01E00 - Trick or Treat (Pilot) [EN] Tales from the Darkside - S01E01 - The New Man [EN] Tales from the Darkside - S01E02 - I'll Give You a Million [EN] Tales from the Darkside - S01E03 - Pain Killer [EN] Tales from the Darkside - S01E04 - The Odds [EN] Tales from the Darkside - S01E05 - Mookie and Pookie [EN] Tales from the Darkside - S01E06 - Slippage [EN] Tales from the Darkside - S01E07 - Inside the Closet [EN] Tales from the Darkside - S01E08 - The Word Processor of the Gods [EN] Tales from the Darkside - S01E09 - A Case of the Stubborns [EN] Tales from the Darks",
+       "page": "https://archive.org/details/tales-from-the-darkside-s01-en",
+       "id": "tales-from-the-darkside-s01-en",
        "duration": null,
        "resolve": "archive"
       },
@@ -7816,6 +7816,17 @@
        "resolve": "archive"
       },
       {
+       "name": "No Place Like Home",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep14 No Place Like Home",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "id": "Beverly_Hillbillies_Ep14_No_Place_Like_Home",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Jethro's First Love",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep42_Jethros_First_Love",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep42_Jethros_First_Love",
@@ -7823,17 +7834,6 @@
        "plot": "Beverly Hillbillies Ep 42 Jethro's First Love",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep42_Jethros_First_Love",
        "id": "Beverly_Hillbillies_Ep42_Jethros_First_Love",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Tales From The Darkside S01 (1983-1985) [EN]",
-       "logo": "https://archive.org/services/img/tales-from-the-darkside-s01-en",
-       "url": "https://archive.org/details/tales-from-the-darkside-s01-en",
-       "date": null,
-       "plot": "Tales from the Darkside - S01E00 - Trick or Treat (Pilot) [EN] Tales from the Darkside - S01E01 - The New Man [EN] Tales from the Darkside - S01E02 - I'll Give You a Million [EN] Tales from the Darkside - S01E03 - Pain Killer [EN] Tales from the Darkside - S01E04 - The Odds [EN] Tales from the Darkside - S01E05 - Mookie and Pookie [EN] Tales from the Darkside - S01E06 - Slippage [EN] Tales from the Darkside - S01E07 - Inside the Closet [EN] Tales from the Darkside - S01E08 - The Word Processor of the Gods [EN] Tales from the Darkside - S01E09 - A Case of the Stubborns [EN] Tales from the Darks",
-       "page": "https://archive.org/details/tales-from-the-darkside-s01-en",
-       "id": "tales-from-the-darkside-s01-en",
        "duration": null,
        "resolve": "archive"
       },
@@ -7871,17 +7871,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Pledge of Allegiance",
-       "logo": "https://archive.org/services/img/PledgeOfAllegiance",
-       "url": "https://archive.org/details/PledgeOfAllegiance",
-       "date": null,
-       "plot": "From Red Skelton Show 1969.",
-       "page": "https://archive.org/details/PledgeOfAllegiance",
-       "id": "PledgeOfAllegiance",
-       "duration": "4:09",
-       "resolve": "archive"
-      },
-      {
        "name": "Gang Busters! (1954/55) created by Phillips H. Lord",
        "logo": "https://archive.org/services/img/GangBusters195455CreatedByPhillipsH.Lord",
        "url": "https://archive.org/details/GangBusters195455CreatedByPhillipsH.Lord",
@@ -7890,6 +7879,17 @@
        "page": "https://archive.org/details/GangBusters195455CreatedByPhillipsH.Lord",
        "id": "GangBusters195455CreatedByPhillipsH.Lord",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Pledge of Allegiance",
+       "logo": "https://archive.org/services/img/PledgeOfAllegiance",
+       "url": "https://archive.org/details/PledgeOfAllegiance",
+       "date": null,
+       "plot": "From Red Skelton Show 1969.",
+       "page": "https://archive.org/details/PledgeOfAllegiance",
+       "id": "PledgeOfAllegiance",
+       "duration": "4:09",
        "resolve": "archive"
       },
       {
@@ -7948,17 +7948,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Design for War",
-       "logo": "https://archive.org/services/img/VAS_01_Design_For_War",
-       "url": "https://archive.org/details/VAS_01_Design_For_War",
-       "date": null,
-       "plot": "Victory At Sea ep 01 Design for War",
-       "page": "https://archive.org/details/VAS_01_Design_For_War",
-       "id": "VAS_01_Design_For_War",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Climax!: Casino Royale",
        "logo": "https://archive.org/services/img/ClimaxCasinoRoyale",
        "url": "https://archive.org/details/ClimaxCasinoRoyale",
@@ -7967,6 +7956,17 @@
        "page": "https://archive.org/details/ClimaxCasinoRoyale",
        "id": "ClimaxCasinoRoyale",
        "duration": "51:49",
+       "resolve": "archive"
+      },
+      {
+       "name": "Design for War",
+       "logo": "https://archive.org/services/img/VAS_01_Design_For_War",
+       "url": "https://archive.org/details/VAS_01_Design_For_War",
+       "date": null,
+       "plot": "Victory At Sea ep 01 Design for War",
+       "page": "https://archive.org/details/VAS_01_Design_For_War",
+       "id": "VAS_01_Design_For_War",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8058,17 +8058,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Super Dave Osborne Show",
-       "logo": "https://archive.org/services/img/the-super-dave-osborne-show",
-       "url": "https://archive.org/details/the-super-dave-osborne-show",
-       "date": null,
-       "plot": "Super Dave (also known as The Super Dave Osborne Show) is a Canadian/American variety show starring and hosted by the fictional character Super Dave Osborne (played by Bob Einstein). It ran from 1987 to 1991 on Showtime in the United States and the Global Television Network in Canada.",
-       "page": "https://archive.org/details/the-super-dave-osborne-show",
-       "id": "the-super-dave-osborne-show",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet: The Big Will",
        "logo": "https://archive.org/services/img/DragnetTheBigWill",
        "url": "https://archive.org/details/DragnetTheBigWill",
@@ -8077,6 +8066,17 @@
        "page": "https://archive.org/details/DragnetTheBigWill",
        "id": "DragnetTheBigWill",
        "duration": "26:02",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Super Dave Osborne Show",
+       "logo": "https://archive.org/services/img/the-super-dave-osborne-show",
+       "url": "https://archive.org/details/the-super-dave-osborne-show",
+       "date": null,
+       "plot": "Super Dave (also known as The Super Dave Osborne Show) is a Canadian/American variety show starring and hosted by the fictional character Super Dave Osborne (played by Bob Einstein). It ran from 1987 to 1991 on Showtime in the United States and the Global Television Network in Canada.",
+       "page": "https://archive.org/details/the-super-dave-osborne-show",
+       "id": "the-super-dave-osborne-show",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8135,17 +8135,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Family Tree",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep25_The_Family_Tree",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep25_The_Family_Tree",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep25 The Family Tree",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep25_The_Family_Tree",
-       "id": "Beverly_Hillbillies_Ep25_The_Family_Tree",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Big Break",
        "logo": "https://archive.org/services/img/Dragnet_TheBigBreak",
        "url": "https://archive.org/details/Dragnet_TheBigBreak",
@@ -8153,6 +8142,28 @@
        "plot": "The Big Break from the 1950's Dragnet Series",
        "page": "https://archive.org/details/Dragnet_TheBigBreak",
        "id": "Dragnet_TheBigBreak",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Galactica 1980",
+       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "date": null,
+       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
+       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Family Tree",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep25_The_Family_Tree",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep25_The_Family_Tree",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep25 The Family Tree",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep25_The_Family_Tree",
+       "id": "Beverly_Hillbillies_Ep25_The_Family_Tree",
        "duration": null,
        "resolve": "archive"
       },
@@ -8197,17 +8208,6 @@
        "plot": "Beverly Hillbillies Ep 52 The Giant JackRabbit",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep52_The_Giant_JackRabbit",
        "id": "Beverly_Hillbillies_Ep52_The_Giant_JackRabbit",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Galactica 1980",
-       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "date": null,
-       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
-       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
        "duration": null,
        "resolve": "archive"
       },
@@ -8410,6 +8410,28 @@
        "resolve": "archive"
       },
       {
+       "name": "Tales of Tomorrow - The Window",
+       "logo": "https://archive.org/services/img/TalesOfTomorrow-LostPlanet",
+       "url": "https://archive.org/details/TalesOfTomorrow-LostPlanet",
+       "date": null,
+       "plot": "Last one I have. Kind of cool to see a 1950's TV studio step outside of the box. An early experiment in TV.",
+       "page": "https://archive.org/details/TalesOfTomorrow-LostPlanet",
+       "id": "TalesOfTomorrow-LostPlanet",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dragnet: The Big Lease",
+       "logo": "https://archive.org/services/img/DragnetTheBigLease",
+       "url": "https://archive.org/details/DragnetTheBigLease",
+       "date": null,
+       "plot": "Joe Friday and Frank Smith search for a missing landlord. Season 2, Episode 27 (May 14, 1953)",
+       "page": "https://archive.org/details/DragnetTheBigLease",
+       "id": "DragnetTheBigLease",
+       "duration": "26:04",
+       "resolve": "archive"
+      },
+      {
        "name": "\"What's My Line\"",
        "logo": "https://archive.org/services/img/whatsMyLine",
        "url": "https://archive.org/details/whatsMyLine",
@@ -8443,17 +8465,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dragnet: The Big Lease",
-       "logo": "https://archive.org/services/img/DragnetTheBigLease",
-       "url": "https://archive.org/details/DragnetTheBigLease",
-       "date": null,
-       "plot": "Joe Friday and Frank Smith search for a missing landlord. Season 2, Episode 27 (May 14, 1953)",
-       "page": "https://archive.org/details/DragnetTheBigLease",
-       "id": "DragnetTheBigLease",
-       "duration": "26:04",
-       "resolve": "archive"
-      },
-      {
        "name": "Bonanza - Breed Of Violence",
        "logo": "https://archive.org/services/img/Bonanza_-_Breed_Of_Violence",
        "url": "https://archive.org/details/Bonanza_-_Breed_Of_Violence",
@@ -8472,17 +8483,6 @@
        "plot": "Beverly Hillbillies Ep 37 Jed Gets The Misery",
        "page": "https://archive.org/details/bBeverly_Hillbillies_Ep37__Jed_Gets_The_Misery",
        "id": "bBeverly_Hillbillies_Ep37__Jed_Gets_The_Misery",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Tales of Tomorrow - The Window",
-       "logo": "https://archive.org/services/img/TalesOfTomorrow-LostPlanet",
-       "url": "https://archive.org/details/TalesOfTomorrow-LostPlanet",
-       "date": null,
-       "plot": "Last one I have. Kind of cool to see a 1950's TV studio step outside of the box. An early experiment in TV.",
-       "page": "https://archive.org/details/TalesOfTomorrow-LostPlanet",
-       "id": "TalesOfTomorrow-LostPlanet",
        "duration": null,
        "resolve": "archive"
       },
@@ -8520,17 +8520,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Clampetts Go Hollywood",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep 45 The Clampetts Go Hollywood",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
-       "id": "Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Mickey Rooney Show Misc 02",
        "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_02",
        "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_02",
@@ -8542,6 +8531,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Clampetts Go Hollywood",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep 45 The Clampetts Go Hollywood",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
+       "id": "Beverly_Hillbillies_Ep45_The_Clampetts_Go_Hollywood",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Dick Van Dyke Show - Season 3 of 5 - MKV",
        "logo": "https://archive.org/services/img/the-dick-van-dyke-show-season-3-of-5-mkv",
        "url": "https://archive.org/details/the-dick-van-dyke-show-season-3-of-5-mkv",
@@ -8549,6 +8549,17 @@
        "plot": "The Dick Van Dyke Show - Season 3 of 5 - MKV Blu-Ray Source Video Size: 1440x1080 The Dick Van Dyke Show is an American television sitcom that initially aired on CBS from October 3, 1961, to June 1, 1966, with a total of 158 half-hour episodes spanning five seasons. It was produced by Calvada Productions in association with the CBS Television Network and Desilu Studios. The show was created by Carl Reiner and starred Dick Van Dyke, Rose Marie, Morey Amsterdam, Larry Mathews, and Mary Tyler Moore. It centered on the work and home life of television comedy writer Rob Petrie (Van Dyke). The show ",
        "page": "https://archive.org/details/the-dick-van-dyke-show-season-3-of-5-mkv",
        "id": "the-dick-van-dyke-show-season-3-of-5-mkv",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Friar Tuck",
+       "logo": "https://archive.org/services/img/Robin_Hood_04_Friar_Tuck",
+       "url": "https://archive.org/details/Robin_Hood_04_Friar_Tuck",
+       "date": null,
+       "plot": "The Adventures Of Robin Hood ep 04 Friar Tuck",
+       "page": "https://archive.org/details/Robin_Hood_04_Friar_Tuck",
+       "id": "Robin_Hood_04_Friar_Tuck",
        "duration": null,
        "resolve": "archive"
       },
@@ -8575,17 +8586,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Friar Tuck",
-       "logo": "https://archive.org/services/img/Robin_Hood_04_Friar_Tuck",
-       "url": "https://archive.org/details/Robin_Hood_04_Friar_Tuck",
-       "date": null,
-       "plot": "The Adventures Of Robin Hood ep 04 Friar Tuck",
-       "page": "https://archive.org/details/Robin_Hood_04_Friar_Tuck",
-       "id": "Robin_Hood_04_Friar_Tuck",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Goodbye Little John",
        "logo": "https://archive.org/services/img/The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
        "url": "https://archive.org/details/The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
@@ -8593,17 +8593,6 @@
        "plot": "The Adventures Of Robin Hood ep Goodbye Little John",
        "page": "https://archive.org/details/The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
        "id": "The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Duke Becomes A Father",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep 30 Duke Becomes A Father",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
-       "id": "Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
        "duration": null,
        "resolve": "archive"
       },
@@ -8616,6 +8605,17 @@
        "page": "https://archive.org/details/ShotgunSlade-FlowerOnBootHill",
        "id": "ShotgunSlade-FlowerOnBootHill",
        "duration": "25:53",
+       "resolve": "archive"
+      },
+      {
+       "name": "Duke Becomes A Father",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep 30 Duke Becomes A Father",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
+       "id": "Beverly_Hillbillies_Ep30_Duke_Becomes_A_Father",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8663,17 +8663,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Psychiatrist Gets Clampetted",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep 34 The Psychiatrist Gets Clampetted",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
-       "id": "Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "One Step Beyond - The Bride Possessed",
        "logo": "https://archive.org/services/img/OSB-TheBridePossessed",
        "url": "https://archive.org/details/OSB-TheBridePossessed",
@@ -8681,6 +8670,17 @@
        "plot": "One Step Beyond - Season one, episode one. A bride begins to predict details of an area she has never visited before, then acts strangely towards her new husband. Original airdate: 1/20/1959",
        "page": "https://archive.org/details/OSB-TheBridePossessed",
        "id": "OSB-TheBridePossessed",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Psychiatrist Gets Clampetted",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep 34 The Psychiatrist Gets Clampetted",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
+       "id": "Beverly_Hillbillies_Ep34_The_Psychiatrist_Gets_Clampetted",
        "duration": null,
        "resolve": "archive"
       },
@@ -8740,17 +8740,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jed Becomes A Banker",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep24 Jed Becomes A Banker",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
-       "id": "Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Big Lift",
        "logo": "https://archive.org/services/img/Dragnet_The_Big_Lift",
        "url": "https://archive.org/details/Dragnet_The_Big_Lift",
@@ -8758,6 +8747,17 @@
        "plot": "The Big Lift from the 1950's series Dragnet",
        "page": "https://archive.org/details/Dragnet_The_Big_Lift",
        "id": "Dragnet_The_Big_Lift",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jed Becomes A Banker",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep24 Jed Becomes A Banker",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
+       "id": "Beverly_Hillbillies_Ep24_Jed_Becomes_A_Banker",
        "duration": null,
        "resolve": "archive"
       },
@@ -8773,17 +8773,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jethros Friend",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep36_Jethros_Friend",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep36_Jethros_Friend",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep 36 Jethros Friend",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep36_Jethros_Friend",
-       "id": "Beverly_Hillbillies_Ep36_Jethros_Friend",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Checkmate",
        "logo": "https://archive.org/services/img/Robin_Hood_09_Checkmate",
        "url": "https://archive.org/details/Robin_Hood_09_Checkmate",
@@ -8791,6 +8780,17 @@
        "plot": "The Adventures Of Robin Hood ep 09 Checkmate",
        "page": "https://archive.org/details/Robin_Hood_09_Checkmate",
        "id": "Robin_Hood_09_Checkmate",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jethros Friend",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep36_Jethros_Friend",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep36_Jethros_Friend",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep 36 Jethros Friend",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep36_Jethros_Friend",
+       "id": "Beverly_Hillbillies_Ep36_Jethros_Friend",
        "duration": null,
        "resolve": "archive"
       },
@@ -8806,17 +8806,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Sherlock Holmes - Case of the Blind Mans Bluff",
-       "logo": "https://archive.org/services/img/SherlockHolmes-CaseOfTheBlindMansBluff",
-       "url": "https://archive.org/details/SherlockHolmes-CaseOfTheBlindMansBluff",
-       "date": null,
-       "plot": "Sherlock Holmes - Season 1, Episode 8",
-       "page": "https://archive.org/details/SherlockHolmes-CaseOfTheBlindMansBluff",
-       "id": "SherlockHolmes-CaseOfTheBlindMansBluff",
-       "duration": "26:34",
-       "resolve": "archive"
-      },
-      {
        "name": "Bob Goes To The Moon",
        "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
        "url": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
@@ -8825,6 +8814,17 @@
        "page": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
        "id": "Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Sherlock Holmes - Case of the Blind Mans Bluff",
+       "logo": "https://archive.org/services/img/SherlockHolmes-CaseOfTheBlindMansBluff",
+       "url": "https://archive.org/details/SherlockHolmes-CaseOfTheBlindMansBluff",
+       "date": null,
+       "plot": "Sherlock Holmes - Season 1, Episode 8",
+       "page": "https://archive.org/details/SherlockHolmes-CaseOfTheBlindMansBluff",
+       "id": "SherlockHolmes-CaseOfTheBlindMansBluff",
+       "duration": "26:34",
        "resolve": "archive"
       },
       {
@@ -8839,17 +8839,6 @@
        "resolve": "archive"
       },
       {
-       "name": "'Tales of Tomorrow' - What you need (1952)",
-       "logo": "https://archive.org/services/img/talesOfTomorrow-WhatYouNeed1952",
-       "url": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
-       "date": null,
-       "plot": "Episode \"What you need\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 8 February 1952 (Season 1, Episode 19). Cast: Billy Redfield, Edgar Stehli Directed by: Charles S. Dubin A 1959 'Twilight Zone' episode was also based on this short story by Lewis Padgett. Complete with original commercials.",
-       "page": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
-       "id": "talesOfTomorrow-WhatYouNeed1952",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Vigilante Story",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Vigilante_Story",
        "url": "https://archive.org/details/Cisco_Kid_-_Vigilante_Story",
@@ -8857,6 +8846,17 @@
        "plot": "The Cisco Kid ep Vigilante Story",
        "page": "https://archive.org/details/Cisco_Kid_-_Vigilante_Story",
        "id": "Cisco_Kid_-_Vigilante_Story",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "'Tales of Tomorrow' - What you need (1952)",
+       "logo": "https://archive.org/services/img/talesOfTomorrow-WhatYouNeed1952",
+       "url": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
+       "date": null,
+       "plot": "Episode \"What you need\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 8 February 1952 (Season 1, Episode 19). Cast: Billy Redfield, Edgar Stehli Directed by: Charles S. Dubin A 1959 'Twilight Zone' episode was also based on this short story by Lewis Padgett. Complete with original commercials.",
+       "page": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
+       "id": "talesOfTomorrow-WhatYouNeed1952",
        "duration": null,
        "resolve": "archive"
       },
@@ -8971,6 +8971,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Jack Benny Show from September 15 1953",
+       "logo": "https://archive.org/services/img/Jack_Benny_09_15_1953",
+       "url": "https://archive.org/details/Jack_Benny_09_15_1953",
+       "date": null,
+       "plot": "The Jack Benny Show from September 15 1953",
+       "page": "https://archive.org/details/Jack_Benny_09_15_1953",
+       "id": "Jack_Benny_09_15_1953",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Battle For Leyte Gulf",
        "logo": "https://archive.org/services/img/VAS_19_The_Battle_For_Leyte_Gulf",
        "url": "https://archive.org/details/VAS_19_The_Battle_For_Leyte_Gulf",
@@ -8993,17 +9004,6 @@
        "resolve": "archive"
       },
       {
-       "name": "''Frontier Doctor'' - Queen Of The Cimarron",
-       "logo": "https://archive.org/services/img/FrontierDoctorQueenOfTheCimarron",
-       "url": "https://archive.org/details/FrontierDoctorQueenOfTheCimarron",
-       "date": null,
-       "plot": "TV western series starring Rex Allen.",
-       "page": "https://archive.org/details/FrontierDoctorQueenOfTheCimarron",
-       "id": "FrontierDoctorQueenOfTheCimarron",
-       "duration": "26:14",
-       "resolve": "archive"
-      },
-      {
        "name": "Halloween Party",
        "logo": "https://archive.org/services/img/OZZIE_AND_HARRIET_ep_Halloween_Party",
        "url": "https://archive.org/details/OZZIE_AND_HARRIET_ep_Halloween_Party",
@@ -9015,6 +9015,17 @@
        "resolve": "archive"
       },
       {
+       "name": "''Frontier Doctor'' - Queen Of The Cimarron",
+       "logo": "https://archive.org/services/img/FrontierDoctorQueenOfTheCimarron",
+       "url": "https://archive.org/details/FrontierDoctorQueenOfTheCimarron",
+       "date": null,
+       "plot": "TV western series starring Rex Allen.",
+       "page": "https://archive.org/details/FrontierDoctorQueenOfTheCimarron",
+       "id": "FrontierDoctorQueenOfTheCimarron",
+       "duration": "26:14",
+       "resolve": "archive"
+      },
+      {
        "name": "Ghost Story",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Ghost_Story",
        "url": "https://archive.org/details/Cisco_Kid_-_Ghost_Story",
@@ -9022,17 +9033,6 @@
        "plot": "The Cisco Kid ep Ghost Story",
        "page": "https://archive.org/details/Cisco_Kid_-_Ghost_Story",
        "id": "Cisco_Kid_-_Ghost_Story",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Jack Benny Show from September 15 1953",
-       "logo": "https://archive.org/services/img/Jack_Benny_09_15_1953",
-       "url": "https://archive.org/details/Jack_Benny_09_15_1953",
-       "date": null,
-       "plot": "The Jack Benny Show from September 15 1953",
-       "page": "https://archive.org/details/Jack_Benny_09_15_1953",
-       "id": "Jack_Benny_09_15_1953",
        "duration": null,
        "resolve": "archive"
       },
@@ -9070,6 +9070,28 @@
        "resolve": "archive"
       },
       {
+       "name": "The Outer Limits – Complete Season 2 (17 Episodes) (restored, colorized) (1964, TV Series)",
+       "logo": "https://archive.org/services/img/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "url": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "date": null,
+       "plot": "The Outer Limits is an American television series that was broadcast on ABC . It is often compared to The Twilight Zone , but with a greater emphasis on science fiction stories (rather than stories of fantasy or the supernatural ). It is an anthology of self-contained episodes, sometimes with plot twists at their ends. In 1997, the episode \" The Zanti Misfits \" was ranked #98 on TV Guide's 100 Greatest Episodes of All Time. It was revived in 1995 , until its cancellation in 2002. In April 2019, a new revival was stated to be in development at a premium cable network. (Source: Wikipedia)",
+       "page": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "id": "the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Space patrol (1951)",
+       "logo": "https://archive.org/services/img/SpacePatrol1951",
+       "url": "https://archive.org/details/SpacePatrol1951",
+       "date": null,
+       "plot": "Space patrol (1951) Episode \"The space patrol code belt\", of the Science-fiction series \"Space patrol\", first aired on October 20th 1951. Starring Ed Kemmer as \"Commander Buzz Corry\" and Lyn Osborn as \"Cadet Happy\". Directed by Dik Darley and written by Norman Jolley. Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
+       "page": "https://archive.org/details/SpacePatrol1951",
+       "id": "SpacePatrol1951",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "A Family Affair",
        "logo": "https://archive.org/services/img/FollowThatMan-RalphBellamy-4-26-AFamilyAffair",
        "url": "https://archive.org/details/FollowThatMan-RalphBellamy-4-26-AFamilyAffair",
@@ -9092,17 +9114,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Dick Van Dyke Show - Season 4 of 5 - MKV",
-       "logo": "https://archive.org/services/img/the-dick-van-dyke-show-season-4-of-5-mkv",
-       "url": "https://archive.org/details/the-dick-van-dyke-show-season-4-of-5-mkv",
-       "date": null,
-       "plot": "The Dick Van Dyke Show - Season 4 of 5 - MKV Blu-Ray Source Video Size: 1440x1080 The Dick Van Dyke Show is an American television sitcom that initially aired on CBS from October 3, 1961, to June 1, 1966, with a total of 158 half-hour episodes spanning five seasons. It was produced by Calvada Productions in association with the CBS Television Network and Desilu Studios. The show was created by Carl Reiner and starred Dick Van Dyke, Rose Marie, Morey Amsterdam, Larry Mathews, and Mary Tyler Moore. It centered on the work and home life of television comedy writer Rob Petrie (Van Dyke). The show ",
-       "page": "https://archive.org/details/the-dick-van-dyke-show-season-4-of-5-mkv",
-       "id": "the-dick-van-dyke-show-season-4-of-5-mkv",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Dark Room",
        "logo": "https://archive.org/services/img/OSB-04_The_Dark_Room",
        "url": "https://archive.org/details/OSB-04_The_Dark_Room",
@@ -9114,35 +9125,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Dangerous Assignment - The Key Story",
-       "logo": "https://archive.org/services/img/DangerousAssignment-TheKeyStory",
-       "url": "https://archive.org/details/DangerousAssignment-TheKeyStory",
+       "name": "The Dick Van Dyke Show - Season 4 of 5 - MKV",
+       "logo": "https://archive.org/services/img/the-dick-van-dyke-show-season-4-of-5-mkv",
+       "url": "https://archive.org/details/the-dick-van-dyke-show-season-4-of-5-mkv",
        "date": null,
-       "plot": "Dangerous Assignment | Season 1, Episode 6",
-       "page": "https://archive.org/details/DangerousAssignment-TheKeyStory",
-       "id": "DangerousAssignment-TheKeyStory",
-       "duration": "25:54",
-       "resolve": "archive"
-      },
-      {
-       "name": "Classic Commercial: Metrecal Diet Drink (1965)",
-       "logo": "https://archive.org/services/img/ClassicCommercialMetrecalDietDrink1965",
-       "url": "https://archive.org/details/ClassicCommercialMetrecalDietDrink1965",
-       "date": null,
-       "plot": "A classic 1965 commercial for \"Metrecal\", a diet drink. This commercial has unusual picture quality, which is exactly how it appeared on my DVD copy. Taken from 1965 TV-Episode with invalid copyright notice.",
-       "page": "https://archive.org/details/ClassicCommercialMetrecalDietDrink1965",
-       "id": "ClassicCommercialMetrecalDietDrink1965",
-       "duration": "1:09",
-       "resolve": "archive"
-      },
-      {
-       "name": "Thanksgiving Dinner",
-       "logo": "https://archive.org/services/img/CATC_Thanksgiving_Dinner",
-       "url": "https://archive.org/details/CATC_Thanksgiving_Dinner",
-       "date": null,
-       "plot": "Calvin and the Colonel ep 03 Thanksgiving Dinner ***NOTE*** Seeking Upgrade Missing some seconds of intro Show intact No Commercials",
-       "page": "https://archive.org/details/CATC_Thanksgiving_Dinner",
-       "id": "CATC_Thanksgiving_Dinner",
+       "plot": "The Dick Van Dyke Show - Season 4 of 5 - MKV Blu-Ray Source Video Size: 1440x1080 The Dick Van Dyke Show is an American television sitcom that initially aired on CBS from October 3, 1961, to June 1, 1966, with a total of 158 half-hour episodes spanning five seasons. It was produced by Calvada Productions in association with the CBS Television Network and Desilu Studios. The show was created by Carl Reiner and starred Dick Van Dyke, Rose Marie, Morey Amsterdam, Larry Mathews, and Mary Tyler Moore. It centered on the work and home life of television comedy writer Rob Petrie (Van Dyke). The show ",
+       "page": "https://archive.org/details/the-dick-van-dyke-show-season-4-of-5-mkv",
+       "id": "the-dick-van-dyke-show-season-4-of-5-mkv",
        "duration": null,
        "resolve": "archive"
       },
@@ -9158,6 +9147,50 @@
        "resolve": "archive"
       },
       {
+       "name": "Classic Commercial: Metrecal Diet Drink (1965)",
+       "logo": "https://archive.org/services/img/ClassicCommercialMetrecalDietDrink1965",
+       "url": "https://archive.org/details/ClassicCommercialMetrecalDietDrink1965",
+       "date": null,
+       "plot": "A classic 1965 commercial for \"Metrecal\", a diet drink. This commercial has unusual picture quality, which is exactly how it appeared on my DVD copy. Taken from 1965 TV-Episode with invalid copyright notice.",
+       "page": "https://archive.org/details/ClassicCommercialMetrecalDietDrink1965",
+       "id": "ClassicCommercialMetrecalDietDrink1965",
+       "duration": "1:09",
+       "resolve": "archive"
+      },
+      {
+       "name": "Dangerous Assignment - The Key Story",
+       "logo": "https://archive.org/services/img/DangerousAssignment-TheKeyStory",
+       "url": "https://archive.org/details/DangerousAssignment-TheKeyStory",
+       "date": null,
+       "plot": "Dangerous Assignment | Season 1, Episode 6",
+       "page": "https://archive.org/details/DangerousAssignment-TheKeyStory",
+       "id": "DangerousAssignment-TheKeyStory",
+       "duration": "25:54",
+       "resolve": "archive"
+      },
+      {
+       "name": "Car Commericals spanning 1949-1955",
+       "logo": "https://archive.org/services/img/Car_Commericals_1949-1955",
+       "url": "https://archive.org/details/Car_Commericals_1949-1955",
+       "date": null,
+       "plot": "Car Commericals spanning 1949-1955",
+       "page": "https://archive.org/details/Car_Commericals_1949-1955",
+       "id": "Car_Commericals_1949-1955",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Thanksgiving Dinner",
+       "logo": "https://archive.org/services/img/CATC_Thanksgiving_Dinner",
+       "url": "https://archive.org/details/CATC_Thanksgiving_Dinner",
+       "date": null,
+       "plot": "Calvin and the Colonel ep 03 Thanksgiving Dinner ***NOTE*** Seeking Upgrade Missing some seconds of intro Show intact No Commercials",
+       "page": "https://archive.org/details/CATC_Thanksgiving_Dinner",
+       "id": "CATC_Thanksgiving_Dinner",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Blackwater Valley Feud",
        "logo": "https://archive.org/services/img/gene_autry_show_-_1x07_-_blackwater_valley_feud",
        "url": "https://archive.org/details/gene_autry_show_-_1x07_-_blackwater_valley_feud",
@@ -9165,17 +9198,6 @@
        "plot": "The Gene Autry Show ep 1x07 Blackwater Valley Feud",
        "page": "https://archive.org/details/gene_autry_show_-_1x07_-_blackwater_valley_feud",
        "id": "gene_autry_show_-_1x07_-_blackwater_valley_feud",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Space patrol (1951)",
-       "logo": "https://archive.org/services/img/SpacePatrol1951",
-       "url": "https://archive.org/details/SpacePatrol1951",
-       "date": null,
-       "plot": "Space patrol (1951) Episode \"The space patrol code belt\", of the Science-fiction series \"Space patrol\", first aired on October 20th 1951. Starring Ed Kemmer as \"Commander Buzz Corry\" and Lyn Osborn as \"Cadet Happy\". Directed by Dik Darley and written by Norman Jolley. Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
-       "page": "https://archive.org/details/SpacePatrol1951",
-       "id": "SpacePatrol1951",
        "duration": null,
        "resolve": "archive"
       },
@@ -9202,6 +9224,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Sergeant Preston of the Yukon - King of Hershel Island",
+       "logo": "https://archive.org/services/img/SergeantPrestonOfTheYukon-KingOfHershelIsland",
+       "url": "https://archive.org/details/SergeantPrestonOfTheYukon-KingOfHershelIsland",
+       "date": null,
+       "plot": "Preston must internvene when a vicious group of outlaws overtakes an Eskimo village, killing its residents and stealing their supplies.",
+       "page": "https://archive.org/details/SergeantPrestonOfTheYukon-KingOfHershelIsland",
+       "id": "SergeantPrestonOfTheYukon-KingOfHershelIsland",
+       "duration": "25:32",
+       "resolve": "archive"
+      },
+      {
        "name": "1950's Television: ''You Bet Your Life'' - Secret Word: Voice",
        "logo": "https://archive.org/services/img/VOICE_YBYL",
        "url": "https://archive.org/details/VOICE_YBYL",
@@ -9213,14 +9246,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Sergeant Preston of the Yukon - King of Hershel Island",
-       "logo": "https://archive.org/services/img/SergeantPrestonOfTheYukon-KingOfHershelIsland",
-       "url": "https://archive.org/details/SergeantPrestonOfTheYukon-KingOfHershelIsland",
+       "name": "Colgate Comedy Hour",
+       "logo": "https://archive.org/services/img/ColgateComedyHour",
+       "url": "https://archive.org/details/ColgateComedyHour",
        "date": null,
-       "plot": "Preston must internvene when a vicious group of outlaws overtakes an Eskimo village, killing its residents and stealing their supplies.",
-       "page": "https://archive.org/details/SergeantPrestonOfTheYukon-KingOfHershelIsland",
-       "id": "SergeantPrestonOfTheYukon-KingOfHershelIsland",
-       "duration": "25:32",
+       "plot": "Colgate Comedy Hour",
+       "page": "https://archive.org/details/ColgateComedyHour",
+       "id": "ColgateComedyHour",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9246,25 +9279,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Colgate Comedy Hour",
-       "logo": "https://archive.org/services/img/ColgateComedyHour",
-       "url": "https://archive.org/details/ColgateComedyHour",
+       "name": "Dragnet: The Big Fraud",
+       "logo": "https://archive.org/services/img/DragnetTheBigFraud",
+       "url": "https://archive.org/details/DragnetTheBigFraud",
        "date": null,
-       "plot": "Colgate Comedy Hour",
-       "page": "https://archive.org/details/ColgateComedyHour",
-       "id": "ColgateComedyHour",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Car Commericals spanning 1949-1955",
-       "logo": "https://archive.org/services/img/Car_Commericals_1949-1955",
-       "url": "https://archive.org/details/Car_Commericals_1949-1955",
-       "date": null,
-       "plot": "Car Commericals spanning 1949-1955",
-       "page": "https://archive.org/details/Car_Commericals_1949-1955",
-       "id": "Car_Commericals_1949-1955",
-       "duration": null,
+       "plot": "Friday and Smith investigate a case where a man claims to be have been shaken down by police. Season 4, Episode 2 Original Air Date: September 2, 1954",
+       "page": "https://archive.org/details/DragnetTheBigFraud",
+       "id": "DragnetTheBigFraud",
+       "duration": "26:00",
        "resolve": "archive"
       },
       {
@@ -9279,28 +9301,6 @@
        "resolve": "archive"
       },
       {
-       "name": "ROBIN'S NEST (1977-81)",
-       "logo": "https://archive.org/services/img/robins-nest-1977-81",
-       "url": "https://archive.org/details/robins-nest-1977-81",
-       "date": null,
-       "plot": "Now a qualified chef, Robin from \"Man About the House\" (1973) sets up home with his girlfriend, and a business with his girlfriend's father.",
-       "page": "https://archive.org/details/robins-nest-1977-81",
-       "id": "robins-nest-1977-81",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Dragnet: The Big Fraud",
-       "logo": "https://archive.org/services/img/DragnetTheBigFraud",
-       "url": "https://archive.org/details/DragnetTheBigFraud",
-       "date": null,
-       "plot": "Friday and Smith investigate a case where a man claims to be have been shaken down by police. Season 4, Episode 2 Original Air Date: September 2, 1954",
-       "page": "https://archive.org/details/DragnetTheBigFraud",
-       "id": "DragnetTheBigFraud",
-       "duration": "26:00",
-       "resolve": "archive"
-      },
-      {
        "name": "Dangerous Assignment: The Alien Smuggler Story",
        "logo": "https://archive.org/services/img/TheAlienSmugglerStory",
        "url": "https://archive.org/details/TheAlienSmugglerStory",
@@ -9312,6 +9312,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ROBIN'S NEST (1977-81)",
+       "logo": "https://archive.org/services/img/robins-nest-1977-81",
+       "url": "https://archive.org/details/robins-nest-1977-81",
+       "date": null,
+       "plot": "Now a qualified chef, Robin from \"Man About the House\" (1973) sets up home with his girlfriend, and a business with his girlfriend's father.",
+       "page": "https://archive.org/details/robins-nest-1977-81",
+       "id": "robins-nest-1977-81",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Quatermass II Episode 6 of 6",
        "logo": "https://archive.org/services/img/Quatermass_II_Episode_6of6_1955",
        "url": "https://archive.org/details/Quatermass_II_Episode_6of6_1955",
@@ -9319,6 +9330,17 @@
        "plot": "Quatermass II Episode 6 of 6 6 part BBC Sci Fi Live TV series from 1955",
        "page": "https://archive.org/details/Quatermass_II_Episode_6of6_1955",
        "id": "Quatermass_II_Episode_6of6_1955",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You Being Served? Series 3 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-3",
+       "url": "https://archive.org/details/are-you-being-served-3",
+       "date": null,
+       "plot": "All of series 3 uncut including the 2 episodes that are always cut on tv and the UK DVD releases (German Week & New Look)",
+       "page": "https://archive.org/details/are-you-being-served-3",
+       "id": "are-you-being-served-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -9341,17 +9363,6 @@
        "plot": "Love That Bob Ep 4x33 Bob DIgs Rock And Roll",
        "page": "https://archive.org/details/Love_That_Bob_Ep4x33_Bob_DIgs_Rock_And_Roll",
        "id": "Love_That_Bob_Ep4x33_Bob_DIgs_Rock_And_Roll",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Are You Being Served? Series 3 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-3",
-       "url": "https://archive.org/details/are-you-being-served-3",
-       "date": null,
-       "plot": "All of series 3 uncut including the 2 episodes that are always cut on tv and the UK DVD releases (German Week & New Look)",
-       "page": "https://archive.org/details/are-you-being-served-3",
-       "id": "are-you-being-served-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -9422,13 +9433,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Elly Becomes A Secretary",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
+       "name": "Love That Bob : Bob Goes Bird Watching",
+       "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
+       "url": "https://archive.org/details/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
        "date": null,
-       "plot": "Beverly Hillbillies Ep 35 Elly Becomes A Secretary",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
-       "id": "Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
+       "plot": "Love That Bob Ep 4x26 Bob Goes Bird Watching",
+       "page": "https://archive.org/details/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
+       "id": "Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
        "duration": null,
        "resolve": "archive"
       },
@@ -9444,13 +9455,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Love That Bob : Bob Goes Bird Watching",
-       "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
-       "url": "https://archive.org/details/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
+       "name": "Elly Becomes A Secretary",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
        "date": null,
-       "plot": "Love That Bob Ep 4x26 Bob Goes Bird Watching",
-       "page": "https://archive.org/details/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
-       "id": "Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
+       "plot": "Beverly Hillbillies Ep 35 Elly Becomes A Secretary",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
+       "id": "Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
        "duration": null,
        "resolve": "archive"
       },
@@ -9466,17 +9477,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Amahl and the Night Visitors (Dec. 24, 1951)",
-       "logo": "https://archive.org/services/img/AmahlNightVisitors12241951",
-       "url": "https://archive.org/details/AmahlNightVisitors12241951",
-       "date": null,
-       "plot": "Christmas Eve will be marked appropriately on television with all regular programs making some provision, and a number of special programs also planned. Among the special ones are two on WNBW. The first of these (9:30 p. m.) is Gian Carlo Menotti's opera, \"Amahl and the Night Visitors,\" an hour-long production written especially for this television performance. This is the story of a lame boy who meets the Three Wise Men on their way to Bethlehem. Menotti wrote both libretto and score and will also stage the work. WNBW's second special production (11 p. m.) is an hour-long reading of Christmas",
-       "page": "https://archive.org/details/AmahlNightVisitors12241951",
-       "id": "AmahlNightVisitors12241951",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet; The Big Dance",
        "logo": "https://archive.org/services/img/DragnetTheBigDance",
        "url": "https://archive.org/details/DragnetTheBigDance",
@@ -9488,6 +9488,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Amahl and the Night Visitors (Dec. 24, 1951)",
+       "logo": "https://archive.org/services/img/AmahlNightVisitors12241951",
+       "url": "https://archive.org/details/AmahlNightVisitors12241951",
+       "date": null,
+       "plot": "Christmas Eve will be marked appropriately on television with all regular programs making some provision, and a number of special programs also planned. Among the special ones are two on WNBW. The first of these (9:30 p. m.) is Gian Carlo Menotti's opera, \"Amahl and the Night Visitors,\" an hour-long production written especially for this television performance. This is the story of a lame boy who meets the Three Wise Men on their way to Bethlehem. Menotti wrote both libretto and score and will also stage the work. WNBW's second special production (11 p. m.) is an hour-long reading of Christmas",
+       "page": "https://archive.org/details/AmahlNightVisitors12241951",
+       "id": "AmahlNightVisitors12241951",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bob Judges A Beauty Contest",
        "logo": "https://archive.org/services/img/Love_That_Bob-5x12_Bob_Judges_A_Beauty_Contest",
        "url": "https://archive.org/details/Love_That_Bob-5x12_Bob_Judges_A_Beauty_Contest",
@@ -9495,17 +9506,6 @@
        "plot": "Love That Bob ep 5x12 Bob Judges A Beauty Contest",
        "page": "https://archive.org/details/Love_That_Bob-5x12_Bob_Judges_A_Beauty_Contest",
        "id": "Love_That_Bob-5x12_Bob_Judges_A_Beauty_Contest",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "DANGER UXB (1979) (Full Series)",
-       "logo": "https://archive.org/services/img/danger-uxb-1979",
-       "url": "https://archive.org/details/danger-uxb-1979",
-       "date": null,
-       "plot": "The series chronicles the exploits of the fictional Royal Engineer Tunnelling Company 97, which has been made a bomb disposal unit to deal with the thousands of unexploded bombs (\"UXBs\") in London during the Battle of Britain.",
-       "page": "https://archive.org/details/danger-uxb-1979",
-       "id": "danger-uxb-1979",
        "duration": null,
        "resolve": "archive"
       },
@@ -9532,6 +9532,17 @@
        "resolve": "archive"
       },
       {
+       "name": "DANGER UXB (1979) (Full Series)",
+       "logo": "https://archive.org/services/img/danger-uxb-1979",
+       "url": "https://archive.org/details/danger-uxb-1979",
+       "date": null,
+       "plot": "The series chronicles the exploits of the fictional Royal Engineer Tunnelling Company 97, which has been made a bomb disposal unit to deal with the thousands of unexploded bombs (\"UXBs\") in London during the Battle of Britain.",
+       "page": "https://archive.org/details/danger-uxb-1979",
+       "id": "danger-uxb-1979",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Dog Story",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Dog_Story",
        "url": "https://archive.org/details/Cisco_Kid_-_Dog_Story",
@@ -9539,116 +9550,6 @@
        "plot": "The Cisco Kid ep Dog Story",
        "page": "https://archive.org/details/Cisco_Kid_-_Dog_Story",
        "id": "Cisco_Kid_-_Dog_Story",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Adventures Of Ozzie And Harriet Season Two",
-       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-two",
-       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
-       "date": null,
-       "plot": "The Adventures Of Ozzie And Harriet Season Two",
-       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
-       "id": "the-adventures-of-ozzie-and-harriet-season-two",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Dragnet - The Big Deal (1956)",
-       "logo": "https://archive.org/services/img/Dragnet-TheBigDeal1956",
-       "url": "https://archive.org/details/Dragnet-TheBigDeal1956",
-       "date": null,
-       "plot": "Dragnet ep 5x34 The Big Deal, air date: April 26, 1956 Note: The source material had a slight sync. problem at the beginning of the program that I couldn't fix. It's getting better towards the end however.",
-       "page": "https://archive.org/details/Dragnet-TheBigDeal1956",
-       "id": "Dragnet-TheBigDeal1956",
-       "duration": "26:17",
-       "resolve": "archive"
-      },
-      {
-       "name": "One Step Beyond : The Last Round",
-       "logo": "https://archive.org/services/img/OSB-77_The_Last_Round",
-       "url": "https://archive.org/details/OSB-77_The_Last_Round",
-       "date": null,
-       "plot": "One Step Beyond: The Last Round Season 3 Episode 16 First Aired 1/10/1961",
-       "page": "https://archive.org/details/OSB-77_The_Last_Round",
-       "id": "OSB-77_The_Last_Round",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ONLY WHEN I LAUGH (1979-82) (Full Series)",
-       "logo": "https://archive.org/services/img/only-when-i-laugh-1979-82",
-       "url": "https://archive.org/details/only-when-i-laugh-1979-82",
-       "date": null,
-       "plot": "A rather naive, middle-class man is admitted to a hospital ward and finds that he is sharing it with a working-class layabout and an upper-class hypochondriac. All three of them cause headaches for the hospital staff.",
-       "page": "https://archive.org/details/only-when-i-laugh-1979-82",
-       "id": "only-when-i-laugh-1979-82",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Mickey Rooney Show Misc 05",
-       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_05",
-       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_05",
-       "date": null,
-       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 05 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
-       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_05",
-       "id": "The_Mickey_Rooney_Show_Misc_ep_05",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Are You Being Served? Series 1 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-uncut",
-       "url": "https://archive.org/details/are-you-being-served-uncut",
-       "date": null,
-       "plot": "All of series 1 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-uncut",
-       "id": "are-you-being-served-uncut",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Alfred Hitchcock Presents - Complete Season 7 (39 Episodes) (restored, colorized) (1961, TV Series)",
-       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "url": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "date": null,
-       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
-       "page": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "id": "alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Challenge",
-       "logo": "https://archive.org/services/img/Robin_Hood_07_The_Challenge",
-       "url": "https://archive.org/details/Robin_Hood_07_The_Challenge",
-       "date": null,
-       "plot": "The Adventures Of Robin Hood ep 07 The Challenge",
-       "page": "https://archive.org/details/Robin_Hood_07_The_Challenge",
-       "id": "Robin_Hood_07_The_Challenge",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Cagney & Lacey Season 2",
-       "logo": "https://archive.org/services/img/cagney-and-lacey-season-2",
-       "url": "https://archive.org/details/cagney-and-lacey-season-2",
-       "date": null,
-       "plot": "The Complete Season 2 of Cagney and Lacey",
-       "page": "https://archive.org/details/cagney-and-lacey-season-2",
-       "id": "cagney-and-lacey-season-2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Bob and the Dumb Blonde",
-       "logo": "https://archive.org/services/img/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
-       "url": "https://archive.org/details/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
-       "date": null,
-       "plot": "Love That Bob Ep 5x02 Bob and the Dumb Blonde",
-       "page": "https://archive.org/details/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
-       "id": "Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
        "duration": null,
        "resolve": "archive"
       },
@@ -9664,6 +9565,94 @@
        "resolve": "archive"
       },
       {
+       "name": "One Step Beyond : The Last Round",
+       "logo": "https://archive.org/services/img/OSB-77_The_Last_Round",
+       "url": "https://archive.org/details/OSB-77_The_Last_Round",
+       "date": null,
+       "plot": "One Step Beyond: The Last Round Season 3 Episode 16 First Aired 1/10/1961",
+       "page": "https://archive.org/details/OSB-77_The_Last_Round",
+       "id": "OSB-77_The_Last_Round",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dragnet - The Big Deal (1956)",
+       "logo": "https://archive.org/services/img/Dragnet-TheBigDeal1956",
+       "url": "https://archive.org/details/Dragnet-TheBigDeal1956",
+       "date": null,
+       "plot": "Dragnet ep 5x34 The Big Deal, air date: April 26, 1956 Note: The source material had a slight sync. problem at the beginning of the program that I couldn't fix. It's getting better towards the end however.",
+       "page": "https://archive.org/details/Dragnet-TheBigDeal1956",
+       "id": "Dragnet-TheBigDeal1956",
+       "duration": "26:17",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Adventures Of Ozzie And Harriet Season Two",
+       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-two",
+       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
+       "date": null,
+       "plot": "The Adventures Of Ozzie And Harriet Season Two",
+       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
+       "id": "the-adventures-of-ozzie-and-harriet-season-two",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Mickey Rooney Show Misc 05",
+       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_05",
+       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_05",
+       "date": null,
+       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 05 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
+       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_05",
+       "id": "The_Mickey_Rooney_Show_Misc_ep_05",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "ONLY WHEN I LAUGH (1979-82) (Full Series)",
+       "logo": "https://archive.org/services/img/only-when-i-laugh-1979-82",
+       "url": "https://archive.org/details/only-when-i-laugh-1979-82",
+       "date": null,
+       "plot": "A rather naive, middle-class man is admitted to a hospital ward and finds that he is sharing it with a working-class layabout and an upper-class hypochondriac. All three of them cause headaches for the hospital staff.",
+       "page": "https://archive.org/details/only-when-i-laugh-1979-82",
+       "id": "only-when-i-laugh-1979-82",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You Being Served? Series 1 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-uncut",
+       "url": "https://archive.org/details/are-you-being-served-uncut",
+       "date": null,
+       "plot": "All of series 1 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-uncut",
+       "id": "are-you-being-served-uncut",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Challenge",
+       "logo": "https://archive.org/services/img/Robin_Hood_07_The_Challenge",
+       "url": "https://archive.org/details/Robin_Hood_07_The_Challenge",
+       "date": null,
+       "plot": "The Adventures Of Robin Hood ep 07 The Challenge",
+       "page": "https://archive.org/details/Robin_Hood_07_The_Challenge",
+       "id": "Robin_Hood_07_The_Challenge",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Alfred Hitchcock Presents - Complete Season 7 (39 Episodes) (restored, colorized) (1961, TV Series)",
+       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "url": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "date": null,
+       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
+       "page": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "id": "alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Early Candid Camera",
        "logo": "https://archive.org/services/img/EarlyCandidCamera",
        "url": "https://archive.org/details/EarlyCandidCamera",
@@ -9672,6 +9661,28 @@
        "page": "https://archive.org/details/EarlyCandidCamera",
        "id": "EarlyCandidCamera",
        "duration": "29:28",
+       "resolve": "archive"
+      },
+      {
+       "name": "Bob and the Dumb Blonde",
+       "logo": "https://archive.org/services/img/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
+       "url": "https://archive.org/details/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
+       "date": null,
+       "plot": "Love That Bob Ep 5x02 Bob and the Dumb Blonde",
+       "page": "https://archive.org/details/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
+       "id": "Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Cagney & Lacey Season 2",
+       "logo": "https://archive.org/services/img/cagney-and-lacey-season-2",
+       "url": "https://archive.org/details/cagney-and-lacey-season-2",
+       "date": null,
+       "plot": "The Complete Season 2 of Cagney and Lacey",
+       "page": "https://archive.org/details/cagney-and-lacey-season-2",
+       "id": "cagney-and-lacey-season-2",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9708,6 +9719,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Striptease: An Intimate Act (1996)",
+       "logo": "https://archive.org/services/img/StripteaseAnIntimateAct1996",
+       "url": "https://archive.org/details/StripteaseAnIntimateAct1996",
+       "date": null,
+       "plot": "This intermission feature that aired between a couple of films takes an inside look at some real life strippers and a behind-the-scenes look at the 1996 film based on the Carl Hiaasen book. Also includes a couple promos on Showtime before and after this \"extra\", as broadcast on July 20, 1997.",
+       "page": "https://archive.org/details/StripteaseAnIntimateAct1996",
+       "id": "StripteaseAnIntimateAct1996",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Jack_Benny_Guests",
        "logo": "https://archive.org/services/img/George_Burns_And_Gracie_Allen_-_Jack_Benny_Guests",
        "url": "https://archive.org/details/George_Burns_And_Gracie_Allen_-_Jack_Benny_Guests",
@@ -9737,17 +9759,6 @@
        "plot": "Episode of \"School House\", a short-lived series on the DuMont Television Network which aired in early 1949. Among the 'pupils' in Kenny Delmar's class are Arnold Stang and Wally Cox. Title credits of this print are missing.",
        "page": "https://archive.org/details/schoolHouse1949",
        "id": "schoolHouse1949",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Striptease: An Intimate Act (1996)",
-       "logo": "https://archive.org/services/img/StripteaseAnIntimateAct1996",
-       "url": "https://archive.org/details/StripteaseAnIntimateAct1996",
-       "date": null,
-       "plot": "This intermission feature that aired between a couple of films takes an inside look at some real life strippers and a behind-the-scenes look at the 1996 film based on the Carl Hiaasen book. Also includes a couple promos on Showtime before and after this \"extra\", as broadcast on July 20, 1997.",
-       "page": "https://archive.org/details/StripteaseAnIntimateAct1996",
-       "id": "StripteaseAnIntimateAct1996",
        "duration": null,
        "resolve": "archive"
       },
@@ -9895,17 +9906,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Room 222 (1969) - Complete Season 1",
-       "logo": "https://archive.org/services/img/Room-222-Season-1",
-       "url": "https://archive.org/details/Room-222-Season-1",
-       "date": null,
-       "plot": "All 26 episodes of the 1969 TV show Room 222. This show ran for 5 seasons in total, through 1974.",
-       "page": "https://archive.org/details/Room-222-Season-1",
-       "id": "Room-222-Season-1",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Bob and the Ravishing Realtor",
        "logo": "https://archive.org/services/img/Love_That_Bob-5x04_Bob_and_the_Ravishing_Realtor",
        "url": "https://archive.org/details/Love_That_Bob-5x04_Bob_and_the_Ravishing_Realtor",
@@ -9913,6 +9913,17 @@
        "plot": "Love That Bob Ep 5x04 Bob and the Ravishing Realtor",
        "page": "https://archive.org/details/Love_That_Bob-5x04_Bob_and_the_Ravishing_Realtor",
        "id": "Love_That_Bob-5x04_Bob_and_the_Ravishing_Realtor",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You being Served? Series 4 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-4",
+       "url": "https://archive.org/details/are-you-being-served-4",
+       "date": null,
+       "plot": "All of series 4 uncut including the 3 episodes that are always cut on tv and the UK dvds (No Sale, Forward Mr Grainger & The Father Christmas Affair)",
+       "page": "https://archive.org/details/are-you-being-served-4",
+       "id": "are-you-being-served-4",
        "duration": null,
        "resolve": "archive"
       },
@@ -9961,6 +9972,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Room 222 (1969) - Complete Season 1",
+       "logo": "https://archive.org/services/img/Room-222-Season-1",
+       "url": "https://archive.org/details/Room-222-Season-1",
+       "date": null,
+       "plot": "All 26 episodes of the 1969 TV show Room 222. This show ran for 5 seasons in total, through 1974.",
+       "page": "https://archive.org/details/Room-222-Season-1",
+       "id": "Room-222-Season-1",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Man With A Camera Blind Spot",
        "logo": "https://archive.org/services/img/ManWithACameraBlindSpot",
        "url": "https://archive.org/details/ManWithACameraBlindSpot",
@@ -9983,17 +10005,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Veronica's Closet (1997-2000) complete series",
-       "logo": "https://archive.org/services/img/veronicascloset",
-       "url": "https://archive.org/details/veronicascloset",
-       "date": null,
-       "plot": "Veronica's Closet (1997-2000) complete series",
-       "page": "https://archive.org/details/veronicascloset",
-       "id": "veronicascloset",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Clown",
        "logo": "https://archive.org/services/img/OSB-49_The_Clown",
        "url": "https://archive.org/details/OSB-49_The_Clown",
@@ -10001,6 +10012,17 @@
        "plot": "One Step Beyond: The Clown Season 2 Episode 27 First Aired 3/22/1960",
        "page": "https://archive.org/details/OSB-49_The_Clown",
        "id": "OSB-49_The_Clown",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Veronica's Closet (1997-2000) complete series",
+       "logo": "https://archive.org/services/img/veronicascloset",
+       "url": "https://archive.org/details/veronicascloset",
+       "date": null,
+       "plot": "Veronica's Closet (1997-2000) complete series",
+       "page": "https://archive.org/details/veronicascloset",
+       "id": "veronicascloset",
        "duration": null,
        "resolve": "archive"
       },
@@ -10016,17 +10038,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Outer Limits – Complete Season 2 (17 Episodes) (restored, colorized) (1964, TV Series)",
-       "logo": "https://archive.org/services/img/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "url": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "date": null,
-       "plot": "The Outer Limits is an American television series that was broadcast on ABC . It is often compared to The Twilight Zone , but with a greater emphasis on science fiction stories (rather than stories of fantasy or the supernatural ). It is an anthology of self-contained episodes, sometimes with plot twists at their ends. In 1997, the episode \" The Zanti Misfits \" was ranked #98 on TV Guide's 100 Greatest Episodes of All Time. It was revived in 1995 , until its cancellation in 2002. In April 2019, a new revival was stated to be in development at a premium cable network. (Source: Wikipedia)",
-       "page": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "id": "the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "\"Martin Kane, Private Eye\" - Black Pearls",
        "logo": "https://archive.org/services/img/martinKanePrivateEyeBlackPearls",
        "url": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
@@ -10034,28 +10045,6 @@
        "plot": "Episode \"Black Pearls\" of the \"Live\" 50's TV series \"Martin Kane, Private Eye\", which ran from 1949 to 1954. Original Air Date: 27 March 1952 and starring Lloyd Nolan. \"Martin Kane\" was also played by William Gargan 1949-51, Lee Tracy 1952-53 and Mark Stevens 1953-54.",
        "page": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
        "id": "martinKanePrivateEyeBlackPearls",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Are You being Served? Series 4 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-4",
-       "url": "https://archive.org/details/are-you-being-served-4",
-       "date": null,
-       "plot": "All of series 4 uncut including the 3 episodes that are always cut on tv and the UK dvds (No Sale, Forward Mr Grainger & The Father Christmas Affair)",
-       "page": "https://archive.org/details/are-you-being-served-4",
-       "id": "are-you-being-served-4",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Adventures Of Ozzie And Harriet Season Three",
-       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-three",
-       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
-       "date": null,
-       "plot": "The Adventures Of Ozzie And Harriet Season Three",
-       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
-       "id": "the-adventures-of-ozzie-and-harriet-season-three",
        "duration": null,
        "resolve": "archive"
       },
@@ -10071,17 +10060,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Electra Woman and Dyna Girl \"The Spider Lady\"",
-       "logo": "https://archive.org/services/img/electra-woman",
-       "url": "https://archive.org/details/electra-woman",
-       "date": null,
-       "plot": "Electra Woman and Dyna Girl \"The Spider Lady\"",
-       "page": "https://archive.org/details/electra-woman",
-       "id": "electra-woman",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "DuMont Network episode of 'Okay, Mother'",
        "logo": "https://archive.org/services/img/Okay_Mother",
        "url": "https://archive.org/details/Okay_Mother",
@@ -10093,14 +10071,36 @@
        "resolve": "archive"
       },
       {
-       "name": "2 Stupid Dogs - Complete Season 1",
-       "logo": "https://archive.org/services/img/2-stupid-dogs-season-1",
-       "url": "https://archive.org/details/2-stupid-dogs-season-1",
+       "name": "The Adventures Of Ozzie And Harriet Season Three",
+       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-three",
+       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
        "date": null,
-       "plot": "All 13 episodes of 2 Stupid Dogs from 1993. This is a show that aired in short segments on Cartoon Network/Boomerang and featured the voice of Brad Garrett. I'm still searching for a complete season 2. So far I'm missing about half of the episodes.",
-       "page": "https://archive.org/details/2-stupid-dogs-season-1",
-       "id": "2-stupid-dogs-season-1",
+       "plot": "The Adventures Of Ozzie And Harriet Season Three",
+       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
+       "id": "the-adventures-of-ozzie-and-harriet-season-three",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Electra Woman and Dyna Girl \"The Spider Lady\"",
+       "logo": "https://archive.org/services/img/electra-woman",
+       "url": "https://archive.org/details/electra-woman",
+       "date": null,
+       "plot": "Electra Woman and Dyna Girl \"The Spider Lady\"",
+       "page": "https://archive.org/details/electra-woman",
+       "id": "electra-woman",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dragnet - The Big Trunk (1954)",
+       "logo": "https://archive.org/services/img/Dragnet-TheBigTrunk1954",
+       "url": "https://archive.org/details/Dragnet-TheBigTrunk1954",
+       "date": null,
+       "plot": "Dragnet ep 3x19 The Big Trunk, air date: January 7, 1954 Note: I know \"The Big Trunk\" is already here, but it really is just the mislabled file of \"The Big Bird\" (5x09).",
+       "page": "https://archive.org/details/Dragnet-TheBigTrunk1954",
+       "id": "Dragnet-TheBigTrunk1954",
+       "duration": "26:49",
        "resolve": "archive"
       },
       {
@@ -10115,14 +10115,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Dragnet - The Big Trunk (1954)",
-       "logo": "https://archive.org/services/img/Dragnet-TheBigTrunk1954",
-       "url": "https://archive.org/details/Dragnet-TheBigTrunk1954",
+       "name": "2 Stupid Dogs - Complete Season 1",
+       "logo": "https://archive.org/services/img/2-stupid-dogs-season-1",
+       "url": "https://archive.org/details/2-stupid-dogs-season-1",
        "date": null,
-       "plot": "Dragnet ep 3x19 The Big Trunk, air date: January 7, 1954 Note: I know \"The Big Trunk\" is already here, but it really is just the mislabled file of \"The Big Bird\" (5x09).",
-       "page": "https://archive.org/details/Dragnet-TheBigTrunk1954",
-       "id": "Dragnet-TheBigTrunk1954",
-       "duration": "26:49",
+       "plot": "All 13 episodes of 2 Stupid Dogs from 1993. This is a show that aired in short segments on Cartoon Network/Boomerang and featured the voice of Brad Garrett. I'm still searching for a complete season 2. So far I'm missing about half of the episodes.",
+       "page": "https://archive.org/details/2-stupid-dogs-season-1",
+       "id": "2-stupid-dogs-season-1",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10148,17 +10148,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bat Masterson - Stampede At Tent City",
-       "logo": "https://archive.org/services/img/Bat_Masterson_-_Stampede_At_Tent_City",
-       "url": "https://archive.org/details/Bat_Masterson_-_Stampede_At_Tent_City",
-       "date": null,
-       "plot": "Bat Masterson was an American Western television series which showed a fictionalized account of the life of Bat Masterson. The title character was played by Gene Barry and the half-hour black and white show ran on NBC from 1958 to 1961. It was produced by Ziv Television Productions, the company responsible for such hit series as Sea Hunt and Highway Patrol. The show took a tongue-in-cheek outlook, with Barry's Masterson dressed in expensive Eastern clothing and preferring to use his cane rather than a gun to get himself out of trouble, hence the nickname \"Bat.\" Masterson was also portrayed as ",
-       "page": "https://archive.org/details/Bat_Masterson_-_Stampede_At_Tent_City",
-       "id": "Bat_Masterson_-_Stampede_At_Tent_City",
-       "duration": "25:59",
-       "resolve": "archive"
-      },
-      {
        "name": "The Jack Benny Show from October 25 1953",
        "logo": "https://archive.org/services/img/Jack_Benny_10_25_1953",
        "url": "https://archive.org/details/Jack_Benny_10_25_1953",
@@ -10178,6 +10167,17 @@
        "page": "https://archive.org/details/DVD-Lone_Ranger_The_Renegades",
        "id": "DVD-Lone_Ranger_The_Renegades",
        "duration": "25:22",
+       "resolve": "archive"
+      },
+      {
+       "name": "Bat Masterson - Stampede At Tent City",
+       "logo": "https://archive.org/services/img/Bat_Masterson_-_Stampede_At_Tent_City",
+       "url": "https://archive.org/details/Bat_Masterson_-_Stampede_At_Tent_City",
+       "date": null,
+       "plot": "Bat Masterson was an American Western television series which showed a fictionalized account of the life of Bat Masterson. The title character was played by Gene Barry and the half-hour black and white show ran on NBC from 1958 to 1961. It was produced by Ziv Television Productions, the company responsible for such hit series as Sea Hunt and Highway Patrol. The show took a tongue-in-cheek outlook, with Barry's Masterson dressed in expensive Eastern clothing and preferring to use his cane rather than a gun to get himself out of trouble, hence the nickname \"Bat.\" Masterson was also portrayed as ",
+       "page": "https://archive.org/details/Bat_Masterson_-_Stampede_At_Tent_City",
+       "id": "Bat_Masterson_-_Stampede_At_Tent_City",
+       "duration": "25:59",
        "resolve": "archive"
       },
       {
@@ -10203,17 +10203,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Big Gap",
-       "logo": "https://archive.org/services/img/Dragnet_S05E06_-_The_Big_Gap",
-       "url": "https://archive.org/details/Dragnet_S05E06_-_The_Big_Gap",
-       "date": null,
-       "plot": "Dragnet ep 5x06 The Big Gap",
-       "page": "https://archive.org/details/Dragnet_S05E06_-_The_Big_Gap",
-       "id": "Dragnet_S05E06_-_The_Big_Gap",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Lock Up: The Case of Joe Slade",
        "logo": "https://archive.org/services/img/LockUpTheCaseOfJoeSlade",
        "url": "https://archive.org/details/LockUpTheCaseOfJoeSlade",
@@ -10225,13 +10214,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Big Hit And Run Killer",
-       "logo": "https://archive.org/services/img/Dragnet_The_Big_Hit_And_Run_Killer",
-       "url": "https://archive.org/details/Dragnet_The_Big_Hit_And_Run_Killer",
+       "name": "The Big Gap",
+       "logo": "https://archive.org/services/img/Dragnet_S05E06_-_The_Big_Gap",
+       "url": "https://archive.org/details/Dragnet_S05E06_-_The_Big_Gap",
        "date": null,
-       "plot": "The Big Hit And Run Killer from the 1950's series Dragnet",
-       "page": "https://archive.org/details/Dragnet_The_Big_Hit_And_Run_Killer",
-       "id": "Dragnet_The_Big_Hit_And_Run_Killer",
+       "plot": "Dragnet ep 5x06 The Big Gap",
+       "page": "https://archive.org/details/Dragnet_S05E06_-_The_Big_Gap",
+       "id": "Dragnet_S05E06_-_The_Big_Gap",
        "duration": null,
        "resolve": "archive"
       },
@@ -10244,6 +10233,17 @@
        "page": "https://archive.org/details/ManWithACamera-DoubleNegative",
        "id": "ManWithACamera-DoubleNegative",
        "duration": "26:02",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Big Hit And Run Killer",
+       "logo": "https://archive.org/services/img/Dragnet_The_Big_Hit_And_Run_Killer",
+       "url": "https://archive.org/details/Dragnet_The_Big_Hit_And_Run_Killer",
+       "date": null,
+       "plot": "The Big Hit And Run Killer from the 1950's series Dragnet",
+       "page": "https://archive.org/details/Dragnet_The_Big_Hit_And_Run_Killer",
+       "id": "Dragnet_The_Big_Hit_And_Run_Killer",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10291,17 +10291,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Are You Being Served? Series 5 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-5",
-       "url": "https://archive.org/details/are-you-being-served-5",
-       "date": null,
-       "plot": "All of series 5 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-5",
-       "id": "are-you-being-served-5",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Steve Allen show (30/December/1953)",
        "logo": "https://archive.org/services/img/TheSteveAllenShow30december1953",
        "url": "https://archive.org/details/TheSteveAllenShow30december1953",
@@ -10313,13 +10302,24 @@
        "resolve": "archive"
       },
       {
-       "name": "The Frighteners - TV Show - AVI",
-       "logo": "https://archive.org/services/img/the-frighteners-tv-show-avi",
-       "url": "https://archive.org/details/the-frighteners-tv-show-avi",
+       "name": "Are You Being Served? Series 5 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-5",
+       "url": "https://archive.org/details/are-you-being-served-5",
        "date": null,
-       "plot": "The Frighteners - TV Show - AVI Video Size: 624x480 -- A horror anthology series, with each episode featuring a different eerie tale. This show is \"Tales of the unexpected\" nastier brother. Much darker than anything seen in similar 30 min format TV shows. Some of the endings left me saying \"Holy Moly!\" When audiences in the USA in 1972 were watching stuff like Night Gallery and saying \"Gee, this is great\", audiences in the UK were treated to this anthology show that was original, and dark. Not sticking to too well worn TV tropes THE FRIGHTENERS showed what no holds barred TV was all about. Onl",
-       "page": "https://archive.org/details/the-frighteners-tv-show-avi",
-       "id": "the-frighteners-tv-show-avi",
+       "plot": "All of series 5 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-5",
+       "id": "are-you-being-served-5",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bob Elliott Ray Goulding 1950's beer commercial",
+       "logo": "https://archive.org/services/img/Bob_Ray_Beer",
+       "url": "https://archive.org/details/Bob_Ray_Beer",
+       "date": null,
+       "plot": "A classic 1950's commercial featuring Bob Elliott and Ray Goulding.",
+       "page": "https://archive.org/details/Bob_Ray_Beer",
+       "id": "Bob_Ray_Beer",
        "duration": null,
        "resolve": "archive"
       },
@@ -10335,6 +10335,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Frighteners - TV Show - AVI",
+       "logo": "https://archive.org/services/img/the-frighteners-tv-show-avi",
+       "url": "https://archive.org/details/the-frighteners-tv-show-avi",
+       "date": null,
+       "plot": "The Frighteners - TV Show - AVI Video Size: 624x480 -- A horror anthology series, with each episode featuring a different eerie tale. This show is \"Tales of the unexpected\" nastier brother. Much darker than anything seen in similar 30 min format TV shows. Some of the endings left me saying \"Holy Moly!\" When audiences in the USA in 1972 were watching stuff like Night Gallery and saying \"Gee, this is great\", audiences in the UK were treated to this anthology show that was original, and dark. Not sticking to too well worn TV tropes THE FRIGHTENERS showed what no holds barred TV was all about. Onl",
+       "page": "https://archive.org/details/the-frighteners-tv-show-avi",
+       "id": "the-frighteners-tv-show-avi",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Studio One - Twelve Angry Men",
        "logo": "https://archive.org/services/img/StudioOne-TwelveAngryMen",
        "url": "https://archive.org/details/StudioOne-TwelveAngryMen",
@@ -10343,17 +10354,6 @@
        "page": "https://archive.org/details/StudioOne-TwelveAngryMen",
        "id": "StudioOne-TwelveAngryMen",
        "duration": "50:41",
-       "resolve": "archive"
-      },
-      {
-       "name": "Bob Elliott Ray Goulding 1950's beer commercial",
-       "logo": "https://archive.org/services/img/Bob_Ray_Beer",
-       "url": "https://archive.org/details/Bob_Ray_Beer",
-       "date": null,
-       "plot": "A classic 1950's commercial featuring Bob Elliott and Ray Goulding.",
-       "page": "https://archive.org/details/Bob_Ray_Beer",
-       "id": "Bob_Ray_Beer",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10379,17 +10379,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Are You Being Served? Series 2 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-2",
-       "url": "https://archive.org/details/are-you-being-served-2",
-       "date": null,
-       "plot": "All of series 2 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-2",
-       "id": "are-you-being-served-2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Robin_Hood_66_-_The_York_Treasure",
        "logo": "https://archive.org/services/img/Robin_Hood_66_-_The_York_Treasure",
        "url": "https://archive.org/details/Robin_Hood_66_-_The_York_Treasure",
@@ -10401,17 +10390,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Mickey Rooney Show Misc 08",
-       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_08",
-       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_08",
-       "date": null,
-       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 08 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
-       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_08",
-       "id": "The_Mickey_Rooney_Show_Misc_ep_08",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Quatermass II Episode 5 of 6",
        "logo": "https://archive.org/services/img/Quatermass_II_Episode_5of6_1955",
        "url": "https://archive.org/details/Quatermass_II_Episode_5of6_1955",
@@ -10419,6 +10397,28 @@
        "plot": "Quatermass II Episode 5 of 6 6 part BBC Sci Fi Live TV series from 1955",
        "page": "https://archive.org/details/Quatermass_II_Episode_5of6_1955",
        "id": "Quatermass_II_Episode_5of6_1955",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You Being Served? Series 2 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-2",
+       "url": "https://archive.org/details/are-you-being-served-2",
+       "date": null,
+       "plot": "All of series 2 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-2",
+       "id": "are-you-being-served-2",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Mickey Rooney Show Misc 08",
+       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_08",
+       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_08",
+       "date": null,
+       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 08 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
+       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_08",
+       "id": "The_Mickey_Rooney_Show_Misc_ep_08",
        "duration": null,
        "resolve": "archive"
       },
@@ -10544,17 +10544,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Burns and Allen # 68",
-       "logo": "https://archive.org/services/img/Burns_Allen_E68",
-       "url": "https://archive.org/details/Burns_Allen_E68",
-       "date": null,
-       "plot": "The Burns and Allen Show Ep 68",
-       "page": "https://archive.org/details/Burns_Allen_E68",
-       "id": "Burns_Allen_E68",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Quatermass II Episode 4 of 6",
        "logo": "https://archive.org/services/img/Quatermass_II_Episode_4of6_1955",
        "url": "https://archive.org/details/Quatermass_II_Episode_4of6_1955",
@@ -10562,6 +10551,17 @@
        "plot": "Quatermass II Episode 4 of 6 6 part BBC Sci Fi Live TV series from 1955",
        "page": "https://archive.org/details/Quatermass_II_Episode_4of6_1955",
        "id": "Quatermass_II_Episode_4of6_1955",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Burns and Allen # 68",
+       "logo": "https://archive.org/services/img/Burns_Allen_E68",
+       "url": "https://archive.org/details/Burns_Allen_E68",
+       "date": null,
+       "plot": "The Burns and Allen Show Ep 68",
+       "page": "https://archive.org/details/Burns_Allen_E68",
+       "id": "Burns_Allen_E68",
        "duration": null,
        "resolve": "archive"
       },
@@ -10599,13 +10599,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Alan Watts - Pain - KQED - 1959",
-       "logo": "https://archive.org/services/img/AlanWatts-Pain-Kqed-1959",
-       "url": "https://archive.org/details/AlanWatts-Pain-Kqed-1959",
+       "name": "One Step Beyond S1 E6 Epilogue",
+       "logo": "https://archive.org/services/img/S1E6Epilogue_201804",
+       "url": "https://archive.org/details/S1E6Epilogue_201804",
        "date": null,
-       "plot": "* Alan Watts - Pain - KQED - 1959. * uploaded by bsanandaATyahooDOTcom * globalcooperativeforumDOTnet",
-       "page": "https://archive.org/details/AlanWatts-Pain-Kqed-1959",
-       "id": "AlanWatts-Pain-Kqed-1959",
+       "plot": "A recovering alcoholic returns to his family from an extended stay in rehabilitation. His sobriety is put to the test, as are his beliefs in the supernatural, when his son is trapped in a cave-in.",
+       "page": "https://archive.org/details/S1E6Epilogue_201804",
+       "id": "S1E6Epilogue_201804",
        "duration": null,
        "resolve": "archive"
       },
@@ -10621,24 +10621,24 @@
        "resolve": "archive"
       },
       {
-       "name": "One Step Beyond S1 E6 Epilogue",
-       "logo": "https://archive.org/services/img/S1E6Epilogue_201804",
-       "url": "https://archive.org/details/S1E6Epilogue_201804",
+       "name": "Car Commericals 1956-1957",
+       "logo": "https://archive.org/services/img/Car_Commericals_1956-1960",
+       "url": "https://archive.org/details/Car_Commericals_1956-1960",
        "date": null,
-       "plot": "A recovering alcoholic returns to his family from an extended stay in rehabilitation. His sobriety is put to the test, as are his beliefs in the supernatural, when his son is trapped in a cave-in.",
-       "page": "https://archive.org/details/S1E6Epilogue_201804",
-       "id": "S1E6Epilogue_201804",
+       "plot": "Car Commericals 1956-1957",
+       "page": "https://archive.org/details/Car_Commericals_1956-1960",
+       "id": "Car_Commericals_1956-1960",
        "duration": null,
        "resolve": "archive"
       },
       {
-       "name": "Collins The Crooner",
-       "logo": "https://archive.org/services/img/Love_That_Bob-5x11_Collins_The_Crooner",
-       "url": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
+       "name": "Alan Watts - Pain - KQED - 1959",
+       "logo": "https://archive.org/services/img/AlanWatts-Pain-Kqed-1959",
+       "url": "https://archive.org/details/AlanWatts-Pain-Kqed-1959",
        "date": null,
-       "plot": "Love That Bob Ep 5x11 Collins The Crooner",
-       "page": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
-       "id": "Love_That_Bob-5x11_Collins_The_Crooner",
+       "plot": "* Alan Watts - Pain - KQED - 1959. * uploaded by bsanandaATyahooDOTcom * globalcooperativeforumDOTnet",
+       "page": "https://archive.org/details/AlanWatts-Pain-Kqed-1959",
+       "id": "AlanWatts-Pain-Kqed-1959",
        "duration": null,
        "resolve": "archive"
       },
@@ -10650,6 +10650,17 @@
        "plot": "Episode Two of the 1958 British television series \"H.G. Wells' The Invisible Man\". Not really anything to do with the Novel, the series is a fantasy-espionage series - like Danger Man or the Avengers with the added invisibility gimick.",
        "page": "https://archive.org/details/InvisibleMan-CrisisInTheDesert1958",
        "id": "InvisibleMan-CrisisInTheDesert1958",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Collins The Crooner",
+       "logo": "https://archive.org/services/img/Love_That_Bob-5x11_Collins_The_Crooner",
+       "url": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
+       "date": null,
+       "plot": "Love That Bob Ep 5x11 Collins The Crooner",
+       "page": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
+       "id": "Love_That_Bob-5x11_Collins_The_Crooner",
        "duration": null,
        "resolve": "archive"
       },
@@ -10687,6 +10698,17 @@
        "resolve": "archive"
       },
       {
+       "name": "One Step Beyond S2 E7 THE OPEN WINDOW",
+       "logo": "https://archive.org/services/img/S2E7THEOPENWINDOW_201804",
+       "url": "https://archive.org/details/S2E7THEOPENWINDOW_201804",
+       "date": null,
+       "plot": "On a hot summer night, artist Anthony March sees a distraught woman in the apartment opposite gas herself after taking a distressing phone call -- but when he goes over to the room, nobody is there. However, when he sees the same woman some days later, this time with a witness, it transpires that what he saw was a vision of the future and tragedy is averted.",
+       "page": "https://archive.org/details/S2E7THEOPENWINDOW_201804",
+       "id": "S2E7THEOPENWINDOW_201804",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Sherlock Holmes - The Case of the Winthrop Legend",
        "logo": "https://archive.org/services/img/SherlockHolmes-TheCaseOfTheWinthropLegend",
        "url": "https://archive.org/details/SherlockHolmes-TheCaseOfTheWinthropLegend",
@@ -10695,17 +10717,6 @@
        "page": "https://archive.org/details/SherlockHolmes-TheCaseOfTheWinthropLegend",
        "id": "SherlockHolmes-TheCaseOfTheWinthropLegend",
        "duration": "26:56",
-       "resolve": "archive"
-      },
-      {
-       "name": "''Frontier Doctor'' - The Outlaw Legion",
-       "logo": "https://archive.org/services/img/FrontierDoctorTheOutlawLegion",
-       "url": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
-       "date": null,
-       "plot": "1950s Western TV series starring Rex Allen as Dr. Bill Baxter. In this episode, the doctor is asked to treat Butch Cassidy (played by Joe Sawyer).",
-       "page": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
-       "id": "FrontierDoctorTheOutlawLegion",
-       "duration": "26:04",
        "resolve": "archive"
       },
       {
@@ -10720,14 +10731,14 @@
        "resolve": "archive"
       },
       {
-       "name": "One Step Beyond S2 E7 THE OPEN WINDOW",
-       "logo": "https://archive.org/services/img/S2E7THEOPENWINDOW_201804",
-       "url": "https://archive.org/details/S2E7THEOPENWINDOW_201804",
+       "name": "''Frontier Doctor'' - The Outlaw Legion",
+       "logo": "https://archive.org/services/img/FrontierDoctorTheOutlawLegion",
+       "url": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
        "date": null,
-       "plot": "On a hot summer night, artist Anthony March sees a distraught woman in the apartment opposite gas herself after taking a distressing phone call -- but when he goes over to the room, nobody is there. However, when he sees the same woman some days later, this time with a witness, it transpires that what he saw was a vision of the future and tragedy is averted.",
-       "page": "https://archive.org/details/S2E7THEOPENWINDOW_201804",
-       "id": "S2E7THEOPENWINDOW_201804",
-       "duration": null,
+       "plot": "1950s Western TV series starring Rex Allen as Dr. Bill Baxter. In this episode, the doctor is asked to treat Butch Cassidy (played by Joe Sawyer).",
+       "page": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
+       "id": "FrontierDoctorTheOutlawLegion",
+       "duration": "26:04",
        "resolve": "archive"
       },
       {
@@ -10738,6 +10749,17 @@
        "plot": "Jack Benny ep Jack Gets Robbed",
        "page": "https://archive.org/details/Jack_Benny_-_Jack_Gets_Robbed",
        "id": "Jack_Benny_-_Jack_Gets_Robbed",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bob Plays Margaret's Game",
+       "logo": "https://archive.org/services/img/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
+       "url": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
+       "date": null,
+       "plot": "Love That Bob ep 5x13 Bob Plays Margaret's Game",
+       "page": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
+       "id": "Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
        "duration": null,
        "resolve": "archive"
       },
@@ -10753,14 +10775,25 @@
        "resolve": "archive"
       },
       {
-       "name": "Bob Plays Margaret's Game",
-       "logo": "https://archive.org/services/img/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "url": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
+       "name": "Space Patrol Episode 2 The Wandering Asteroid",
+       "logo": "https://archive.org/services/img/SpacePatrolEpisode2TheWanderingAsteroid",
+       "url": "https://archive.org/details/SpacePatrolEpisode2TheWanderingAsteroid",
        "date": null,
-       "plot": "Love That Bob ep 5x13 Bob Plays Margaret's Game",
-       "page": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "id": "Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "duration": null,
+       "plot": "This is a very rare children's television program. It was found in one of my encrypted boxes. It appears to be puppetoon like, but this was how many of the classics was made like Sigmond the Sea Monster, and H.R. Puff-N-Stuf and other Saturday morning classics.",
+       "page": "https://archive.org/details/SpacePatrolEpisode2TheWanderingAsteroid",
+       "id": "SpacePatrolEpisode2TheWanderingAsteroid",
+       "duration": "24:51",
+       "resolve": "archive"
+      },
+      {
+       "name": "Racket Squad The Salted Mine (1951)",
+       "logo": "https://archive.org/services/img/RacketSquadTheSaltedMine1951",
+       "url": "https://archive.org/details/RacketSquadTheSaltedMine1951",
+       "date": null,
+       "plot": "Capt. John Braddock of the Racket Squad risks life and limb in this episode to help an old friend who has been conned out of money by phoney mine owners. Colour: B&W Sound: Yes, Mono Network: CBS Year Made/Released: 1951 Director: George Blair Writer: Giovanni Bello (teleplay) Series: Racket Squad",
+       "page": "https://archive.org/details/RacketSquadTheSaltedMine1951",
+       "id": "RacketSquadTheSaltedMine1951",
+       "duration": "24:53",
        "resolve": "archive"
       },
       {
@@ -10797,17 +10830,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Racket Squad The Salted Mine (1951)",
-       "logo": "https://archive.org/services/img/RacketSquadTheSaltedMine1951",
-       "url": "https://archive.org/details/RacketSquadTheSaltedMine1951",
-       "date": null,
-       "plot": "Capt. John Braddock of the Racket Squad risks life and limb in this episode to help an old friend who has been conned out of money by phoney mine owners. Colour: B&W Sound: Yes, Mono Network: CBS Year Made/Released: 1951 Director: George Blair Writer: Giovanni Bello (teleplay) Series: Racket Squad",
-       "page": "https://archive.org/details/RacketSquadTheSaltedMine1951",
-       "id": "RacketSquadTheSaltedMine1951",
-       "duration": "24:53",
-       "resolve": "archive"
-      },
-      {
        "name": "The Vision",
        "logo": "https://archive.org/services/img/OSB-10_The_Vision",
        "url": "https://archive.org/details/OSB-10_The_Vision",
@@ -10816,17 +10838,6 @@
        "page": "https://archive.org/details/OSB-10_The_Vision",
        "id": "OSB-10_The_Vision",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Space Patrol Episode 2 The Wandering Asteroid",
-       "logo": "https://archive.org/services/img/SpacePatrolEpisode2TheWanderingAsteroid",
-       "url": "https://archive.org/details/SpacePatrolEpisode2TheWanderingAsteroid",
-       "date": null,
-       "plot": "This is a very rare children's television program. It was found in one of my encrypted boxes. It appears to be puppetoon like, but this was how many of the classics was made like Sigmond the Sea Monster, and H.R. Puff-N-Stuf and other Saturday morning classics.",
-       "page": "https://archive.org/details/SpacePatrolEpisode2TheWanderingAsteroid",
-       "id": "SpacePatrolEpisode2TheWanderingAsteroid",
-       "duration": "24:51",
        "resolve": "archive"
       },
       {
@@ -10852,17 +10863,6 @@
        "resolve": "archive"
       },
       {
-       "name": "'Tales of Tomorrow' Miraculous serum (1952)",
-       "logo": "https://archive.org/services/img/talesOfTomorrowMiraculousSerum1952",
-       "url": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
-       "date": null,
-       "plot": "Episode 'The miraculous serum' of series \"Tales of tomorrow\", originally aired June 20, 1952 (Season 1, Episode 38). Featuring: Richard Derr, Louis Hector, Peggy Allison and Lola Albright. Directed by: Don Medford. Original commercials by \"Kreisler\".",
-       "page": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
-       "id": "talesOfTomorrowMiraculousSerum1952",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Mickey Rooney Show Misc 13",
        "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_13",
        "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_13",
@@ -10874,6 +10874,17 @@
        "resolve": "archive"
       },
       {
+       "name": "'Tales of Tomorrow' Miraculous serum (1952)",
+       "logo": "https://archive.org/services/img/talesOfTomorrowMiraculousSerum1952",
+       "url": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
+       "date": null,
+       "plot": "Episode 'The miraculous serum' of series \"Tales of tomorrow\", originally aired June 20, 1952 (Season 1, Episode 38). Featuring: Richard Derr, Louis Hector, Peggy Allison and Lola Albright. Directed by: Don Medford. Original commercials by \"Kreisler\".",
+       "page": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
+       "id": "talesOfTomorrowMiraculousSerum1952",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Grandpa Attends A Convention",
        "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x31_Grandpa_Attends_A_Convention",
        "url": "https://archive.org/details/Love_That_Bob_Ep4x31_Grandpa_Attends_A_Convention",
@@ -10881,6 +10892,17 @@
        "plot": "Love That Bob Ep 4x31 Grandpa Attends A Convention",
        "page": "https://archive.org/details/Love_That_Bob_Ep4x31_Grandpa_Attends_A_Convention",
        "id": "Love_That_Bob_Ep4x31_Grandpa_Attends_A_Convention",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "One Step Beyond S1 E3 EMERGENCY ONLY",
+       "logo": "https://archive.org/services/img/S1E3EMERGENCYONLY",
+       "url": "https://archive.org/details/S1E3EMERGENCYONLY",
+       "date": null,
+       "plot": "A skeptical man has his fortune told at a cocktail party. As events begin to unfold exactly as the psychic has predicted, his disbelief turns to fear that the psychic's final prediction, that he will be pursued by a knife-wielding woman, will also come to pass.",
+       "page": "https://archive.org/details/S1E3EMERGENCYONLY",
+       "id": "S1E3EMERGENCYONLY",
        "duration": null,
        "resolve": "archive"
       },
@@ -10907,17 +10929,6 @@
        "resolve": "archive"
       },
       {
-       "name": "DOCTOR IN THE HOUSE (1969-70) (Full Series)",
-       "logo": "https://archive.org/services/img/doctor-in-the-house-1979",
-       "url": "https://archive.org/details/doctor-in-the-house-1979",
-       "date": null,
-       "plot": "The antics and misadventures of a group of medical students at a London hospital, who prove to be a thorn in the side of their superiors.",
-       "page": "https://archive.org/details/doctor-in-the-house-1979",
-       "id": "doctor-in-the-house-1979",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Mickey Rooney Show Misc 17",
        "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_17",
        "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_17",
@@ -10929,14 +10940,25 @@
        "resolve": "archive"
       },
       {
-       "name": "One Step Beyond S1 E3 EMERGENCY ONLY",
-       "logo": "https://archive.org/services/img/S1E3EMERGENCYONLY",
-       "url": "https://archive.org/details/S1E3EMERGENCYONLY",
+       "name": "DOCTOR IN THE HOUSE (1969-70) (Full Series)",
+       "logo": "https://archive.org/services/img/doctor-in-the-house-1979",
+       "url": "https://archive.org/details/doctor-in-the-house-1979",
        "date": null,
-       "plot": "A skeptical man has his fortune told at a cocktail party. As events begin to unfold exactly as the psychic has predicted, his disbelief turns to fear that the psychic's final prediction, that he will be pursued by a knife-wielding woman, will also come to pass.",
-       "page": "https://archive.org/details/S1E3EMERGENCYONLY",
-       "id": "S1E3EMERGENCYONLY",
+       "plot": "The antics and misadventures of a group of medical students at a London hospital, who prove to be a thorn in the side of their superiors.",
+       "page": "https://archive.org/details/doctor-in-the-house-1979",
+       "id": "doctor-in-the-house-1979",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "''Captain Video and His Video Rangers'' - Misc episode 3",
+       "logo": "https://archive.org/services/img/Captain_Video_3_Uploaded_By_Yugi_Moto",
+       "url": "https://archive.org/details/Captain_Video_3_Uploaded_By_Yugi_Moto",
+       "date": null,
+       "plot": "Another incredibly strange episode of ''Captain Video and His Video Rangers'', the DuMont Television Network series which, in fact, was the first science fiction show ever to air on TV. However, to fill up time of each LIVE episode, they showed clips from old westerns. This episode also features original commercials. Reviews of the series at the time were mixed",
+       "page": "https://archive.org/details/Captain_Video_3_Uploaded_By_Yugi_Moto",
+       "id": "Captain_Video_3_Uploaded_By_Yugi_Moto",
+       "duration": "28:17",
        "resolve": "archive"
       },
       {
@@ -10962,13 +10984,13 @@
        "resolve": "archive"
       },
       {
-       "name": "s01-19-20-20-freedownloadvideo.net",
-       "logo": "https://archive.org/services/img/s01-19-20-20-freedownloadvideo.net_20230314",
-       "url": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
+       "name": "Ozzie and Harriet misc 03",
+       "logo": "https://archive.org/services/img/OZZIEANDHARRIETMISC03",
+       "url": "https://archive.org/details/OZZIEANDHARRIETMISC03",
        "date": null,
-       "plot": "Gunsmoke Season 1 All Episodes",
-       "page": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
-       "id": "s01-19-20-20-freedownloadvideo.net_20230314",
+       "plot": "Ozzie and Harriet misc 03",
+       "page": "https://archive.org/details/OZZIEANDHARRIETMISC03",
+       "id": "OZZIEANDHARRIETMISC03",
        "duration": null,
        "resolve": "archive"
       },
@@ -10984,13 +11006,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Ozzie and Harriet misc 03",
-       "logo": "https://archive.org/services/img/OZZIEANDHARRIETMISC03",
-       "url": "https://archive.org/details/OZZIEANDHARRIETMISC03",
+       "name": "s01-19-20-20-freedownloadvideo.net",
+       "logo": "https://archive.org/services/img/s01-19-20-20-freedownloadvideo.net_20230314",
+       "url": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
        "date": null,
-       "plot": "Ozzie and Harriet misc 03",
-       "page": "https://archive.org/details/OZZIEANDHARRIETMISC03",
-       "id": "OZZIEANDHARRIETMISC03",
+       "plot": "Gunsmoke Season 1 All Episodes",
+       "page": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
+       "id": "s01-19-20-20-freedownloadvideo.net_20230314",
        "duration": null,
        "resolve": "archive"
       },
@@ -11002,17 +11024,6 @@
        "plot": "British sitcom about the simple relationship between Mike (Michael Williams) and Laura (Dame Judi Dench), two fairly unlikely individuals who come together and form an unmarried union. Nearing forty, Laura appears perplexed most of the time. Mike sports a perpetual grin. They first meet during a party at the insistence of Laura's younger sister, Helen (Susan Penhaligon), and Mike's sweet, inept, and endearing character sparks something in the bossy, stubborn, big-softy Laura. They never quite hit it off, but there's something there that keeps them together.",
        "page": "https://archive.org/details/a-fine-romance-1981-84",
        "id": "a-fine-romance-1981-84",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Car Commericals 1956-1957",
-       "logo": "https://archive.org/services/img/Car_Commericals_1956-1960",
-       "url": "https://archive.org/details/Car_Commericals_1956-1960",
-       "date": null,
-       "plot": "Car Commericals 1956-1957",
-       "page": "https://archive.org/details/Car_Commericals_1956-1960",
-       "id": "Car_Commericals_1956-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -11047,17 +11058,6 @@
        "page": "https://archive.org/details/Bonanza-TheAbductionEp2x08",
        "id": "Bonanza-TheAbductionEp2x08",
        "duration": "49:19",
-       "resolve": "archive"
-      },
-      {
-       "name": "Grandpa's Old Buddy",
-       "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x32_Grandpas_Old_Buddy",
-       "url": "https://archive.org/details/Love_That_Bob_Ep4x32_Grandpas_Old_Buddy",
-       "date": null,
-       "plot": "Love That Bob Ep 4x32 Grandpa's Old Buddy",
-       "page": "https://archive.org/details/Love_That_Bob_Ep4x32_Grandpas_Old_Buddy",
-       "id": "Love_That_Bob_Ep4x32_Grandpas_Old_Buddy",
-       "duration": null,
        "resolve": "archive"
       }
      ]
