@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/dig/digital/p-996166/",
    "series_id": "996166",
-   "updated": "2026-12-02 07:16",
+   "updated": "2026-12-03 12:01",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
+      {
+       "name": "עומר יצא לדייט ראשון אבל לא הצליח לדבר",
+       "logo": "https://www.kan.org.il/media/kcep4boz/4051_omer.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270929/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-02",
+       "plot": "",
+       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1125835/",
+       "id": "1125835",
+       "season": 1
+      },
       {
        "name": "\"זה מרגיש כמו סוף העולם\": לוטם מתמודדת עם הפרעות חרדה",
        "logo": "https://www.kan.org.il/media/nflckvyy/צילום-מסך-2026-12-01-200835.png",
@@ -479,16 +489,6 @@
        "plot": "",
        "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1089875/",
        "id": "1089875",
-       "season": 1
-      },
-      {
-       "name": "\"יש לי אחות עם תסמונת דאון\": וידויים של בני נוער",
-       "logo": "https://www.kan.org.il/media/qq1gtbxj/3997__sahnash_fomo_sisterjpg.jpeg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2235241/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-08-13",
-       "plot": "",
-       "page": "https://www.kan.org.il/content/dig/digital/p-996166/s1/1088753/",
-       "id": "1088753",
        "season": 1
       }
      ]

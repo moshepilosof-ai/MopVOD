@@ -1,0 +1,183 @@
+{
+ "categories": [
+  {
+   "name": "כאן 11 - חנוכה - סיפורים קטנים על אנשים גדולים",
+   "type": "vod",
+   "source": "kan.org.il",
+   "program_url": "https://www.kan.org.il/content/archive1/projects/p-1119307/",
+   "series_id": "1119307",
+   "updated": "2026-12-03 12:08",
+   "sub_categories": [
+    {
+     "name": "עונה 1",
+     "channels": [
+      {
+       "name": "אתגרים | כנפיים של תקווה",
+       "logo": "https://www.kan.org.il/media/w5bpclbd/bb10195434.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265756/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "מיכל ,שאחותה מעיין לוקה בפיגור שכלי, מתנדבת בתנועת הנוער \"כנפיים של קרמבו\", המשלבת ילדים מיוחדים עם ילדים רגילים. יצאנו ליום פעילות משותפת עם בני תנועת הנוער ולהדלקת נרות וחגיגת חנוכה במועדון",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119446/",
+       "id": "1119446",
+       "season": 1
+      },
+      {
+       "name": "מבט | בול בזמן",
+       "logo": "https://www.kan.org.il/media/t2tnkxiz/gi17701858.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265764/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "בול ההתנדבות שצוייר ע\"י חיילת עולה חדשה, נמסר לנשיא המדינה קציר. הבול ובו ציור המתכתב עם הסיפור \"סבא אליעזר והגזר\" מוצג, ולוין קיפניס מחבר הסיפור קורא מתוכו ומדגיש את המסר \"כי אין לזלזל בעזרה קטנה כשהיא באה בעיתה\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119346/",
+       "id": "1119346",
+       "season": 1
+      },
+      {
+       "name": "מבט | הענקת אות המתנדב ",
+       "logo": "https://www.kan.org.il/media/oc3km4kb/gi17615157.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265763/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "שלוש נשים ממשפחת שופן הפועלות למען משפחות במצוקה, יני אלון וחברותיה המאמצות חולי נפש מביה\"ח באר יעקב, מנחם זהרוני מורה המסייע לתלמידים, נשי מושב משואות יצחק התומכות בעולים חדשים באשקלון, 108 נערי \"עודד\" הגרים בעיירות פיתוח ומקדמים נוער, וגם הגברת חולדה גורביץ' מתנדבת בקרב פצועי צה\"ל, מקבלים כולם את אות המתנדב השנתי בטקס חגיגי בהשתתפות רה\"מ והנשיא",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119344/",
+       "id": "1119344",
+       "season": 1
+      },
+      {
+       "name": "מהדורה קצרה | חסידים של שמחה",
+       "logo": "https://www.kan.org.il/media/54zfuphh/gi17515809.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265762/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "צעירי חב\"ד מביאים את שמחת החנוכה לבסיסי צה\"ל בצפון הארץ. ריקודים סופגניות ובקבוקי וודקה מגרשים את החושך כמצוות החג",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119340/",
+       "id": "1119340",
+       "season": 1
+      },
+      {
+       "name": "מבט | מושיטה יד לקשישים",
+       "logo": "https://www.kan.org.il/media/sjehxz0a/gi17412300.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265761/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "מרים מנדלוב יזמה את הקמת \"בית יד לקשיש\" לשם מגיעים קשישים לפעילות יומית המוציאה אותם מן הבדידות. בין הפעילויות הממומנות ע\"י תרומות, סדנה מיוחדת במינה שהותאמה לקשישים נכים שרובם נעזבו ע\"י משפחותיהם. עם מרים על החדרת תחושת המסוגלות לקשישים והחזרת האמון בעצמם",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119323/",
+       "id": "1119323",
+       "season": 1
+      },
+      {
+       "name": "כלבוטק | מתנדבות עם פז\"ם",
+       "logo": "https://www.kan.org.il/media/u4wlshnb/fi18511065.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265760/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "בני עורי ליווה את ארבעת המתנדבות בבסיסי צה\"ל שהמניע לפועלן הוא אהבת עם ישראל וארץ ישראל. מידי שבוע מגיעות בשקיקה לקחת חלק במשימות שוטפות ואפילו בניקוי נשק. בסוף היום כבר מחכות לפעם הבאה בה יחזרו אל הנשק הקר בלב חם (שודר בתכנית \"כלבוטק\")",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119321/",
+       "id": "1119321",
+       "season": 1
+      },
+      {
+       "name": "מורשה | אבי הפצועים",
+       "logo": "https://www.kan.org.il/media/2yanl3td/fi17500788.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265759/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "\"שמחה אינו זקוק אלא לדקות ספורות כדי לכבוש לבבות, עוד פצוע עוד מילה רכה עוד חיוך ורחש לב חם\" - הם הדברים איתם הוא משכיח לשעה את הכאב. סיפורו של מי שכונה \"אבי הפצועים\" והקדיש את חייו לרווחתם ושמחתם של חיילי צה\"ל, אלמנות ויתומים. השפעתו של רב אריה לוין, התמסרותו לגיבורי ישראל והמתנות הראשונות שקנה עבורם ב-5 לירות. לקט סיפורי חיילים שנפשם נקשרה בניצול השואה שלא מניח להם וממשיך לסייע ולהאיר את עולמם גם לאחר שהשתקמו",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119320/",
+       "id": "1119320",
+       "season": 1
+      },
+      {
+       "name": "כלבוטק | מפלס הדרך לליבם של אנשים",
+       "logo": "https://www.kan.org.il/media/0mkb51zr/fi18500083.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265758/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "שמואל פלד, שרברב בגימלאות, בן 3 ועוד 70 דוהר על אופניו עם ההרמוניקה המפלסת את הדרך לליבם של האנשים. במועדון הקשישים \"תל עמל\" בחיפה מנגן בהתנדבות, בבתי החולים מצחיק במעשי קונדס ילדים מאושפזים, ומספר על השליחות",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119318/",
+       "id": "1119318",
+       "season": 1
+      },
+      {
+       "name": "שלום לבוא שבת | להוציא את הבדידות מבני האדם ",
+       "logo": "https://www.kan.org.il/media/dr4mmfvh/fi18006198.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265757/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "לאחר שאשתו נפטרה הבטיח לעצמו אליהו בלחסן בן ה- 82 שיעשה \"את כל מה שאפשר כדי להוציא את הבדידות מבן האדם\". מאז הוא עוזר למרותקי בית, עולים חדשים, ולמי שזקוק לעזרה, ועושה את כל שיכול כדי להקל. בזמנו הפנוי מגלף בעץ ומבלה עם הנכדים ולשאלה מה הוא מרוויח ממעשיו עונה :\" אם אני מקבל חיוך על פנים של חולה אני הרווחתי\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119317/",
+       "id": "1119317",
+       "season": 1
+      },
+      {
+       "name": "מורשה | שגעון למצווה",
+       "logo": "https://www.kan.org.il/media/0ydmauvp/ei17304727.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265755/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "שגעון למצווה - שמחה אריאלי קם כל בוקר נחוש לעזור לנזקקים. המועדון שהקים לפני 5 שנים הפך לשם דבר וכל מי שפוגש בו ובמעשיו מפליג בשבחו. חלוקת עודפי מזון פירות וירקות למוסדות ילדים, ביגוד לאנשי הספר, מספר איך התחיל באיסוף מצוות וההנאה נפשית שלא מוותר עליה, וגם השכנים מספרים איך טיפח את השכונה, אוסוף נייר לועד למען החייל ומרפא מכאובים בעזרת כוח שיש לו בידיים",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119315/",
+       "id": "1119315",
+       "season": 1
+      },
+      {
+       "name": "צל\"ש עזרה לזולת | אלימלך פירר",
+       "logo": "https://www.kan.org.il/media/fvbf3yy2/oe17013616.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265754/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "\"ברגע שאני רואה את המשפחה עם אור על הפנים אני יודע שעשיתי את המקסימום ושהגעתי למטרה\". על מי שחיפש ומצא דרכים לעזור לאנשים הנמצאים במצוקה בריאותית. פעילות אגודת \"עזרא למרפא\" שהקים בבני ברק מספקת מכשור וציוד רפואי חינם לנזקקים מכל גווני האוכלוסיה. על הידע הרב שיש לו במדע ורפואה ורשת עניפה של קשרים שיצר עם רופאים מכל העולם, המתייעצים אתו לגבי הטיפול בחולה, וגם ראיון עמו של שליחותו החשובה והיותו בורג קטן במערכת המתעסק במציאת פתרונות (שודר בתכנית \"כלבוטק\")",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119314/",
+       "id": "1119314",
+       "season": 1
+      },
+      {
+       "name": "מבט | יחידת המתנדבים המשטרתית",
+       "logo": "https://www.kan.org.il/media/mcuh2sc1/fi17413555.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265753/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "דן סממה יצא לפגוש את מתנדבי יחידת המשטרה החוגגת 5 שנים להיווסדה ושהגיל בה איננו משחק תפקיד. המטרה - לספק ביטחון ולסייע בשמירה על בטחון תושבי ירושלים בסיור שיטור ובילוש. שיחה עם מפקדי המשטרה ועם המתנדבים שהאידיאולוגיה של הגנת המדינה עומדת לנגד עיניהם, וגם יש שוטרת אחת המקווה להצטרפותן של נוספות\n\nי",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119313/",
+       "id": "1119313",
+       "season": 1
+      },
+      {
+       "name": "אנשים טובים באמצע הדרך | מעשי התנדבות",
+       "logo": "https://www.kan.org.il/media/cigmsinu/bb10217287.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265752/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "לקראת השנה החדשה, סיפורם של אנשים טובים העושים למען האחר. טרודי בירגר ניצולת שואה שנדרה להקדיש את חייה למשפחות נזקקות, אבינועם לוריא איש מדע מחיפה משקם אסירים בכלא דמון בחיפה, עליזה והנס זיו אור מפעילים תיאטרון בובות כשליחות אישית והתנדבותית ומופיעים בגני ילדים ובמרכזים קהילתייים, שושנה דורני \"אמא שושי\" עולה מתימן הפותחת את ביתה בפתח תקווה לכל פונה ומביאה מרפא לחולים ותקווה לאלה שאבדו את האמון בחברה ובעצמם, וגם המצלמה הנסתרת של בני עורי עוקבת בצומת רחובות אחר הסב האנונימי הלא הוא ,פאול הלפריק, המסייע בבקרים לתלמידים לחצות את את הכביש בבטחה",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119311/",
+       "id": "1119311",
+       "season": 1
+      },
+      {
+       "name": "מבט | אשת השנה הצעירה",
+       "logo": "https://www.kan.org.il/media/vynf5pt0/fi17413514.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265751/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "מבין מאות בני נוער מתנדבים, נבחרה תמר, בת למשפחה ברוכת ילדים הלומדת בפנימיית בנות, לקבל את תואר \"איש השנה הצעיר\" מידי שר החינוך. בניה בן נון יצא לבית החולים ללוות את תמר בעבודתה עם החולים המאושפזים בבתי החולים ועם אלה שאין מי שיטפל בהם",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119310/",
+       "id": "1119310",
+       "season": 1
+      },
+      {
+       "name": "רוח הארץ | ישראל היפה",
+       "logo": "https://www.kan.org.il/media/pwgpoxvn/ei18910274.png",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2265750/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-15",
+       "plot": "\"מי שלח אותי? אף אחד, הקב\"ה שלח אותי\" - כך השיבה הרבנית ברכה קאפח לאחת הנשים שעזרה להן. סיפורה של הרבנית שמעשיה הטובים ושמה הטוב הולך לפניה. צדוק פרינץ בילה יום במחיצתה ושמע על מפעלי החסד שלה. הכוונתה של  אמה שעליה לעזור לנזקקים, מפעל ה\"בגדייה\" שהקימה, שיעורים במועדונים, ביקורי בית, עזרה לכלות ועוד",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/s1/1119309/",
+       "id": "1119309",
+       "season": 1
+      }
+     ]
+    },
+    {
+     "name": "כל הפרקים",
+     "channels": [
+      {
+       "name": "מאירים את העולם | טריילר",
+       "logo": "https://www.kan.org.il/media/0pajzjnf/squer-logo-image_500x500_-נ-ש-ש-נ-פ-ó-ץ.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270167/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-29",
+       "plot": "",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-1119307/1124244/",
+       "id": "1124244"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

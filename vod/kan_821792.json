@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-821792/",
    "series_id": "821792",
-   "updated": "2026-12-02 07:18",
+   "updated": "2026-12-03 12:03",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "יפעת גליק ואנה פינס | 02.12.2026",
+       "logo": "https://www.kan.org.il/media/grrppliv/גליקאתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270949/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-02",
+       "plot": "מגזין אקטואליה יומי. יפעת גליק ואנה פינס עם כותרות החדשות, ראיונות עומק, אנשי השעה, והרגעים האנושיים שמרכיבים את המציאות הישראלית.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-821792/1125600/",
+       "id": "1125600"
+      },
       {
        "name": "יפעת גליק ואנה פינס | 01.12.2026",
        "logo": "https://www.kan.org.il/media/xzhdlczh/גליק-ותמרנקי-אתר.png",
