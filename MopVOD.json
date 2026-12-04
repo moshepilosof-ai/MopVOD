@@ -1,6 +1,6 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-04 09:11",
+ "updated": "2026-12-04 18:39",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
@@ -1492,8 +1492,8 @@
    "file": "vod/kan_12373.json",
    "episodes": 51,
    "seasons": 1,
-   "updated": "2026-11-27 13:03",
-   "newest": "2026-11-27",
+   "updated": "2026-12-04 18:23",
+   "newest": "2026-12-04",
    "oldest": "2025-06-15"
   },
   {
@@ -1589,10 +1589,10 @@
   {
    "name": "כאן 11 - סוכן תרבות",
    "file": "vod/kan_12645.json",
-   "episodes": 135,
+   "episodes": 136,
    "seasons": 3,
-   "updated": "2026-11-27 23:59",
-   "newest": "2026-11-27",
+   "updated": "2026-12-04 18:35",
+   "newest": "2026-12-04",
    "oldest": "2024-01-19"
   },
   {
@@ -3677,10 +3677,10 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 165,
+   "episodes": 166,
    "seasons": 1,
-   "updated": "2026-12-03 12:03",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 18:24",
+   "newest": "2026-12-04",
    "oldest": "2024-11-09"
   },
   {

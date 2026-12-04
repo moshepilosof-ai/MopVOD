@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-12373/",
    "series_id": "12373",
-   "updated": "2026-11-27 13:03",
+   "updated": "2026-12-04 18:23",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "אגן הים התיכון עם ורד יפתחי גרין - 04.12.26",
+       "logo": "https://www.kan.org.il/media/csihxzjv/אגן-הים-התיכון.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2271794/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-04",
+       "plot": "התוכנית המיתולוגית ״אגן הים התיכון\" – הפסקול של יום שישי, עם המוזיקה שתלווה אתכם לקראת השבת. מגישה: ורד יפתחי גרין.",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-12373/1126450/",
+       "id": "1126450"
+      },
       {
        "name": "אגן הים התיכון עם ורד יפתחי גרין - 27.11.26",
        "logo": "https://www.kan.org.il/media/sc3e4ric/2711.jpg",
@@ -451,15 +460,6 @@
        "plot": "התוכנית המיתולוגית ״אגן הים התיכון\" – הפסקול של יום שישי, עם המוזיקה שתלווה אתכם לקראת השבת. מגישה: ורד יפתחי גרין.",
        "page": "https://www.kan.org.il/content/kan/kan-11/p-12373/963287/",
        "id": "963287"
-      },
-      {
-       "name": "אגן הים התיכון עם ורד יפתחי גרין - 17.10.25",
-       "logo": "https://www.kan.org.il/media/lqbdae2t/s0490725_1_t00_00_44_22still001.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1890802/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2025-10-17",
-       "plot": "התוכנית המיתולוגית ״אגן הים התיכון\" – הפסקול של יום שישי, עם המוזיקה שתלווה אתכם לקראת השבת. מגישה: ורד יפתחי גרין.",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-12373/961069/",
-       "id": "961069"
       },
       {
        "name": "אגן הים התיכון - הצצה | חכי עוד רגע",
