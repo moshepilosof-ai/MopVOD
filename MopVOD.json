@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-03 12:18",
+ "updated": "2026-12-04 09:11",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-02 23:42",
+   "updated": "2026-12-04 02:52",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,17 +16,17 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-02 23:42",
+   "updated": "2026-12-04 02:52",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
   {
    "name": "כאן 11 - המהדורה המרכזית",
    "file": "vod/kan11_news.json",
-   "episodes": 2294,
+   "episodes": 2295,
    "seasons": 1,
-   "updated": "2026-12-03 12:11",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 09:05",
+   "newest": "2026-12-03",
    "oldest": "2017-11-28"
   },
   {
@@ -41,10 +41,10 @@
   {
    "name": "כאן 11 - בשכונה שלנו",
    "file": "vod/kan_1000407.json",
-   "episodes": 33,
+   "episodes": 34,
    "seasons": 1,
-   "updated": "2026-11-27 00:06",
-   "newest": "2026-11-26",
+   "updated": "2026-12-04 08:56",
+   "newest": "2026-12-03",
    "oldest": "2026-02-19"
   },
   {
@@ -466,9 +466,9 @@
    "file": "vod/kan_1075348.json",
    "episodes": 51,
    "seasons": 2,
-   "updated": "2026-12-02 07:21",
-   "newest": "2026-11-17",
-   "oldest": "2026-07-21"
+   "updated": "2026-12-04 08:59",
+   "newest": "2026-11-19",
+   "oldest": "2026-07-22"
   },
   {
    "name": "כאן 11 - אדם בתוך עצמו | חגיגות 80 לשלום חנוך",
@@ -516,12 +516,21 @@
    "oldest": "2026-07-12"
   },
   {
+   "name": "כאן 11 - הוסטל ז'בוטינסקי",
+   "file": "vod/kan_1079723.json",
+   "episodes": 1,
+   "seasons": 1,
+   "updated": "2026-12-04 08:58",
+   "newest": "2026-07-21",
+   "oldest": "2026-07-21"
+  },
+  {
    "name": "כאן 11 - כאן חדשות +",
    "file": "vod/kan_1080424.json",
-   "episodes": 56,
+   "episodes": 57,
    "seasons": 1,
-   "updated": "2026-12-03 12:09",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 09:02",
+   "newest": "2026-12-03",
    "oldest": "2026-07-26"
   },
   {
@@ -1049,9 +1058,9 @@
   {
    "name": "כאן 11 - חוה אלברשטיין חוגגת 80",
    "file": "vod/kan_1123116.json",
-   "episodes": 11,
+   "episodes": 14,
    "seasons": 2,
-   "updated": "2026-12-03 12:08",
+   "updated": "2026-12-04 09:01",
    "newest": "2026-12-03",
    "oldest": "2026-11-25"
   },
@@ -1085,10 +1094,10 @@
   {
    "name": "כאן 11 - שרון ואורי",
    "file": "vod/kan_11288.json",
-   "episodes": 568,
+   "episodes": 569,
    "seasons": 1,
-   "updated": "2026-11-28 22:35",
-   "newest": "2026-11-28",
+   "updated": "2026-12-04 09:09",
+   "newest": "2026-12-03",
    "oldest": "2017-10-13"
   },
   {
@@ -1184,10 +1193,10 @@
   {
    "name": "כאן 11 - חדשות הלילה",
    "file": "vod/kan_11602.json",
-   "episodes": 2068,
+   "episodes": 2069,
    "seasons": 1,
-   "updated": "2026-12-03 12:08",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 09:01",
+   "newest": "2026-12-03",
    "oldest": "2017-12-10"
   },
   {
@@ -1535,10 +1544,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1746,
+   "episodes": 1747,
    "seasons": 3,
-   "updated": "2026-12-03 12:11",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 09:05",
+   "newest": "2026-12-03",
    "oldest": "2019-02-17"
   },
   {
@@ -3677,9 +3686,9 @@
   {
    "name": "כאן 11 - כאן בשש",
    "file": "vod/kan_821794.json",
-   "episodes": 449,
+   "episodes": 450,
    "seasons": 1,
-   "updated": "2026-12-03 12:09",
+   "updated": "2026-12-04 09:02",
    "newest": "2027-07-23",
    "oldest": "2024-11-10"
   },
@@ -4100,10 +4109,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 744,
+   "episodes": 746,
    "seasons": 2,
-   "updated": "2026-12-03 12:13",
-   "newest": "2026-12-02",
+   "updated": "2026-12-04 09:07",
+   "newest": "2026-12-03",
    "oldest": "2024-09-18"
   },
   {
@@ -4381,7 +4390,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 7,
    "seasons": 1,
-   "updated": "2026-12-02 23:26",
+   "updated": "2026-12-04 02:36",
    "newest": null,
    "oldest": null
   },
@@ -4390,7 +4399,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-02 23:42",
+   "updated": "2026-12-04 02:53",
    "newest": null,
    "oldest": null
   },

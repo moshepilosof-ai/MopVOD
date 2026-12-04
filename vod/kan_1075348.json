@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-1075348/",
    "series_id": "1075348",
-   "updated": "2026-12-02 07:21",
+   "updated": "2026-12-04 08:59",
    "sub_categories": [
     {
      "name": "עונה 1",
      "channels": [
+      {
+       "name": "הכוורת | פרק 57",
+       "logo": "https://www.kan.org.il/media/lrkmikdv/כוורת-312.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2267060/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-19",
+       "plot": "שלושה מוחות חדים של אשת קריאייטיב, סטודנט למדעי המחשב וחייל משוחרר ינסו לפצח את הכוורת בעזרת ידע, זריזות ואסטרטגיה מי מהם יחזור עם הכסף הביתה? שעשועון טריוויה בהנחיית שלמור שטרוזמן",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1120963/",
+       "id": "1120963",
+       "season": 1
+      },
       {
        "name": "הכוורת | פרק 56",
        "logo": "https://www.kan.org.il/media/dikbcc5n/לאתר.jpg",
@@ -499,16 +509,6 @@
        "plot": "משחק הזוגות המהיר של הכוורת, שעשועון טריוויה בהנחיית שלמור שטרוזמן. זוג נשוי מול זוג חברים בלב ובנפש. איזו זוגיות תוכיח את עצמה מול הכוורת?",
        "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1079932/",
        "id": "1079932",
-       "season": 1
-      },
-      {
-       "name": "הכוורת | פרק 7",
-       "logo": "https://www.kan.org.il/media/vbbn424u/לאתר.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2227745/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-07-21",
-       "plot": "שלושה מתמודדים, שלושה סיבובים וכוורת אחת. מי יצליח לעקוץ את הכוורת? משחק טריוויה לכל המשפחה בהנחיית שלמור שטרוזמן\nהערב בכוורת שלושה מתמודדים ינסו לפצח את הכוורת. הם יצליחו או ייעקצו?",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1075348/s1/1079487/",
-       "id": "1079487",
        "season": 1
       }
      ]
