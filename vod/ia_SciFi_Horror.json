@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-02 23:42",
+   "updated": "2026-12-04 02:52",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -2753,17 +2753,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Thirsty Dead 1974",
-       "logo": "https://archive.org/services/img/the-thirsty-dead-1974",
-       "url": "https://archive.org/details/the-thirsty-dead-1974",
-       "date": "1974-01-01",
-       "plot": "Beautiful young girls are kidnapped off the streets of Manila by a death cult that needs their blood to remain immortal.",
-       "page": "https://archive.org/details/the-thirsty-dead-1974",
-       "id": "the-thirsty-dead-1974",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Vampires Night Orgy 1974",
        "logo": "https://archive.org/services/img/the-vampires-night-orgy-1974",
        "url": "https://archive.org/details/the-vampires-night-orgy-1974",
@@ -2775,13 +2764,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Captain Kronos Vampire Hunter 1974",
-       "logo": "https://archive.org/services/img/captain-kronos-vampire-hunter-1974_202412",
-       "url": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
+       "name": "The Thirsty Dead 1974",
+       "logo": "https://archive.org/services/img/the-thirsty-dead-1974",
+       "url": "https://archive.org/details/the-thirsty-dead-1974",
        "date": "1974-01-01",
-       "plot": "An ex soldier turned master swordsman and his hunchback assistant must solve a macabre mystery surrounding a village where vampires drain all women of their vitality leaving them decrepit and frail.",
-       "page": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
-       "id": "captain-kronos-vampire-hunter-1974_202412",
+       "plot": "Beautiful young girls are kidnapped off the streets of Manila by a death cult that needs their blood to remain immortal.",
+       "page": "https://archive.org/details/the-thirsty-dead-1974",
+       "id": "the-thirsty-dead-1974",
        "duration": null,
        "resolve": "archive"
       },
@@ -2841,6 +2830,28 @@
        "resolve": "archive"
       },
       {
+       "name": "Captain Kronos Vampire Hunter 1974",
+       "logo": "https://archive.org/services/img/captain-kronos-vampire-hunter-1974_202412",
+       "url": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
+       "date": "1974-01-01",
+       "plot": "An ex soldier turned master swordsman and his hunchback assistant must solve a macabre mystery surrounding a village where vampires drain all women of their vitality leaving them decrepit and frail.",
+       "page": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
+       "id": "captain-kronos-vampire-hunter-1974_202412",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The House On Skull Mountain 1974",
+       "logo": "https://archive.org/services/img/the-house-on-skull-mountain-1974",
+       "url": "https://archive.org/details/the-house-on-skull-mountain-1974",
+       "date": "1974-01-01",
+       "plot": "Murders occur at the southern estate of a voodoo priestess when four relatives gather to hear her will.",
+       "page": "https://archive.org/details/the-house-on-skull-mountain-1974",
+       "id": "the-house-on-skull-mountain-1974",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Beast Must Die 1974",
        "logo": "https://archive.org/services/img/the-beast-must-die-1974_202412",
        "url": "https://archive.org/details/the-beast-must-die-1974_202412",
@@ -2859,17 +2870,6 @@
        "plot": "A killer is cleaning up the streets of Milan by murdering those considered as deviant and leaving an ornamental dragonfly, soaked in the blood on each body.",
        "page": "https://archive.org/details/a-dragonfly-for-each-corpse-1974",
        "id": "a-dragonfly-for-each-corpse-1974",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The House On Skull Mountain 1974",
-       "logo": "https://archive.org/services/img/the-house-on-skull-mountain-1974",
-       "url": "https://archive.org/details/the-house-on-skull-mountain-1974",
-       "date": "1974-01-01",
-       "plot": "Murders occur at the southern estate of a voodoo priestess when four relatives gather to hear her will.",
-       "page": "https://archive.org/details/the-house-on-skull-mountain-1974",
-       "id": "the-house-on-skull-mountain-1974",
        "duration": null,
        "resolve": "archive"
       },
@@ -2918,17 +2918,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dead People",
-       "logo": "https://archive.org/services/img/dead_people_ipod",
-       "url": "https://archive.org/details/dead_people_ipod",
-       "date": "1973-01-01",
-       "plot": "Creepy Drive-In style living dead movie",
-       "page": "https://archive.org/details/dead_people_ipod",
-       "id": "dead_people_ipod",
-       "duration": "01:29:35",
-       "resolve": "archive"
-      },
-      {
        "name": "Werewolf of Washington",
        "logo": "https://archive.org/services/img/werewolf_washington",
        "url": "https://archive.org/details/werewolf_washington",
@@ -2948,6 +2937,17 @@
        "page": "https://archive.org/details/HorrorExpresswithSpanishSubtitles",
        "id": "HorrorExpresswithSpanishSubtitles",
        "duration": "1:27:04",
+       "resolve": "archive"
+      },
+      {
+       "name": "Dead People",
+       "logo": "https://archive.org/services/img/dead_people_ipod",
+       "url": "https://archive.org/details/dead_people_ipod",
+       "date": "1973-01-01",
+       "plot": "Creepy Drive-In style living dead movie",
+       "page": "https://archive.org/details/dead_people_ipod",
+       "id": "dead_people_ipod",
+       "duration": "01:29:35",
        "resolve": "archive"
       },
       {
@@ -3105,17 +3105,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Legend Of Hell House 1973",
-       "logo": "https://archive.org/services/img/the-legend-of-hell-house-1973",
-       "url": "https://archive.org/details/the-legend-of-hell-house-1973",
-       "date": "1973-01-01",
-       "plot": "A physicist, his wife and two mediums are hired to investigate a house, where 27 guests had inexplicably died in 1927, along with most of a team of paranormal investigators in the early 1950s",
-       "page": "https://archive.org/details/the-legend-of-hell-house-1973",
-       "id": "the-legend-of-hell-house-1973",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Young Hannah, Queen Of The Vampires 1973",
        "logo": "https://archive.org/services/img/young-hannah-queen-of-the-vampires-1973",
        "url": "https://archive.org/details/young-hannah-queen-of-the-vampires-1973",
@@ -3123,6 +3112,17 @@
        "plot": "A man investigating the death of his archaeologists father discovers an ancient vampire burial ground that the creature is about to awaken and attack a nearby village.",
        "page": "https://archive.org/details/young-hannah-queen-of-the-vampires-1973",
        "id": "young-hannah-queen-of-the-vampires-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Legend Of Hell House 1973",
+       "logo": "https://archive.org/services/img/the-legend-of-hell-house-1973",
+       "url": "https://archive.org/details/the-legend-of-hell-house-1973",
+       "date": "1973-01-01",
+       "plot": "A physicist, his wife and two mediums are hired to investigate a house, where 27 guests had inexplicably died in 1927, along with most of a team of paranormal investigators in the early 1950s",
+       "page": "https://archive.org/details/the-legend-of-hell-house-1973",
+       "id": "the-legend-of-hell-house-1973",
        "duration": null,
        "resolve": "archive"
       },
@@ -3754,6 +3754,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Countess Dracula 1971",
+       "logo": "https://archive.org/services/img/countess-dracula-1971_20240614",
+       "url": "https://archive.org/details/countess-dracula-1971_20240614",
+       "date": "1971-01-01",
+       "plot": "In 17th-century Hungary, a sinister elderly widow Countess Elisabeth Nádasdy maintains her misleading youthful appearance by bathing in the blood of virgins regularly supplied to her by faithful servant.",
+       "page": "https://archive.org/details/countess-dracula-1971_20240614",
+       "id": "countess-dracula-1971_20240614",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Fifth Cord 1971",
        "logo": "https://archive.org/services/img/the-fifth-cord-1971",
        "url": "https://archive.org/details/the-fifth-cord-1971",
@@ -3772,17 +3783,6 @@
        "plot": "Variation on the Exorcist craze of the 70's. The owner of a castles ancestors made a deal with the devil and now every generation produces a succubus. Erika Blanc plays the latest incarnation though her victims succumb more to the seven deadly sins. Dubbed English",
        "page": "https://archive.org/details/devils-nightmare-the-1971",
        "id": "devils-nightmare-the-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Countess Dracula 1971",
-       "logo": "https://archive.org/services/img/countess-dracula-1971_20240614",
-       "url": "https://archive.org/details/countess-dracula-1971_20240614",
-       "date": "1971-01-01",
-       "plot": "In 17th-century Hungary, a sinister elderly widow Countess Elisabeth Nádasdy maintains her misleading youthful appearance by bathing in the blood of virgins regularly supplied to her by faithful servant.",
-       "page": "https://archive.org/details/countess-dracula-1971_20240614",
-       "id": "countess-dracula-1971_20240614",
        "duration": null,
        "resolve": "archive"
       },
@@ -3809,6 +3809,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Werewolf Vs The Vampire Woman 1971",
+       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
+       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
+       "date": "1971-01-01",
+       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
+       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
+       "id": "the-werewolf-vs-the-vampire-woman_202407",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Night Evelyn Came Out Of The Grave 1971",
        "logo": "https://archive.org/services/img/the-night-evelyn-came-out-of-the-grave-1971_202407",
        "url": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
@@ -3820,13 +3831,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Werewolf Vs The Vampire Woman 1971",
-       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
-       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
+       "name": "ドラキュラの湖 Lake Of Dracula 1971",
+       "logo": "https://archive.org/services/img/lake-of-dracula-1971",
+       "url": "https://archive.org/details/lake-of-dracula-1971",
        "date": "1971-01-01",
-       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
-       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
-       "id": "the-werewolf-vs-the-vampire-woman_202407",
+       "plot": "A doctor investigates the murders of several women at a lakeside resort and believe that a vampire is responsible for the gruesome killngs.",
+       "page": "https://archive.org/details/lake-of-dracula-1971",
+       "id": "lake-of-dracula-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3849,17 +3860,6 @@
        "plot": "An insurance investigator tries to determine any irregularities in the policy of a heiress' dead husband, but soon finds himself suspected of her murder.",
        "page": "https://archive.org/details/the-case-of-the-scorpions-tail-1971",
        "id": "the-case-of-the-scorpions-tail-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ドラキュラの湖 Lake Of Dracula 1971",
-       "logo": "https://archive.org/services/img/lake-of-dracula-1971",
-       "url": "https://archive.org/details/lake-of-dracula-1971",
-       "date": "1971-01-01",
-       "plot": "A doctor investigates the murders of several women at a lakeside resort and believe that a vampire is responsible for the gruesome killngs.",
-       "page": "https://archive.org/details/lake-of-dracula-1971",
-       "id": "lake-of-dracula-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3941,17 +3941,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Taste The Blood Of Dacula 1970",
-       "logo": "https://archive.org/services/img/taste-the-blood-of-dacula-1970",
-       "url": "https://archive.org/details/taste-the-blood-of-dacula-1970",
-       "date": "1970-01-01",
-       "plot": "Three distinguished English gentlemen seeking new levels of excitement and pleasure unwittingly resurrect the blasphemous Count Dracula.",
-       "page": "https://archive.org/details/taste-the-blood-of-dacula-1970",
-       "id": "taste-the-blood-of-dacula-1970",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Bird with the Crystal Plumage (1970)",
        "logo": "https://archive.org/services/img/the.-bird.-with.-the.-crystal.-plumage.-1970",
        "url": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
@@ -3959,6 +3948,17 @@
        "plot": "The Bird with the Crystal Plumage is a 1970 giallo film written and directed by Dario Argento. It follows an American writer named Sam Dalmas, who witnesses an attempted murder in an art gallery while vacationing in Rome. As he becomes embroiled in the investigation of a serial killer targeting young women, he must uncover the murderer's identity before he and his girlfriend become the next victims.",
        "page": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
        "id": "the.-bird.-with.-the.-crystal.-plumage.-1970",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Taste The Blood Of Dacula 1970",
+       "logo": "https://archive.org/services/img/taste-the-blood-of-dacula-1970",
+       "url": "https://archive.org/details/taste-the-blood-of-dacula-1970",
+       "date": "1970-01-01",
+       "plot": "Three distinguished English gentlemen seeking new levels of excitement and pleasure unwittingly resurrect the blasphemous Count Dracula.",
+       "page": "https://archive.org/details/taste-the-blood-of-dacula-1970",
+       "id": "taste-the-blood-of-dacula-1970",
        "duration": null,
        "resolve": "archive"
       },
@@ -4331,17 +4331,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Blood Beast Terror 1968",
-       "logo": "https://archive.org/services/img/the-blood-beast-terror-1968",
-       "url": "https://archive.org/details/the-blood-beast-terror-1968",
-       "date": "1968-01-01",
-       "plot": "In 19th century London, macabre murders shock the local countryside.",
-       "page": "https://archive.org/details/the-blood-beast-terror-1968",
-       "id": "the-blood-beast-terror-1968",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Deadly Inheritance 1968",
        "logo": "https://archive.org/services/img/deadly-inheritance-1968",
        "url": "https://archive.org/details/deadly-inheritance-1968",
@@ -4349,6 +4338,17 @@
        "plot": "The death of a surprisingly rich railroad worker leads to mysterious murders within his testamentary heirs.",
        "page": "https://archive.org/details/deadly-inheritance-1968",
        "id": "deadly-inheritance-1968",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Blood Beast Terror 1968",
+       "logo": "https://archive.org/services/img/the-blood-beast-terror-1968",
+       "url": "https://archive.org/details/the-blood-beast-terror-1968",
+       "date": "1968-01-01",
+       "plot": "In 19th century London, macabre murders shock the local countryside.",
+       "page": "https://archive.org/details/the-blood-beast-terror-1968",
+       "id": "the-blood-beast-terror-1968",
        "duration": null,
        "resolve": "archive"
       },
@@ -5046,17 +5046,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Diary Of A Madman (1963)",
-       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
-       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "date": "1963-01-01",
-       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
-       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "id": "diary.-of.-a.-madman.-1963",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Maniac",
        "logo": "https://archive.org/services/img/maniac_202107",
        "url": "https://archive.org/details/maniac_202107",
@@ -5108,6 +5097,17 @@
        "plot": "Title: The Ghost Summary: A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the dead to haunt them. Directed by: Riccardo Freda Actors: Barbara Steele, Peter Baldwin, Elio Jotta Production Company: Panda Societa per L'Industria Cinematografica Release Date: 30 March 1963 (Italy) Aspect Ratio: 1.85 : 1 A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the d",
        "page": "https://archive.org/details/tg63998",
        "id": "tg63998",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Diary Of A Madman (1963)",
+       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
+       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "date": "1963-01-01",
+       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
+       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "id": "diary.-of.-a.-madman.-1963",
        "duration": null,
        "resolve": "archive"
       },
@@ -5651,17 +5651,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
-       "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Leech Woman",
        "logo": "https://archive.org/services/img/the-leech-woman",
        "url": "https://archive.org/details/the-leech-woman",
@@ -5680,6 +5669,17 @@
        "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
        "page": "https://archive.org/details/atom.-age.-vampire.-1960",
        "id": "atom.-age.-vampire.-1960",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "House of Usher (1960)",
+       "logo": "https://archive.org/services/img/house.of.-usher-1960",
+       "url": "https://archive.org/details/house.of.-usher-1960",
+       "date": "1960-01-01",
+       "plot": "\"House of Usher\" is a film adaptation of Edgar Allan Poe's classic short story. Directed by Roger Corman, it explores themes of madness, isolation, and the supernatural. The film follows the troubled journey of Philip Winthrop, who travels to the eerie Usher estate to propose to his beloved, Madeline Usher. Philip is unaware of the dark history and strange atmosphere surrounding the Usher family. He arrives at the crumbling mansion, greeted by an unsettling ambiance and the ominous presence of Roderick Usher, Madeline’s brother. Roderick is tormented by family curses and the deathly surroundin",
+       "page": "https://archive.org/details/house.of.-usher-1960",
+       "id": "house.of.-usher-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -5706,13 +5706,13 @@
        "resolve": "archive"
       },
       {
-       "name": "House of Usher (1960)",
-       "logo": "https://archive.org/services/img/house.of.-usher-1960",
-       "url": "https://archive.org/details/house.of.-usher-1960",
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
        "date": "1960-01-01",
-       "plot": "\"House of Usher\" is a film adaptation of Edgar Allan Poe's classic short story. Directed by Roger Corman, it explores themes of madness, isolation, and the supernatural. The film follows the troubled journey of Philip Winthrop, who travels to the eerie Usher estate to propose to his beloved, Madeline Usher. Philip is unaware of the dark history and strange atmosphere surrounding the Usher family. He arrives at the crumbling mansion, greeted by an unsettling ambiance and the ominous presence of Roderick Usher, Madeline’s brother. Roderick is tormented by family curses and the deathly surroundin",
-       "page": "https://archive.org/details/house.of.-usher-1960",
-       "id": "house.of.-usher-1960",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -8436,17 +8436,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Wolf Blood 1925",
-       "logo": "https://archive.org/services/img/WolfBlood1925",
-       "url": "https://archive.org/details/WolfBlood1925",
-       "date": null,
-       "plot": "The oldest remaining werewolf movie. A silent feature. Dick Bannister is the new field boss of the Ford Logging Company, a Canadian logging-crew during a time when conflicts with the powerful Consolidated Lumber Company, a bitter rival company, have turned bloody, like a private war. His boss, Miss Edith Ford, comes to inspect the lumberjack camp, bringing her doctor fiancÃ© with her. Dick is attacked by his rivals and left for dead. His loss of blood is so great that he needs a transfusion, but no human will volunteer, so the surgeon uses a wolf as a source of the blood. Afterwards, Dick begi",
-       "page": "https://archive.org/details/WolfBlood1925",
-       "id": "WolfBlood1925",
-       "duration": "1:07:01",
-       "resolve": "archive"
-      },
-      {
        "name": "VAMPYR (1932)",
        "logo": "https://archive.org/services/img/Vampyr1932",
        "url": "https://archive.org/details/Vampyr1932",
@@ -8455,6 +8444,17 @@
        "page": "https://archive.org/details/Vampyr1932",
        "id": "Vampyr1932",
        "duration": "1:12:49",
+       "resolve": "archive"
+      },
+      {
+       "name": "Wolf Blood 1925",
+       "logo": "https://archive.org/services/img/WolfBlood1925",
+       "url": "https://archive.org/details/WolfBlood1925",
+       "date": null,
+       "plot": "The oldest remaining werewolf movie. A silent feature. Dick Bannister is the new field boss of the Ford Logging Company, a Canadian logging-crew during a time when conflicts with the powerful Consolidated Lumber Company, a bitter rival company, have turned bloody, like a private war. His boss, Miss Edith Ford, comes to inspect the lumberjack camp, bringing her doctor fiancÃ© with her. Dick is attacked by his rivals and left for dead. His loss of blood is so great that he needs a transfusion, but no human will volunteer, so the surgeon uses a wolf as a source of the blood. Afterwards, Dick begi",
+       "page": "https://archive.org/details/WolfBlood1925",
+       "id": "WolfBlood1925",
+       "duration": "1:07:01",
        "resolve": "archive"
       },
       {
@@ -8865,17 +8865,6 @@
        "resolve": "archive"
       },
       {
-       "name": "War of The Monsters 1966",
-       "logo": "https://archive.org/services/img/WarOfTheMonsters1966_106",
-       "url": "https://archive.org/details/WarOfTheMonsters1966_106",
-       "date": null,
-       "plot": "The 2nd entry in the Giant Monster Gamera film series from Japanese movie company Daei and the first in color. Engish Language Version produced and released by American International Pictures (AIP)",
-       "page": "https://archive.org/details/WarOfTheMonsters1966_106",
-       "id": "WarOfTheMonsters1966_106",
-       "duration": "1:28:30",
-       "resolve": "archive"
-      },
-      {
        "name": "The Little Shop of Horrors (1960)",
        "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960",
        "url": "https://archive.org/details/TheLittleShopOfHorrors1960",
@@ -8884,6 +8873,17 @@
        "page": "https://archive.org/details/TheLittleShopOfHorrors1960",
        "id": "TheLittleShopOfHorrors1960",
        "duration": "1:12:33",
+       "resolve": "archive"
+      },
+      {
+       "name": "War of The Monsters 1966",
+       "logo": "https://archive.org/services/img/WarOfTheMonsters1966_106",
+       "url": "https://archive.org/details/WarOfTheMonsters1966_106",
+       "date": null,
+       "plot": "The 2nd entry in the Giant Monster Gamera film series from Japanese movie company Daei and the first in color. Engish Language Version produced and released by American International Pictures (AIP)",
+       "page": "https://archive.org/details/WarOfTheMonsters1966_106",
+       "id": "WarOfTheMonsters1966_106",
+       "duration": "1:28:30",
        "resolve": "archive"
       },
       {
@@ -9162,17 +9162,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Brain That Wouldn't Die-HD",
-       "logo": "https://archive.org/services/img/BrainThatWouldntDie_201607",
-       "url": "https://archive.org/details/BrainThatWouldntDie_201607",
-       "date": null,
-       "plot": "mad scientist keeps his girlfriend decapitated head alive while he hunts for a replacement body, from a living person! there's also a creepy monster living in a closet trying to get out. definitely recommend getting the bluray for the full 1080p experience.",
-       "page": "https://archive.org/details/BrainThatWouldntDie_201607",
-       "id": "BrainThatWouldntDie_201607",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dr Jekyll and Mr Hyde (1913)",
        "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
        "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
@@ -9184,6 +9173,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Brain That Wouldn't Die-HD",
+       "logo": "https://archive.org/services/img/BrainThatWouldntDie_201607",
+       "url": "https://archive.org/details/BrainThatWouldntDie_201607",
+       "date": null,
+       "plot": "mad scientist keeps his girlfriend decapitated head alive while he hunts for a replacement body, from a living person! there's also a creepy monster living in a closet trying to get out. definitely recommend getting the bluray for the full 1080p experience.",
+       "page": "https://archive.org/details/BrainThatWouldntDie_201607",
+       "id": "BrainThatWouldntDie_201607",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Hands Of A Stranger",
        "logo": "https://archive.org/services/img/HandsOfAStranger",
        "url": "https://archive.org/details/HandsOfAStranger",
@@ -9192,6 +9192,17 @@
        "page": "https://archive.org/details/HandsOfAStranger",
        "id": "HandsOfAStranger",
        "duration": "1:25:18",
+       "resolve": "archive"
+      },
+      {
+       "name": "Carnival of Souls ( iPod Video Version )",
+       "logo": "https://archive.org/services/img/carnival_of_souls",
+       "url": "https://archive.org/details/carnival_of_souls",
+       "date": null,
+       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
+       "page": "https://archive.org/details/carnival_of_souls",
+       "id": "carnival_of_souls",
+       "duration": "01:22:59",
        "resolve": "archive"
       },
       {
@@ -9236,17 +9247,6 @@
        "page": "https://archive.org/details/TheVampireBat1933_68",
        "id": "TheVampireBat1933_68",
        "duration": "59:42",
-       "resolve": "archive"
-      },
-      {
-       "name": "Carnival of Souls ( iPod Video Version )",
-       "logo": "https://archive.org/services/img/carnival_of_souls",
-       "url": "https://archive.org/details/carnival_of_souls",
-       "date": null,
-       "plot": "During a drag race, Mary Henry and her two friends are forced off of a bridge. Their car sinks into the depths of a river. Mary emerges unharmed from the river, the sole survivor of the crash. She begins a new life as a church organist. Mary suddenly finds herself haunted by a ghostly figure that seems to stalk her. This horror / thriller film is part of the Feature Film Archives and has been reformatted to work with the Video iPod.",
-       "page": "https://archive.org/details/carnival_of_souls",
-       "id": "carnival_of_souls",
-       "duration": "01:22:59",
        "resolve": "archive"
       },
       {
@@ -9415,17 +9415,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "date": null,
-       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
-       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "duration": "3:36:58",
-       "resolve": "archive"
-      },
-      {
        "name": "Creature from the Haunted Sea",
        "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
        "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
@@ -9434,6 +9423,17 @@
        "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
        "id": "creaturefromthehauntedsea_1961",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "date": null,
+       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
+       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "duration": "3:36:58",
        "resolve": "archive"
       },
       {
@@ -9745,17 +9745,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Devil Times Five - Upgrade",
-       "logo": "https://archive.org/services/img/DevilTimesFiveUpgrade",
-       "url": "https://archive.org/details/DevilTimesFiveUpgrade",
-       "date": null,
-       "plot": "Variously known as “Peopletoys” (original title), and “Devil Times Five” (elsewhere in the Archive), this print is titled “The Horrible House on the Hill.” My source claims an aspect ratio of 1.78:1. It’s a clearer print, with better color reproduction, than the others already here. Stars include future teen heartthrob Leif Garrett, his mother Carolyn Stellar and sister Dawn Lyn; Shelley Morrison (“Rosario” on “Will and Grace);” and Sorrell Booke (“Boss Hogg.”)",
-       "page": "https://archive.org/details/DevilTimesFiveUpgrade",
-       "id": "DevilTimesFiveUpgrade",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In - Week 22: \"Woof Woof\" A Father's Day Special",
        "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
        "url": "https://archive.org/details/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
@@ -9767,13 +9756,24 @@
        "resolve": "archive"
       },
       {
-       "name": "Deadtime Stories",
-       "logo": "https://archive.org/services/img/deadtime-stories-1986",
-       "url": "https://archive.org/details/deadtime-stories-1986",
+       "name": "Devil Times Five - Upgrade",
+       "logo": "https://archive.org/services/img/DevilTimesFiveUpgrade",
+       "url": "https://archive.org/details/DevilTimesFiveUpgrade",
        "date": null,
-       "plot": "A babysitting uncle tells his charges three horror stories - about a killer witch, Little Red Riding Hood and a werewolf, and \"Goldi Lox\" and the three bears.",
-       "page": "https://archive.org/details/deadtime-stories-1986",
-       "id": "deadtime-stories-1986",
+       "plot": "Variously known as “Peopletoys” (original title), and “Devil Times Five” (elsewhere in the Archive), this print is titled “The Horrible House on the Hill.” My source claims an aspect ratio of 1.78:1. It’s a clearer print, with better color reproduction, than the others already here. Stars include future teen heartthrob Leif Garrett, his mother Carolyn Stellar and sister Dawn Lyn; Shelley Morrison (“Rosario” on “Will and Grace);” and Sorrell Booke (“Boss Hogg.”)",
+       "page": "https://archive.org/details/DevilTimesFiveUpgrade",
+       "id": "DevilTimesFiveUpgrade",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
+       "logo": "https://archive.org/services/img/Week68",
+       "url": "https://archive.org/details/Week68",
+       "date": null,
+       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
+       "page": "https://archive.org/details/Week68",
+       "id": "Week68",
        "duration": null,
        "resolve": "archive"
       },
@@ -9789,13 +9789,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
-       "logo": "https://archive.org/services/img/Week68",
-       "url": "https://archive.org/details/Week68",
+       "name": "Deadtime Stories",
+       "logo": "https://archive.org/services/img/deadtime-stories-1986",
+       "url": "https://archive.org/details/deadtime-stories-1986",
        "date": null,
-       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
-       "page": "https://archive.org/details/Week68",
-       "id": "Week68",
+       "plot": "A babysitting uncle tells his charges three horror stories - about a killer witch, Little Red Riding Hood and a werewolf, and \"Goldi Lox\" and the three bears.",
+       "page": "https://archive.org/details/deadtime-stories-1986",
+       "id": "deadtime-stories-1986",
        "duration": null,
        "resolve": "archive"
       },
