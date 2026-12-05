@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-04 02:52",
+   "updated": "2026-12-05 10:15",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -383,13 +383,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Fantasy Island - Malcolm McDowell, Fyvush Finkel",
-       "logo": "https://archive.org/services/img/fantasy-island-1.07",
-       "url": "https://archive.org/details/fantasy-island-1.07",
+       "name": "The Life of Birds (1998 TV documentary series)",
+       "logo": "https://archive.org/services/img/thelifeofbirds1998BBC",
+       "url": "https://archive.org/details/thelifeofbirds1998BBC",
        "date": "1998-01-01",
-       "plot": "ABC broadcast",
-       "page": "https://archive.org/details/fantasy-island-1.07",
-       "id": "fantasy-island-1.07",
+       "plot": "David Attenborough's comprehensive and richly detailed study of birds, examining the variety of different species and their ways of life.",
+       "page": "https://archive.org/details/thelifeofbirds1998BBC",
+       "id": "thelifeofbirds1998BBC",
        "duration": null,
        "resolve": "archive"
       },
@@ -401,17 +401,6 @@
        "plot": "Hier findet ihr Folgen der Harald Schmidt Show aus dem Jahr 1998. Ich wünsche euch eine gute Unterhaltung und vor allem viel Spaß. Euer weitze45",
        "page": "https://archive.org/details/87577577",
        "id": "87577577",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Life of Birds (1998 TV documentary series)",
-       "logo": "https://archive.org/services/img/thelifeofbirds1998BBC",
-       "url": "https://archive.org/details/thelifeofbirds1998BBC",
-       "date": "1998-01-01",
-       "plot": "David Attenborough's comprehensive and richly detailed study of birds, examining the variety of different species and their ways of life.",
-       "page": "https://archive.org/details/thelifeofbirds1998BBC",
-       "id": "thelifeofbirds1998BBC",
        "duration": null,
        "resolve": "archive"
       },
@@ -735,6 +724,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Models Inc. (1994–95) soap",
+       "logo": "https://archive.org/services/img/models-inc.-intro",
+       "url": "https://archive.org/details/models-inc.-intro",
+       "date": "1994-01-01",
+       "plot": "Models Inc. (1994–95) spin-off of Melrose Place - 29 eps Models Inc. is an American prime time soap opera that aired on Fox during the 1994–95 television season. A spin-off of Melrose Place, it is the third series in the Beverly Hills, 90210 franchise. Models Inc. revolves around a Los Angeles modeling agency run by Hillary Michaels, the mother of Melrose Place's Amanda Wood… Read more See more on Wikipedia Created by Charles Pratt Jr., Frank South. Linda Gray, Cameron Daddo, Brian Gaskill, David Goldsmith, Teresa Hill, Heather Medway, Carrie-Anne Moss, Cassidy Rae, Stephanie Romanov, Kylie Tr",
+       "page": "https://archive.org/details/models-inc.-intro",
+       "id": "models-inc.-intro",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Playboy Secrets of Making Love 2",
        "logo": "https://archive.org/services/img/playboy-secrets-of-making-love-2",
        "url": "https://archive.org/details/playboy-secrets-of-making-love-2",
@@ -746,17 +746,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Garfield and Friends Season 6 (1993)",
-       "logo": "https://archive.org/services/img/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
-       "url": "https://archive.org/details/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
-       "date": "1993-01-01",
-       "plot": "",
-       "page": "https://archive.org/details/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
-       "id": "098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "David Lynch's Hotel Room ( 1993)",
        "logo": "https://archive.org/services/img/david-lynchs-hotel-room-1993-highest-quality-version-1080-p",
        "url": "https://archive.org/details/david-lynchs-hotel-room-1993-highest-quality-version-1080-p",
@@ -764,6 +753,17 @@
        "plot": "David Lynch's Hotel Room (1993) is a surreal and introspective anthology series that delves into the enigmatic depths of human existence. Set within the confines of Room 603 at the Railroad Hotel in New York City, each episode transports viewers to a different era, from the roaring 1930s to the turbulent 1960s and the contemporary 1990s. With Lynch's signature blend of dreamlike imagery, haunting sound design, and enigmatic characters, the series explores themes of love, loss, isolation, and the ever-present undercurrent of the uncanny. Despite its brevity, Hotel Room offers a glimpse into Lyn",
        "page": "https://archive.org/details/david-lynchs-hotel-room-1993-highest-quality-version-1080-p",
        "id": "david-lynchs-hotel-room-1993-highest-quality-version-1080-p",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Garfield and Friends Season 6 (1993)",
+       "logo": "https://archive.org/services/img/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
+       "url": "https://archive.org/details/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
+       "date": "1993-01-01",
+       "plot": "",
+       "page": "https://archive.org/details/098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
+       "id": "098dr.jekyllandmr.mousepaydaymaydayhowtodrivehumanscrazydvdripxvidphz",
        "duration": null,
        "resolve": "archive"
       },
@@ -2032,6 +2032,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Barbary Coast - Complete Series 1975",
+       "logo": "https://archive.org/services/img/barbary-coast-complete-series-1975",
+       "url": "https://archive.org/details/barbary-coast-complete-series-1975",
+       "date": "1975-04-04",
+       "plot": "Barbary Coast is an American television series that aired on ABC . The pilot film first aired on May 4, 1975, and the series itself premiered September 8, 1975; the last episode aired January 9, 1976. With an 1870s setting, Barbary Coast features the adventures of government agent Jeff Cable (played by William Shatner ), and his pal, conman and gambler Cash (\"Cash makes no enemies\") Conover ( Doug McClure ; played by Dennis Cole in the pilot) who is the owner of the Golden Gate Casino. The title was taken from the setting, \"a square-mile section of San Francisco called the Barbary Coast, a wid",
+       "page": "https://archive.org/details/barbary-coast-complete-series-1975",
+       "id": "barbary-coast-complete-series-1975",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Space 1999 (Complete Series 1)",
        "logo": "https://archive.org/services/img/Space1999.Series1",
        "url": "https://archive.org/details/Space1999.Series1",
@@ -2105,17 +2116,6 @@
        "plot": "S1 E1 \"Breakaway\" (1975 Watch episodes for free! https://www.shoutfactorytv.com/series/space-1999 https://tubitv.com/series/3253/space-1999",
        "page": "https://archive.org/details/space-1999-1",
        "id": "space-1999-1",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Father Brown - Complete Series 1974",
-       "logo": "https://archive.org/services/img/father-brown-complete-series-1974",
-       "url": "https://archive.org/details/father-brown-complete-series-1974",
-       "date": "1974-09-26",
-       "plot": "Father Brown is a British television series , which originally aired on ITV in 1974. It featured Kenneth More as Father Brown , a Roman Catholic priest who solved crime mysteries. The episodes were closely based on the stories by G. K. Chesterton .",
-       "page": "https://archive.org/details/father-brown-complete-series-1974",
-       "id": "father-brown-complete-series-1974",
        "duration": null,
        "resolve": "archive"
       },
@@ -2628,6 +2628,17 @@
        "page": "https://archive.org/details/lucyshow",
        "id": "lucyshow",
        "duration": "Approx 25 Minutes",
+       "resolve": "archive"
+      },
+      {
+       "name": "Captain Scarlet : 1967 TV Series : All Episodes",
+       "logo": "https://archive.org/services/img/captain-scarlet-tv-series",
+       "url": "https://archive.org/details/captain-scarlet-tv-series",
+       "date": "1967-01-01",
+       "plot": "Captain Scarlet and the Mysterons : The 1967 Television Series created by Gerry Anderson. The Mysterons, sworn enemies of Earth, are waging a war of nerves from their Martian complex directed by Mysteron Agent Captain Black. The world security organisation, Spectrum, is fighting for the survival of all mankind. ... Leading the fight, one man fate has made indestructible . His name: Captain Scarlet. These are High Quality recordings designed for streaming over a fast fibre connection. Each episode also includes a Standard Quality recording (marked \"640x360\"), for streaming on a slower connectio",
+       "page": "https://archive.org/details/captain-scarlet-tv-series",
+       "id": "captain-scarlet-tv-series",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -3505,17 +3516,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Invisible Man ★ (Complete TV Series)",
-       "logo": "https://archive.org/services/img/the-invisible-man-shadow-bomb",
-       "url": "https://archive.org/details/the-invisible-man-shadow-bomb",
-       "date": "1958-01-01",
-       "plot": "The Invisible Man ★ (Complete TV Series) I now have uploaded ★ all 26 Episodes: 2 Seasons of 13 each - Minus the Un-aired Pilot Episode \"The Invisible Man\" - for the ★ Complete Series! This page was finally completed on January 17th, 2023 - 2 Years and 2 Weeks after the first episodes were uploaded. While trying to unlock the secrets to invisibility, British scientist Peter Brady (Tim Turner) suffers a tragic accident that leaves him permanently invisible. (As seen in #1 \" Secret Experiment \".) With no antidote in sight, Brady becomes an accidental superhero, protecting the British government ",
-       "page": "https://archive.org/details/the-invisible-man-shadow-bomb",
-       "id": "the-invisible-man-shadow-bomb",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Leave It to Beaver (The Complete Series) [1957 - 1963]",
        "logo": "https://archive.org/services/img/leave-it-to-beaver-the-complete-series-1957-1963",
        "url": "https://archive.org/details/leave-it-to-beaver-the-complete-series-1957-1963",
@@ -4033,6 +4033,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Sherlock Holmes in The Case of the Split Ticket",
+       "logo": "https://archive.org/services/img/Sherlock_Holmes_TCOT_Split_Ticket",
+       "url": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
+       "date": "1954-01-01",
+       "plot": "Part of the 1954 TV series. An Irishman partners with two other persons to purchase a lottery ticket, but then is unable to collect his winnings.",
+       "page": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
+       "id": "Sherlock_Holmes_TCOT_Split_Ticket",
+       "duration": "26:37",
+       "resolve": "archive"
+      },
+      {
        "name": "Groucho Marx in ''You Bet Your Life'' (''Chair'') (Comedy/Game Show)",
        "logo": "https://archive.org/services/img/GrouchoChair",
        "url": "https://archive.org/details/GrouchoChair",
@@ -4096,17 +4107,6 @@
        "page": "https://archive.org/details/TheSpaceAdventuresOfFlashGordon_981",
        "id": "TheSpaceAdventuresOfFlashGordon_981",
        "duration": "26:00",
-       "resolve": "archive"
-      },
-      {
-       "name": "Sherlock Holmes in The Case of the Split Ticket",
-       "logo": "https://archive.org/services/img/Sherlock_Holmes_TCOT_Split_Ticket",
-       "url": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
-       "date": "1954-01-01",
-       "plot": "Part of the 1954 TV series. An Irishman partners with two other persons to purchase a lottery ticket, but then is unable to collect his winnings.",
-       "page": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
-       "id": "Sherlock_Holmes_TCOT_Split_Ticket",
-       "duration": "26:37",
        "resolve": "archive"
       },
       {
@@ -4759,17 +4759,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jackie Gleason on \"Cavalcade of Stars\"",
-       "logo": "https://archive.org/services/img/Cavalcade_Of_Stars",
-       "url": "https://archive.org/details/Cavalcade_Of_Stars",
-       "date": "1951-01-01",
-       "plot": "Jackie Gleason on segment of the popular 50's TV series \"Cavalcade of Stars\", doing a sketch called \"The Honeymooners\", which was later turned into a sitcom. \"Cavalcade of Stars\" started in 1949 and quickly became one of the most popular shows on The DuMont Television Network. Jackie Gleason was the 3rd and most popular host of the series. \"The Honeymooners\" started as a series of sketches, and later became a classic CBS sitcom still shown in syndication today. While the sitcom is still copyrighted, \"Cavalcade of Stars\" has long been public domain. This excerpt is all I have of the episode (I ",
-       "page": "https://archive.org/details/Cavalcade_Of_Stars",
-       "id": "Cavalcade_Of_Stars",
-       "duration": "Approx 9 Minutes",
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet ( 1951)",
        "logo": "https://archive.org/services/img/Dragnet1951",
        "url": "https://archive.org/details/Dragnet1951",
@@ -4778,6 +4767,17 @@
        "page": "https://archive.org/details/Dragnet1951",
        "id": "Dragnet1951",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jackie Gleason on \"Cavalcade of Stars\"",
+       "logo": "https://archive.org/services/img/Cavalcade_Of_Stars",
+       "url": "https://archive.org/details/Cavalcade_Of_Stars",
+       "date": "1951-01-01",
+       "plot": "Jackie Gleason on segment of the popular 50's TV series \"Cavalcade of Stars\", doing a sketch called \"The Honeymooners\", which was later turned into a sitcom. \"Cavalcade of Stars\" started in 1949 and quickly became one of the most popular shows on The DuMont Television Network. Jackie Gleason was the 3rd and most popular host of the series. \"The Honeymooners\" started as a series of sketches, and later became a classic CBS sitcom still shown in syndication today. While the sitcom is still copyrighted, \"Cavalcade of Stars\" has long been public domain. This excerpt is all I have of the episode (I ",
+       "page": "https://archive.org/details/Cavalcade_Of_Stars",
+       "id": "Cavalcade_Of_Stars",
+       "duration": "Approx 9 Minutes",
        "resolve": "archive"
       },
       {
@@ -5385,6 +5385,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Bob Newhart Show",
+       "logo": "https://archive.org/services/img/TheBobNewhartShow",
+       "url": "https://archive.org/details/TheBobNewhartShow",
+       "date": null,
+       "plot": "The show centers on Robert Hartley, Ph.D. (Newhart), a Chicago psychologist. It divides most of its action between the character's work and his home life, with Hartley's supportive, although occasionally sarcastic, wife Emily (Suzanne Pleshette), and their friendly but inept neighbor, airline navigator Howard Borden (Bill Daily). At the medical office where Hartley had his psychology practice are Jerry Robinson, D.D.S. (Peter Bonerz), an orthodontist who also has a practice on the floor, and their receptionist, Carol Kester (Marcia Wallace), as well as a number of other doctors who appear occa",
+       "page": "https://archive.org/details/TheBobNewhartShow",
+       "id": "TheBobNewhartShow",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Benny Hill Show",
        "logo": "https://archive.org/services/img/the-benny-hill-show",
        "url": "https://archive.org/details/the-benny-hill-show",
@@ -5425,17 +5436,6 @@
        "plot": "Kolchak: The Night Stalker is an American television series that aired on ABC during the 1974–1975 season. It featured a fictional Chicago newspaper reporter—Carl Kolchak, played by Darren McGavin—who investigated mysterious crimes with unlikely causes, particularly those that law enforcement authorities would not follow up. These often involved the supernatural or science fiction, including fantastic creatures. Wiki",
        "page": "https://archive.org/details/KolchakTheNightStalker",
        "id": "KolchakTheNightStalker",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Bob Newhart Show",
-       "logo": "https://archive.org/services/img/TheBobNewhartShow",
-       "url": "https://archive.org/details/TheBobNewhartShow",
-       "date": null,
-       "plot": "The show centers on Robert Hartley, Ph.D. (Newhart), a Chicago psychologist. It divides most of its action between the character's work and his home life, with Hartley's supportive, although occasionally sarcastic, wife Emily (Suzanne Pleshette), and their friendly but inept neighbor, airline navigator Howard Borden (Bill Daily). At the medical office where Hartley had his psychology practice are Jerry Robinson, D.D.S. (Peter Bonerz), an orthodontist who also has a practice on the floor, and their receptionist, Carol Kester (Marcia Wallace), as well as a number of other doctors who appear occa",
-       "page": "https://archive.org/details/TheBobNewhartShow",
-       "id": "TheBobNewhartShow",
        "duration": null,
        "resolve": "archive"
       },
@@ -5715,6 +5715,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Doctor Who S04 (1966-1967)",
+       "logo": "https://archive.org/services/img/doctorwho_s04",
+       "url": "https://archive.org/details/doctorwho_s04",
+       "date": null,
+       "plot": "Fourth season of Doctor Who with the First and Second Doctor.",
+       "page": "https://archive.org/details/doctorwho_s04",
+       "id": "doctorwho_s04",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Buried Treasure",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Buried_Treasure",
        "url": "https://archive.org/details/Cisco_Kid_-_Buried_Treasure",
@@ -5756,17 +5767,6 @@
        "page": "https://archive.org/details/TheRoyRogersShow-OutlawsGirl",
        "id": "TheRoyRogersShow-OutlawsGirl",
        "duration": "25:48",
-       "resolve": "archive"
-      },
-      {
-       "name": "Doctor Who S04 (1966-1967)",
-       "logo": "https://archive.org/services/img/doctorwho_s04",
-       "url": "https://archive.org/details/doctorwho_s04",
-       "date": null,
-       "plot": "Fourth season of Doctor Who with the First and Second Doctor.",
-       "page": "https://archive.org/details/doctorwho_s04",
-       "id": "doctorwho_s04",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -6287,6 +6287,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Alfred Hitchcock Presents - Complete Season 1 (39 Episodes) (restored, colorized) (1955, TV series)",
+       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "url": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "date": null,
+       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
+       "page": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "id": "alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "26 Men - Trouble at Pinnacle Peak",
        "logo": "https://archive.org/services/img/26Men-TroubleAtPinnaclePeak",
        "url": "https://archive.org/details/26Men-TroubleAtPinnaclePeak",
@@ -6430,17 +6441,6 @@
        "resolve": "archive"
       },
       {
-       "name": "'Tales of Tomorrow' - The little black bag (1952)",
-       "logo": "https://archive.org/services/img/talesOfTomorrow-TheLittleBlackBag1952",
-       "url": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
-       "date": null,
-       "plot": "Episode \"The little black bag\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 30 May 1952 (Season 1, Episode 35). Cast: Vicki Cumming, Joan Blondell Directed by: Charles S. Dubin Complete with original commercials.",
-       "page": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
-       "id": "talesOfTomorrow-TheLittleBlackBag1952",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Robin_Hood_44_-_The_Goldmaker",
        "logo": "https://archive.org/services/img/Robin_Hood_44_-_The_Goldmaker",
        "url": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
@@ -6448,6 +6448,17 @@
        "plot": "The Adventures Of Robin Hood season 2 ep05",
        "page": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
        "id": "Robin_Hood_44_-_The_Goldmaker",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "'Tales of Tomorrow' - The little black bag (1952)",
+       "logo": "https://archive.org/services/img/talesOfTomorrow-TheLittleBlackBag1952",
+       "url": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
+       "date": null,
+       "plot": "Episode \"The little black bag\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 30 May 1952 (Season 1, Episode 35). Cast: Vicki Cumming, Joan Blondell Directed by: Charles S. Dubin Complete with original commercials.",
+       "page": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
+       "id": "talesOfTomorrow-TheLittleBlackBag1952",
        "duration": null,
        "resolve": "archive"
       },
@@ -6881,6 +6892,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ALF (Complete Series)",
+       "logo": "https://archive.org/services/img/alf-complete",
+       "url": "https://archive.org/details/alf-complete",
+       "date": null,
+       "plot": "Every Episode of ALF (1986-1990)",
+       "page": "https://archive.org/details/alf-complete",
+       "id": "alf-complete",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Invisible Man - Secret Experiment (1958)",
        "logo": "https://archive.org/services/img/InvisibleMan-SecretExperiment1958",
        "url": "https://archive.org/details/InvisibleMan-SecretExperiment1958",
@@ -6921,17 +6943,6 @@
        "plot": "Andy Griffith Episode, Rivals",
        "page": "https://archive.org/details/Andy_Griffith_Rivals",
        "id": "Andy_Griffith_Rivals",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ALF (Complete Series)",
-       "logo": "https://archive.org/services/img/alf-complete",
-       "url": "https://archive.org/details/alf-complete",
-       "date": null,
-       "plot": "Every Episode of ALF (1986-1990)",
-       "page": "https://archive.org/details/alf-complete",
-       "id": "alf-complete",
        "duration": null,
        "resolve": "archive"
       },
@@ -6991,17 +7002,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shasta soda commercial - Frankenstein",
-       "logo": "https://archive.org/services/img/ShastaSodaCommercial-Frankenstein",
-       "url": "https://archive.org/details/ShastaSodaCommercial-Frankenstein",
-       "date": null,
-       "plot": "Soda commercial featuring everyone's favorite famous monster!",
-       "page": "https://archive.org/details/ShastaSodaCommercial-Frankenstein",
-       "id": "ShastaSodaCommercial-Frankenstein",
-       "duration": "0:56",
-       "resolve": "archive"
-      },
-      {
        "name": "Ironside Season 6",
        "logo": "https://archive.org/services/img/ironside-S06",
        "url": "https://archive.org/details/ironside-S06",
@@ -7013,14 +7013,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Hill street blues Season 3",
-       "logo": "https://archive.org/services/img/hill.street.blues.s-03",
-       "url": "https://archive.org/details/hill.street.blues.s-03",
+       "name": "Shasta soda commercial - Frankenstein",
+       "logo": "https://archive.org/services/img/ShastaSodaCommercial-Frankenstein",
+       "url": "https://archive.org/details/ShastaSodaCommercial-Frankenstein",
        "date": null,
-       "plot": "The Complete Third Season",
-       "page": "https://archive.org/details/hill.street.blues.s-03",
-       "id": "hill.street.blues.s-03",
-       "duration": null,
+       "plot": "Soda commercial featuring everyone's favorite famous monster!",
+       "page": "https://archive.org/details/ShastaSodaCommercial-Frankenstein",
+       "id": "ShastaSodaCommercial-Frankenstein",
+       "duration": "0:56",
        "resolve": "archive"
       },
       {
@@ -7031,6 +7031,17 @@
        "plot": "The Complete Season 4 of Ironside",
        "page": "https://archive.org/details/ironsideS04",
        "id": "ironsideS04",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hill street blues Season 3",
+       "logo": "https://archive.org/services/img/hill.street.blues.s-03",
+       "url": "https://archive.org/details/hill.street.blues.s-03",
+       "date": null,
+       "plot": "The Complete Third Season",
+       "page": "https://archive.org/details/hill.street.blues.s-03",
+       "id": "hill.street.blues.s-03",
        "duration": null,
        "resolve": "archive"
       },
@@ -7057,17 +7068,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jed Buys Stock",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep05 Jed Buys Stock",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
-       "id": "Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Ironside Season 3",
        "logo": "https://archive.org/services/img/ironsideS03",
        "url": "https://archive.org/details/ironsideS03",
@@ -7075,6 +7075,17 @@
        "plot": "Complete Series 3 of Ironside",
        "page": "https://archive.org/details/ironsideS03",
        "id": "ironsideS03",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jed Buys Stock",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep05 Jed Buys Stock",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
+       "id": "Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
        "duration": null,
        "resolve": "archive"
       },
@@ -7189,17 +7200,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Newhart Season 1",
-       "logo": "https://archive.org/services/img/NewhartSeries",
-       "url": "https://archive.org/details/NewhartSeries",
-       "date": null,
-       "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
-       "page": "https://archive.org/details/NewhartSeries",
-       "id": "NewhartSeries",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Ironside Season 5",
        "logo": "https://archive.org/services/img/ironside-S05",
        "url": "https://archive.org/details/ironside-S05",
@@ -7207,6 +7207,17 @@
        "plot": "Complete series 5 of Ironside",
        "page": "https://archive.org/details/ironside-S05",
        "id": "ironside-S05",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Newhart Season 1",
+       "logo": "https://archive.org/services/img/NewhartSeries",
+       "url": "https://archive.org/details/NewhartSeries",
+       "date": null,
+       "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
+       "page": "https://archive.org/details/NewhartSeries",
+       "id": "NewhartSeries",
        "duration": null,
        "resolve": "archive"
       },
@@ -7706,17 +7717,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Alfred Hitchcock Presents - Complete Season 1 (39 Episodes) (restored, colorized) (1955, TV series)",
-       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "url": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "date": null,
-       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
-       "page": "https://archive.org/details/alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "id": "alfred-hitchcock-presents-s-1e-1-colorized-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "1958 NFL Championship",
        "logo": "https://archive.org/services/img/1958NflChampionship",
        "url": "https://archive.org/details/1958NflChampionship",
@@ -7725,6 +7725,17 @@
        "page": "https://archive.org/details/1958NflChampionship",
        "id": "1958NflChampionship",
        "duration": "2:35:16",
+       "resolve": "archive"
+      },
+      {
+       "name": "Only Fools & Horses Specials 1991-1993 (Uncut)",
+       "logo": "https://archive.org/services/img/only-fools-specials-1",
+       "url": "https://archive.org/details/only-fools-specials-1",
+       "date": null,
+       "plot": "The uncut 1991-1993 specials. Scenes that are always cut on broadcast/dvd include: Miami Twice: This special was originally shown in 2 different parts rather than a feature length movie. Part 1 being 'The American Dream'. while part 2 was just named 'Miami Twice/Oh To Be In England'. Part 2 also didn't originally have canned laughter. Cuts include: The Omen 'O Fortuna' song every time Rodney And Damien look at one another, Rodney And Delboy getting on to the plane which originally led into part 2, Status Quo's 'Rockin All Over The World' playing on Dels headphones and Del & Rodney heading into",
+       "page": "https://archive.org/details/only-fools-specials-1",
+       "id": "only-fools-specials-1",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -7882,17 +7893,6 @@
        "resolve": "archive"
       },
       {
-       "name": "GEORGE & MILDRED (1976-79) (Full Series)",
-       "logo": "https://archive.org/services/img/george-mildred-1976-79",
-       "url": "https://archive.org/details/george-mildred-1976-79",
-       "date": null,
-       "plot": "George and Mildred Roper have just moved into a middle-class neighborhood.",
-       "page": "https://archive.org/details/george-mildred-1976-79",
-       "id": "george-mildred-1976-79",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Pledge of Allegiance",
        "logo": "https://archive.org/services/img/PledgeOfAllegiance",
        "url": "https://archive.org/details/PledgeOfAllegiance",
@@ -7904,13 +7904,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Only Fools & Horses Specials 1991-1993 (Uncut)",
-       "logo": "https://archive.org/services/img/only-fools-specials-1",
-       "url": "https://archive.org/details/only-fools-specials-1",
+       "name": "GEORGE & MILDRED (1976-79) (Full Series)",
+       "logo": "https://archive.org/services/img/george-mildred-1976-79",
+       "url": "https://archive.org/details/george-mildred-1976-79",
        "date": null,
-       "plot": "The uncut 1991-1993 specials. Scenes that are always cut on broadcast/dvd include: Miami Twice: This special was originally shown in 2 different parts rather than a feature length movie. Part 1 being 'The American Dream'. while part 2 was just named 'Miami Twice/Oh To Be In England'. Part 2 also didn't originally have canned laughter. Cuts include: The Omen 'O Fortuna' song every time Rodney And Damien look at one another, Rodney And Delboy getting on to the plane which originally led into part 2, Status Quo's 'Rockin All Over The World' playing on Dels headphones and Del & Rodney heading into",
-       "page": "https://archive.org/details/only-fools-specials-1",
-       "id": "only-fools-specials-1",
+       "plot": "George and Mildred Roper have just moved into a middle-class neighborhood.",
+       "page": "https://archive.org/details/george-mildred-1976-79",
+       "id": "george-mildred-1976-79",
        "duration": null,
        "resolve": "archive"
       },
@@ -8652,17 +8652,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
-       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "date": null,
-       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
-       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet: The Big Winchester",
        "logo": "https://archive.org/services/img/DragnetTheBigWinchester",
        "url": "https://archive.org/details/DragnetTheBigWinchester",
@@ -8681,6 +8670,17 @@
        "plot": "Ozzie and Harriet An Evening With Hamlet",
        "page": "https://archive.org/details/OZZIE_AND_HARRIET_An_Evening_With_Hamlet",
        "id": "OZZIE_AND_HARRIET_An_Evening_With_Hamlet",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
+       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "date": null,
+       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
+       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -8707,17 +8707,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Adventures of Ozzie & Harriet",
-       "logo": "https://archive.org/services/img/TheAdventuresOfOzzieHarriet_264",
-       "url": "https://archive.org/details/TheAdventuresOfOzzieHarriet_264",
-       "date": null,
-       "plot": "Episode # 1 = \"The Rivals\"",
-       "page": "https://archive.org/details/TheAdventuresOfOzzieHarriet_264",
-       "id": "TheAdventuresOfOzzieHarriet_264",
-       "duration": "24:56",
-       "resolve": "archive"
-      },
-      {
        "name": "To The Manor Born - Season 2 of 3 - TV Series - 1979 - XviD AVI",
        "logo": "https://archive.org/services/img/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
        "url": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
@@ -8726,6 +8715,17 @@
        "page": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
        "id": "to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Adventures of Ozzie & Harriet",
+       "logo": "https://archive.org/services/img/TheAdventuresOfOzzieHarriet_264",
+       "url": "https://archive.org/details/TheAdventuresOfOzzieHarriet_264",
+       "date": null,
+       "plot": "Episode # 1 = \"The Rivals\"",
+       "page": "https://archive.org/details/TheAdventuresOfOzzieHarriet_264",
+       "id": "TheAdventuresOfOzzieHarriet_264",
+       "duration": "24:56",
        "resolve": "archive"
       },
       {
@@ -8894,6 +8894,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Alien Nation (1989) Complete Series",
+       "logo": "https://archive.org/services/img/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
+       "url": "https://archive.org/details/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
+       "date": null,
+       "plot": "Alien Nation is a science fiction police procedural television series in the Alien Nation franchise. Adapted from the 1988 Alien Nation movie, it stars Gary Graham as Detective Matthew Sikes, a Los Angeles police officer reluctantly working with \"Newcomer\" alien Sam \"George\" Francisco, played by Eric Pierpoint . Sikes also has an on again-off again flirtation with a female Newcomer, Cathy Frankel, played by Terri Treas . TV Guide included the series in their 2013 list of 60 shows that were \"Cancelled Too Soon\". DVD's for the series and movies are currently out of print. File info: 1440x1080 HE",
+       "page": "https://archive.org/details/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
+       "id": "alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "This is your Life Lou Costello",
        "logo": "https://archive.org/services/img/TIYL_Lou_Costello",
        "url": "https://archive.org/details/TIYL_Lou_Costello",
@@ -8927,6 +8938,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Alfred Hitchcock Presents - Complete Season 7 (39 Episodes) (restored, colorized) (1961, TV Series)",
+       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "url": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "date": null,
+       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
+       "page": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "id": "alfred-hitchcock-presents-s-7e-1-colorized-sd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Johnny Carson Show",
        "logo": "https://archive.org/services/img/TheJohnnyCarsonShow",
        "url": "https://archive.org/details/TheJohnnyCarsonShow",
@@ -8938,17 +8960,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Alien Nation (1989) Complete Series",
-       "logo": "https://archive.org/services/img/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
-       "url": "https://archive.org/details/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
-       "date": null,
-       "plot": "Alien Nation is a science fiction police procedural television series in the Alien Nation franchise. Adapted from the 1988 Alien Nation movie, it stars Gary Graham as Detective Matthew Sikes, a Los Angeles police officer reluctantly working with \"Newcomer\" alien Sam \"George\" Francisco, played by Eric Pierpoint . Sikes also has an on again-off again flirtation with a female Newcomer, Cathy Frankel, played by Terri Treas . TV Guide included the series in their 2013 list of 60 shows that were \"Cancelled Too Soon\". DVD's for the series and movies are currently out of print. File info: 1440x1080 HE",
-       "page": "https://archive.org/details/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
-       "id": "alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "I LOVE LUCY DISK 1",
        "logo": "https://archive.org/services/img/vts-01-1_20220124_0030",
        "url": "https://archive.org/details/vts-01-1_20220124_0030",
@@ -8956,6 +8967,17 @@
        "plot": "HERE IS DISK 1 OF I LOVE LUCY",
        "page": "https://archive.org/details/vts-01-1_20220124_0030",
        "id": "vts-01-1_20220124_0030",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "CH5 \"Survival\" Episodes (Apr 1997-1999)",
+       "logo": "https://archive.org/services/img/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "url": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "date": null,
+       "plot": "Natural History Documentaries",
+       "page": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "id": "ch5polarodysseyparadoxoftheemperorsoct1998",
        "duration": null,
        "resolve": "archive"
       },
@@ -9055,17 +9077,6 @@
        "plot": "The Cisco Kid ep Ghost Story",
        "page": "https://archive.org/details/Cisco_Kid_-_Ghost_Story",
        "id": "Cisco_Kid_-_Ghost_Story",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "CH5 \"Survival\" Episodes (Apr 1997-1999)",
-       "logo": "https://archive.org/services/img/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "url": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "date": null,
-       "plot": "Natural History Documentaries",
-       "page": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "id": "ch5polarodysseyparadoxoftheemperorsoct1998",
        "duration": null,
        "resolve": "archive"
       },
@@ -9301,6 +9312,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Alfred Hitchcock Presents - Complete Season 2 (39 Episodes) (restored, colorized) (1956, TV Series)",
+       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-2e-13-colorized-sd",
+       "url": "https://archive.org/details/alfred-hitchcock-presents-s-2e-13-colorized-sd",
+       "date": null,
+       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
+       "page": "https://archive.org/details/alfred-hitchcock-presents-s-2e-13-colorized-sd",
+       "id": "alfred-hitchcock-presents-s-2e-13-colorized-sd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Dragnet: The Big Fraud",
        "logo": "https://archive.org/services/img/DragnetTheBigFraud",
        "url": "https://archive.org/details/DragnetTheBigFraud",
@@ -9319,6 +9341,17 @@
        "plot": "Fibber MCGee And Molly Pilot Episode",
        "page": "https://archive.org/details/FMAM_TV_PILOT",
        "id": "FMAM_TV_PILOT",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You Being Served? Series 3 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-3",
+       "url": "https://archive.org/details/are-you-being-served-3",
+       "date": null,
+       "plot": "All of series 3 uncut including the 2 episodes that are always cut on tv and the UK DVD releases (German Week & New Look)",
+       "page": "https://archive.org/details/are-you-being-served-3",
+       "id": "are-you-being-served-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -9389,17 +9422,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Are You Being Served? Series 3 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-3",
-       "url": "https://archive.org/details/are-you-being-served-3",
-       "date": null,
-       "plot": "All of series 3 uncut including the 2 episodes that are always cut on tv and the UK DVD releases (German Week & New Look)",
-       "page": "https://archive.org/details/are-you-being-served-3",
-       "id": "are-you-being-served-3",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Queen Eleanor",
        "logo": "https://archive.org/services/img/Robin_Hood_08_Queen_Eleanor",
        "url": "https://archive.org/details/Robin_Hood_08_Queen_Eleanor",
@@ -9430,6 +9452,17 @@
        "page": "https://archive.org/details/SkyKing-BulletBait",
        "id": "SkyKing-BulletBait",
        "duration": "25:04",
+       "resolve": "archive"
+      },
+      {
+       "name": "Decoy: The Pilot Episode",
+       "logo": "https://archive.org/services/img/DecoyThePilotEpisode",
+       "url": "https://archive.org/details/DecoyThePilotEpisode",
+       "date": null,
+       "plot": "Casey Jones (Beverly Garland) is called in to befriend a young woman when police suspect that her boyfriend is behind a strangulation.",
+       "page": "https://archive.org/details/DecoyThePilotEpisode",
+       "id": "DecoyThePilotEpisode",
+       "duration": "29:40",
        "resolve": "archive"
       },
       {
@@ -9587,17 +9620,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Decoy: The Pilot Episode",
-       "logo": "https://archive.org/services/img/DecoyThePilotEpisode",
-       "url": "https://archive.org/details/DecoyThePilotEpisode",
-       "date": null,
-       "plot": "Casey Jones (Beverly Garland) is called in to befriend a young woman when police suspect that her boyfriend is behind a strangulation.",
-       "page": "https://archive.org/details/DecoyThePilotEpisode",
-       "id": "DecoyThePilotEpisode",
-       "duration": "29:40",
-       "resolve": "archive"
-      },
-      {
        "name": "One Step Beyond : The Last Round",
        "logo": "https://archive.org/services/img/OSB-77_The_Last_Round",
        "url": "https://archive.org/details/OSB-77_The_Last_Round",
@@ -9605,6 +9627,17 @@
        "plot": "One Step Beyond: The Last Round Season 3 Episode 16 First Aired 1/10/1961",
        "page": "https://archive.org/details/OSB-77_The_Last_Round",
        "id": "OSB-77_The_Last_Round",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You Being Served? Series 1 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-uncut",
+       "url": "https://archive.org/details/are-you-being-served-uncut",
+       "date": null,
+       "plot": "All of series 1 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-uncut",
+       "id": "are-you-being-served-uncut",
        "duration": null,
        "resolve": "archive"
       },
@@ -9763,17 +9796,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Alfred Hitchcock Presents - Complete Season 7 (39 Episodes) (restored, colorized) (1961, TV Series)",
-       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "url": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "date": null,
-       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
-       "page": "https://archive.org/details/alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "id": "alfred-hitchcock-presents-s-7e-1-colorized-sd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Carrier Pigeon",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Carrier_Pigeon",
        "url": "https://archive.org/details/Cisco_Kid_-_Carrier_Pigeon",
@@ -9803,17 +9825,6 @@
        "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 06 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_06",
        "id": "The_Mickey_Rooney_Show_Misc_ep_06",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Are You Being Served? Series 1 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-uncut",
-       "url": "https://archive.org/details/are-you-being-served-uncut",
-       "date": null,
-       "plot": "All of series 1 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-uncut",
-       "id": "are-you-being-served-uncut",
        "duration": null,
        "resolve": "archive"
       },
@@ -9862,6 +9873,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Veronica's Closet (1997-2000) complete series",
+       "logo": "https://archive.org/services/img/veronicascloset",
+       "url": "https://archive.org/details/veronicascloset",
+       "date": null,
+       "plot": "Veronica's Closet (1997-2000) complete series",
+       "page": "https://archive.org/details/veronicascloset",
+       "id": "veronicascloset",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
        "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
        "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
@@ -9869,6 +9891,17 @@
        "plot": "Episode “The Double Switch\" of “The Gene Autry Show\", which aired on CBS on Aug. 27, 1950. With original \"Wrigley's\" commercials.",
        "page": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
        "id": "GeneAutryDoubleSwitch08271950",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Are You being Served? Series 4 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-4",
+       "url": "https://archive.org/details/are-you-being-served-4",
+       "date": null,
+       "plot": "All of series 4 uncut including the 3 episodes that are always cut on tv and the UK dvds (No Sale, Forward Mr Grainger & The Father Christmas Affair)",
+       "page": "https://archive.org/details/are-you-being-served-4",
+       "id": "are-you-being-served-4",
        "duration": null,
        "resolve": "archive"
       },
@@ -9914,17 +9947,6 @@
        "page": "https://archive.org/details/FrontierDoctorMysteryOfTheBlackStallion_201509",
        "id": "FrontierDoctorMysteryOfTheBlackStallion_201509",
        "duration": "26:01",
-       "resolve": "archive"
-      },
-      {
-       "name": "Alfred Hitchcock Presents - Complete Season 2 (39 Episodes) (restored, colorized) (1956, TV Series)",
-       "logo": "https://archive.org/services/img/alfred-hitchcock-presents-s-2e-13-colorized-sd",
-       "url": "https://archive.org/details/alfred-hitchcock-presents-s-2e-13-colorized-sd",
-       "date": null,
-       "plot": "Alfred Hitchcock Presents is an American television anthology series created, hosted and produced by Alfred Hitchcock , airing on CBS and NBC , alternately, between 1955 and 1965. It features dramas, thrillers, and mysteries. Between 1962 and 1965, it was renamed The Alfred Hitchcock Hour . Hitchcock himself directed only 18 episodes during its run. By the time the show premiered on October 2, 1955, Hitchcock had been directing films for over three decades. In the 21st century, Time magazine named Alfred Hitchcock Presents as one of \"The 100 Best TV Shows of All Time\". The Writers Guild of Ame",
-       "page": "https://archive.org/details/alfred-hitchcock-presents-s-2e-13-colorized-sd",
-       "id": "alfred-hitchcock-presents-s-2e-13-colorized-sd",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10049,17 +10071,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Veronica's Closet (1997-2000) complete series",
-       "logo": "https://archive.org/services/img/veronicascloset",
-       "url": "https://archive.org/details/veronicascloset",
-       "date": null,
-       "plot": "Veronica's Closet (1997-2000) complete series",
-       "page": "https://archive.org/details/veronicascloset",
-       "id": "veronicascloset",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Confession For Money",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Confession_For_Money",
        "url": "https://archive.org/details/Cisco_Kid_-_Confession_For_Money",
@@ -10067,6 +10078,17 @@
        "plot": "The Cisco Kid ep Confession For Money",
        "page": "https://archive.org/details/Cisco_Kid_-_Confession_For_Money",
        "id": "Cisco_Kid_-_Confession_For_Money",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Electra Woman and Dyna Girl \"The Spider Lady\"",
+       "logo": "https://archive.org/services/img/electra-woman",
+       "url": "https://archive.org/details/electra-woman",
+       "date": null,
+       "plot": "Electra Woman and Dyna Girl \"The Spider Lady\"",
+       "page": "https://archive.org/details/electra-woman",
+       "id": "electra-woman",
        "duration": null,
        "resolve": "archive"
       },
@@ -10111,28 +10133,6 @@
        "plot": "The Adventures Of Ozzie And Harriet Season Three",
        "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
        "id": "the-adventures-of-ozzie-and-harriet-season-three",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Electra Woman and Dyna Girl \"The Spider Lady\"",
-       "logo": "https://archive.org/services/img/electra-woman",
-       "url": "https://archive.org/details/electra-woman",
-       "date": null,
-       "plot": "Electra Woman and Dyna Girl \"The Spider Lady\"",
-       "page": "https://archive.org/details/electra-woman",
-       "id": "electra-woman",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Are You being Served? Series 4 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-4",
-       "url": "https://archive.org/details/are-you-being-served-4",
-       "date": null,
-       "plot": "All of series 4 uncut including the 3 episodes that are always cut on tv and the UK dvds (No Sale, Forward Mr Grainger & The Father Christmas Affair)",
-       "page": "https://archive.org/details/are-you-being-served-4",
-       "id": "are-you-being-served-4",
        "duration": null,
        "resolve": "archive"
       },
@@ -10225,6 +10225,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Are You Being Served? Series 5 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-5",
+       "url": "https://archive.org/details/are-you-being-served-5",
+       "date": null,
+       "plot": "All of series 5 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-5",
+       "id": "are-you-being-served-5",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "'The Adventures of Ellery Queen' - Death Spins a Wheel (1951)",
        "logo": "https://archive.org/services/img/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
        "url": "https://archive.org/details/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
@@ -10313,6 +10324,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Are You Being Served? Series 2 (Uncut)",
+       "logo": "https://archive.org/services/img/are-you-being-served-2",
+       "url": "https://archive.org/details/are-you-being-served-2",
+       "date": null,
+       "plot": "All of series 2 uncut.",
+       "page": "https://archive.org/details/are-you-being-served-2",
+       "id": "are-you-being-served-2",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "I'm A Fool (GE Theater)",
        "logo": "https://archive.org/services/img/ImAFoolgeTheater",
        "url": "https://archive.org/details/ImAFoolgeTheater",
@@ -10346,17 +10368,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Promo_Adventures_of_Superman_1957",
-       "logo": "https://archive.org/services/img/Promo_Adventures_of_Superman_1957",
-       "url": "https://archive.org/details/Promo_Adventures_of_Superman_1957",
-       "date": null,
-       "plot": "Promo Adventures of Superman 1957",
-       "page": "https://archive.org/details/Promo_Adventures_of_Superman_1957",
-       "id": "Promo_Adventures_of_Superman_1957",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Frighteners - TV Show - AVI",
        "logo": "https://archive.org/services/img/the-frighteners-tv-show-avi",
        "url": "https://archive.org/details/the-frighteners-tv-show-avi",
@@ -10368,13 +10379,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Are You Being Served? Series 5 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-5",
-       "url": "https://archive.org/details/are-you-being-served-5",
+       "name": "Promo_Adventures_of_Superman_1957",
+       "logo": "https://archive.org/services/img/Promo_Adventures_of_Superman_1957",
+       "url": "https://archive.org/details/Promo_Adventures_of_Superman_1957",
        "date": null,
-       "plot": "All of series 5 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-5",
-       "id": "are-you-being-served-5",
+       "plot": "Promo Adventures of Superman 1957",
+       "page": "https://archive.org/details/Promo_Adventures_of_Superman_1957",
+       "id": "Promo_Adventures_of_Superman_1957",
        "duration": null,
        "resolve": "archive"
       },
@@ -10478,17 +10489,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Are You Being Served? Series 2 (Uncut)",
-       "logo": "https://archive.org/services/img/are-you-being-served-2",
-       "url": "https://archive.org/details/are-you-being-served-2",
-       "date": null,
-       "plot": "All of series 2 uncut.",
-       "page": "https://archive.org/details/are-you-being-served-2",
-       "id": "are-you-being-served-2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Youngest Outlaw",
        "logo": "https://archive.org/services/img/Robin_Hood_13_The_Youngest_Outlaw",
        "url": "https://archive.org/details/Robin_Hood_13_The_Youngest_Outlaw",
@@ -10577,6 +10577,17 @@
        "resolve": "archive"
       },
       {
+       "name": "DUTY FREE (1984-86) (Full Series)",
+       "logo": "https://archive.org/services/img/duty-free-1984-86",
+       "url": "https://archive.org/details/duty-free-1984-86",
+       "date": null,
+       "plot": "David and Amy are on holiday in Spain, where they meet Robert and Linda, who are also holidaymakers. David and Linda spend their holiday trying to find some time alone together away from their spouses.",
+       "page": "https://archive.org/details/duty-free-1984-86",
+       "id": "duty-free-1984-86",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Midnight Special (1974)",
        "logo": "https://archive.org/services/img/the-midnight-special-1974",
        "url": "https://archive.org/details/the-midnight-special-1974",
@@ -10610,17 +10621,6 @@
        "resolve": "archive"
       },
       {
-       "name": "DUTY FREE (1984-86) (Full Series)",
-       "logo": "https://archive.org/services/img/duty-free-1984-86",
-       "url": "https://archive.org/details/duty-free-1984-86",
-       "date": null,
-       "plot": "David and Amy are on holiday in Spain, where they meet Robert and Linda, who are also holidaymakers. David and Linda spend their holiday trying to find some time alone together away from their spouses.",
-       "page": "https://archive.org/details/duty-free-1984-86",
-       "id": "duty-free-1984-86",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Honest Man",
        "logo": "https://archive.org/services/img/GE_Theater_The_Honest_Man",
        "url": "https://archive.org/details/GE_Theater_The_Honest_Man",
@@ -10650,6 +10650,17 @@
        "plot": "Love That Bob Ep2x14 Grandpa's Christmas Visit",
        "page": "https://archive.org/details/Love_That_Bob_Ep2x14_GrandpasChristmasVisit",
        "id": "Love_That_Bob_Ep2x14_GrandpasChristmasVisit",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "TIMESLIP (1970-71) (Full Series)",
+       "logo": "https://archive.org/services/img/timeslip-1970-71",
+       "url": "https://archive.org/details/timeslip-1970-71",
+       "date": null,
+       "plot": "Simon and Liz were teenage friends who fell into a time hole and found themselves trapped in various periods of the 20th century, where they encounter all sorts of adventures. Many of them involve the nefarious Commander Traynor, who is also traveling in time.",
+       "page": "https://archive.org/details/timeslip-1970-71",
+       "id": "timeslip-1970-71",
        "duration": null,
        "resolve": "archive"
       },
@@ -10841,17 +10852,6 @@
        "resolve": "archive"
       },
       {
-       "name": "TIMESLIP (1970-71) (Full Series)",
-       "logo": "https://archive.org/services/img/timeslip-1970-71",
-       "url": "https://archive.org/details/timeslip-1970-71",
-       "date": null,
-       "plot": "Simon and Liz were teenage friends who fell into a time hole and found themselves trapped in various periods of the 20th century, where they encounter all sorts of adventures. Many of them involve the nefarious Commander Traynor, who is also traveling in time.",
-       "page": "https://archive.org/details/timeslip-1970-71",
-       "id": "timeslip-1970-71",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "'You Bet Your Life' (1955) - Secret Word: Face",
        "logo": "https://archive.org/services/img/youBetYourLife1955-SecretWordFace",
        "url": "https://archive.org/details/youBetYourLife1955-SecretWordFace",
@@ -10973,17 +10973,6 @@
        "resolve": "archive"
       },
       {
-       "name": "DOCTOR IN THE HOUSE (1969-70) (Full Series)",
-       "logo": "https://archive.org/services/img/doctor-in-the-house-1979",
-       "url": "https://archive.org/details/doctor-in-the-house-1979",
-       "date": null,
-       "plot": "The antics and misadventures of a group of medical students at a London hospital, who prove to be a thorn in the side of their superiors.",
-       "page": "https://archive.org/details/doctor-in-the-house-1979",
-       "id": "doctor-in-the-house-1979",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "''Captain Video and His Video Rangers'' - Misc episode 3",
        "logo": "https://archive.org/services/img/Captain_Video_3_Uploaded_By_Yugi_Moto",
        "url": "https://archive.org/details/Captain_Video_3_Uploaded_By_Yugi_Moto",
@@ -11014,6 +11003,17 @@
        "page": "https://archive.org/details/DickTracyAndFlatTop",
        "id": "DickTracyAndFlatTop",
        "duration": "24:04",
+       "resolve": "archive"
+      },
+      {
+       "name": "DOCTOR IN THE HOUSE (1969-70) (Full Series)",
+       "logo": "https://archive.org/services/img/doctor-in-the-house-1979",
+       "url": "https://archive.org/details/doctor-in-the-house-1979",
+       "date": null,
+       "plot": "The antics and misadventures of a group of medical students at a London hospital, who prove to be a thorn in the side of their superiors.",
+       "page": "https://archive.org/details/doctor-in-the-house-1979",
+       "id": "doctor-in-the-house-1979",
+       "duration": null,
        "resolve": "archive"
       },
       {

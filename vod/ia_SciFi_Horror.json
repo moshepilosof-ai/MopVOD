@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-04 02:52",
+   "updated": "2026-12-05 10:15",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -2786,17 +2786,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Living Dead At Manchester Morgue 1974",
-       "logo": "https://archive.org/services/img/the-living-dead-at-manchester-morgue-1974_202405",
-       "url": "https://archive.org/details/the-living-dead-at-manchester-morgue-1974_202405",
-       "date": "1974-01-01",
-       "plot": "Two strangers end up on the run from the police together suspected of committing a series of murders while trying to prove that the dead are being brought back to life by ultrasonic radiation used for pesticide.",
-       "page": "https://archive.org/details/the-living-dead-at-manchester-morgue-1974_202405",
-       "id": "the-living-dead-at-manchester-morgue-1974_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "From Beyond The Grave 1974",
        "logo": "https://archive.org/services/img/from-beyond-the-grave-1974",
        "url": "https://archive.org/details/from-beyond-the-grave-1974",
@@ -2804,6 +2793,17 @@
        "plot": "Four customers buy or steal items from an old antique shop whose motto is \"Offers You Cannot Resist\". A nasty fate awaits those who cheat the shop's mysterious proprietor.",
        "page": "https://archive.org/details/from-beyond-the-grave-1974",
        "id": "from-beyond-the-grave-1974",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Living Dead At Manchester Morgue 1974",
+       "logo": "https://archive.org/services/img/the-living-dead-at-manchester-morgue-1974_202405",
+       "url": "https://archive.org/details/the-living-dead-at-manchester-morgue-1974_202405",
+       "date": "1974-01-01",
+       "plot": "Two strangers end up on the run from the police together suspected of committing a series of murders while trying to prove that the dead are being brought back to life by ultrasonic radiation used for pesticide.",
+       "page": "https://archive.org/details/the-living-dead-at-manchester-morgue-1974_202405",
+       "id": "the-living-dead-at-manchester-morgue-1974_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -3490,17 +3490,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Vampire Circus 1972",
-       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
-       "url": "https://archive.org/details/vampire-circus-1972_202406",
-       "date": "1972-01-01",
-       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
-       "page": "https://archive.org/details/vampire-circus-1972_202406",
-       "id": "vampire-circus-1972_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Demons Of The Mind 1972",
        "logo": "https://archive.org/services/img/demons-of-the-mind-1972",
        "url": "https://archive.org/details/demons-of-the-mind-1972",
@@ -3508,6 +3497,17 @@
        "plot": "A physician discovers that two children are being kept virtually imprisoned in their house by their father. He investigates, and discovers a web of sex, incest, and Satanic possession.",
        "page": "https://archive.org/details/demons-of-the-mind-1972",
        "id": "demons-of-the-mind-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Vampire Circus 1972",
+       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
+       "url": "https://archive.org/details/vampire-circus-1972_202406",
+       "date": "1972-01-01",
+       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
+       "page": "https://archive.org/details/vampire-circus-1972_202406",
+       "id": "vampire-circus-1972_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -4221,17 +4221,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dracula Has Risen From The Grave 1968",
-       "logo": "https://archive.org/services/img/dracula-has-risen-from-the-grave-1968_202406",
-       "url": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
-       "date": "1968-01-01",
-       "plot": "While exorcising Draculas castle a priest unknowingly brings the Count back from the dead. Once awakened, Dracula forces the priest to assist him and seeks out the Monsignor's beautiful daughter as his next victim.",
-       "page": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
-       "id": "dracula-has-risen-from-the-grave-1968_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Night of the Living Dead",
        "logo": "https://archive.org/services/img/notld_201610",
        "url": "https://archive.org/details/notld_201610",
@@ -4243,13 +4232,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Genocide",
-       "logo": "https://archive.org/services/img/genocide_202102",
-       "url": "https://archive.org/details/genocide_202102",
+       "name": "Dracula Has Risen From The Grave 1968",
+       "logo": "https://archive.org/services/img/dracula-has-risen-from-the-grave-1968_202406",
+       "url": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
        "date": "1968-01-01",
-       "plot": "The insects are taking over in this nasty piece of disaster horror directed by Kazui Nihonmatsu. A group of military personnel transporting a hydrogen bomb are left to figure out how and why swarms of killer bugs took down their plane; the answer is more deliriously nihilistic—and convoluted—than you could imagine. Also known as War of the Insects, Genocide enacts a cracked doomsday scenario like no other.",
-       "page": "https://archive.org/details/genocide_202102",
-       "id": "genocide_202102",
+       "plot": "While exorcising Draculas castle a priest unknowingly brings the Count back from the dead. Once awakened, Dracula forces the priest to assist him and seeks out the Monsignor's beautiful daughter as his next victim.",
+       "page": "https://archive.org/details/dracula-has-risen-from-the-grave-1968_202406",
+       "id": "dracula-has-risen-from-the-grave-1968_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -4261,6 +4250,17 @@
        "plot": "Kuroneko is a 1968 Japanese historical drama horror film directed by Kaneto Shindō, and an adaptation of a supernatural folktale. Set during a civil war in feudal Japan, the film's plot concerns the vengeful spirits, or onryō, of a woman and her daughter-in-law, who died at the hands of a band of samurai. It stars Kichiemon Nakamura, Nobuko Otowa, and Kiwako Taichi. Kuroneko was shot in black-and-white and in TohoScope format, and distributed by Toho.",
        "page": "https://archive.org/details/kuroneko-1968_202510",
        "id": "kuroneko-1968_202510",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Genocide",
+       "logo": "https://archive.org/services/img/genocide_202102",
+       "url": "https://archive.org/details/genocide_202102",
+       "date": "1968-01-01",
+       "plot": "The insects are taking over in this nasty piece of disaster horror directed by Kazui Nihonmatsu. A group of military personnel transporting a hydrogen bomb are left to figure out how and why swarms of killer bugs took down their plane; the answer is more deliriously nihilistic—and convoluted—than you could imagine. Also known as War of the Insects, Genocide enacts a cracked doomsday scenario like no other.",
+       "page": "https://archive.org/details/genocide_202102",
+       "id": "genocide_202102",
        "duration": null,
        "resolve": "archive"
       },
@@ -4837,6 +4837,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Last Man on Earth (1964)",
+       "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
+       "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
+       "date": "1964-01-01",
+       "plot": "The Last Man on Earth is a 1964 post-apocalyptic science fiction horror film based on the 1954 novel I Am Legend by Richard Matheson. It follows Dr. Robert Morgan as the sole survivor of a plague that has turned humanity into vampiric creatures. He spends his days hunting these undead beings while grappling with loneliness and the memories of his deceased wife and daughter, ultimately facing a tragic confrontation with a group of infected survivors.",
+       "page": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
+       "id": "the-last-man-on-earth-1964_20251031",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Gorgon (1964)",
        "logo": "https://archive.org/services/img/the.-gorgon.-1964",
        "url": "https://archive.org/details/the.-gorgon.-1964",
@@ -4877,17 +4888,6 @@
        "plot": "When a professor investigating the alleged suicide of his son in a small Balkan village in the 1900th century also turns up dead and mysteriously turned to stone, his remaining son comes to seek the truth. Conspiracy and cover-ups by local doctors and police are only the tip of the iceberg when legend of an ancient deadly entity also come to light.",
        "page": "https://archive.org/details/the-gorgon-1964",
        "id": "the-gorgon-1964",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Last Man on Earth (1964)",
-       "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
-       "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
-       "date": "1964-01-01",
-       "plot": "The Last Man on Earth is a 1964 post-apocalyptic science fiction horror film based on the 1954 novel I Am Legend by Richard Matheson. It follows Dr. Robert Morgan as the sole survivor of a plague that has turned humanity into vampiric creatures. He spends his days hunting these undead beings while grappling with loneliness and the memories of his deceased wife and daughter, ultimately facing a tragic confrontation with a group of infected survivors.",
-       "page": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
-       "id": "the-last-man-on-earth-1964_20251031",
        "duration": null,
        "resolve": "archive"
       },
@@ -5046,6 +5046,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Diary Of A Madman (1963)",
+       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
+       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "date": "1963-01-01",
+       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
+       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
+       "id": "diary.-of.-a.-madman.-1963",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Maniac",
        "logo": "https://archive.org/services/img/maniac_202107",
        "url": "https://archive.org/details/maniac_202107",
@@ -5097,17 +5108,6 @@
        "plot": "Title: The Ghost Summary: A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the dead to haunt them. Directed by: Riccardo Freda Actors: Barbara Steele, Peter Baldwin, Elio Jotta Production Company: Panda Societa per L'Industria Cinematografica Release Date: 30 March 1963 (Italy) Aspect Ratio: 1.85 : 1 A woman and her lover murder her husband, a doctor. Soon, however, strange things start happening, and they wonder if they really killed him, or if he is coming back from the d",
        "page": "https://archive.org/details/tg63998",
        "id": "tg63998",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Diary Of A Madman (1963)",
-       "logo": "https://archive.org/services/img/diary.-of.-a.-madman.-1963",
-       "url": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "date": "1963-01-01",
-       "plot": "Diary of a Madman is a 1963 American horror film directed by Reginald Le Borg and starring Vincent Price, Nancy Kovack, and Chris Warfield. It follows Simon Cordier, a French magistrate who becomes haunted by a malevolent entity called the Horla after executing a prisoner. As the Horla drives him to madness, Cordier struggles with his sanity and ultimately resorts to drastic measures to rid himself of the entity, leading to tragic consequences.",
-       "page": "https://archive.org/details/diary.-of.-a.-madman.-1963",
-       "id": "diary.-of.-a.-madman.-1963",
        "duration": null,
        "resolve": "archive"
       },
@@ -5255,17 +5255,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Night Creatures (1962)",
-       "logo": "https://archive.org/services/img/night.-creatures.-1962",
-       "url": "https://archive.org/details/night.-creatures.-1962",
-       "date": "1962-01-01",
-       "plot": "Night Creatures , also known as Captain Clegg , is a British horror film released in 1962 by Hammer Film Productions. Directed by Peter Graham Scott , the film stars Peter Cushing in the role of Reverend Doctor Blyss and features Oliver Reed , Yvonne Romain , and Patrick Allen in prominent roles. The movie intertwines elements of pirate adventure and supernatural themes, based on Russell Thorndike's novel, Dr. Syn: A Tale of the Romney Marsh . The plot revolves around Reverend Doctor Blyss , who is not just a pious church leader but also conceals a darker identity as the notorious pirate Capta",
-       "page": "https://archive.org/details/night.-creatures.-1962",
-       "id": "night.-creatures.-1962",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Tower of London (1962)",
        "logo": "https://archive.org/services/img/tower-of-london-1962_202510",
        "url": "https://archive.org/details/tower-of-london-1962_202510",
@@ -5273,6 +5262,17 @@
        "plot": "Tower of London is a 1962 historical drama and gothic horror film directed by Roger Corman and starring Vincent Price and Michael Pate. The film follows Richard III, played by Vincent Price, as he schemes to seize the throne of England. The story depicts his ruthless rise to power, including the murder of his brother George and the manipulation of the young princes, all while being haunted by the ghosts of his victims, leading to his eventual madness and downfall.",
        "page": "https://archive.org/details/tower-of-london-1962_202510",
        "id": "tower-of-london-1962_202510",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Night Creatures (1962)",
+       "logo": "https://archive.org/services/img/night.-creatures.-1962",
+       "url": "https://archive.org/details/night.-creatures.-1962",
+       "date": "1962-01-01",
+       "plot": "Night Creatures , also known as Captain Clegg , is a British horror film released in 1962 by Hammer Film Productions. Directed by Peter Graham Scott , the film stars Peter Cushing in the role of Reverend Doctor Blyss and features Oliver Reed , Yvonne Romain , and Patrick Allen in prominent roles. The movie intertwines elements of pirate adventure and supernatural themes, based on Russell Thorndike's novel, Dr. Syn: A Tale of the Romney Marsh . The plot revolves around Reverend Doctor Blyss , who is not just a pious church leader but also conceals a darker identity as the notorious pirate Capta",
+       "page": "https://archive.org/details/night.-creatures.-1962",
+       "id": "night.-creatures.-1962",
        "duration": null,
        "resolve": "archive"
       },
@@ -6019,17 +6019,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Revenge of Frankenstein",
-       "logo": "https://archive.org/services/img/the-revenge-of-frankenstein",
-       "url": "https://archive.org/details/the-revenge-of-frankenstein",
-       "date": "1958-01-01",
-       "plot": "Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the effectiveness of the process and the secret of his identity soon begin to unravel.",
-       "page": "https://archive.org/details/the-revenge-of-frankenstein",
-       "id": "the-revenge-of-frankenstein",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Blob (1958)",
        "logo": "https://archive.org/services/img/the.-blob.-1958",
        "url": "https://archive.org/details/the.-blob.-1958",
@@ -6037,6 +6026,17 @@
        "plot": "The Blob is a 1958 American science fiction horror film directed by Irvin S. Yeaworth Jr. In thhe film, a gelatinous alien life form crashes to Earth in a meteorite and begins to consume everything in its path. Teenagers Steve and Jane discover the creature and try to warn their town, but no one believes them until it's almost too late, leading to a desperate attempt to stop the Blob using cold temperatures.",
        "page": "https://archive.org/details/the.-blob.-1958",
        "id": "the.-blob.-1958",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Revenge of Frankenstein",
+       "logo": "https://archive.org/services/img/the-revenge-of-frankenstein",
+       "url": "https://archive.org/details/the-revenge-of-frankenstein",
+       "date": "1958-01-01",
+       "plot": "Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the effectiveness of the process and the secret of his identity soon begin to unravel.",
+       "page": "https://archive.org/details/the-revenge-of-frankenstein",
+       "id": "the-revenge-of-frankenstein",
        "duration": null,
        "resolve": "archive"
       },
@@ -6184,17 +6184,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Beginning of the End",
-       "logo": "https://archive.org/services/img/BeginningoftheEnd_201509",
-       "url": "https://archive.org/details/BeginningoftheEnd_201509",
-       "date": "1957-01-01",
-       "plot": "Title: Beginning of the End Summary: Audrey Ames, an enterprising journalist, tries to get the scoop on giant grasshoppers accidentally created at the Illinois State experimental farm. She endeavors to save Chicago, despite a ... Directed by: Bert I. Gordon Actors: Production Company: AB-PT Pictures Corp. Release Date: 28 June 1957 (USA) Aspect Ratio: 1.66 : 1 Audrey Ames, an enterprising journalist, tries to get the scoop on giant grasshoppers accidentally created at the Illinois State experimental farm. She endeavors to save Chicago, despite a military cover-up.",
-       "page": "https://archive.org/details/BeginningoftheEnd_201509",
-       "id": "BeginningoftheEnd_201509",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Curse Of Frankenstein 1957",
        "logo": "https://archive.org/services/img/the-curse-of-frankenstein-1957_202406",
        "url": "https://archive.org/details/the-curse-of-frankenstein-1957_202406",
@@ -6202,6 +6191,17 @@
        "plot": "While awaiting execution for murder, Baron Victor Frankenstein tells the story of a creature he built and brought to life, only for it to behave not as he intended.",
        "page": "https://archive.org/details/the-curse-of-frankenstein-1957_202406",
        "id": "the-curse-of-frankenstein-1957_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Beginning of the End",
+       "logo": "https://archive.org/services/img/BeginningoftheEnd_201509",
+       "url": "https://archive.org/details/BeginningoftheEnd_201509",
+       "date": "1957-01-01",
+       "plot": "Title: Beginning of the End Summary: Audrey Ames, an enterprising journalist, tries to get the scoop on giant grasshoppers accidentally created at the Illinois State experimental farm. She endeavors to save Chicago, despite a ... Directed by: Bert I. Gordon Actors: Production Company: AB-PT Pictures Corp. Release Date: 28 June 1957 (USA) Aspect Ratio: 1.66 : 1 Audrey Ames, an enterprising journalist, tries to get the scoop on giant grasshoppers accidentally created at the Illinois State experimental farm. She endeavors to save Chicago, despite a military cover-up.",
+       "page": "https://archive.org/details/BeginningoftheEnd_201509",
+       "id": "BeginningoftheEnd_201509",
        "duration": null,
        "resolve": "archive"
       },
@@ -8491,6 +8491,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Beyond The Door 1974",
+       "logo": "https://archive.org/services/img/beyond-the-door-1974",
+       "url": "https://archive.org/details/beyond-the-door-1974",
+       "date": null,
+       "plot": "Juliet Mills plays a young pregnant woman in San Francisco who is going to have the devil's baby during her strange possession. A man shows up to help her... but what does he really want?",
+       "page": "https://archive.org/details/beyond-the-door-1974",
+       "id": "beyond-the-door-1974",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Creature From The Haunted Sea (1961)",
        "logo": "https://archive.org/services/img/CreatureFromTheHauntedSea1961",
        "url": "https://archive.org/details/CreatureFromTheHauntedSea1961",
@@ -8597,17 +8608,6 @@
        "plot": "From IMDB : France, 18th century. Lieutenant Andre Duvalier (Jack Nicholson) has been accidentally separated from his regiment. He is wandering near the coast when he sees a young woman (Sandra Knight) and asks her for directions to Coldon, where he hopes to rejoin his regiment. But the woman doesn't answer, doesn't even greet him and walks away. Eventually she takes him towards the sea, where she disappears in rough water. Andre loses consciousness while trying to follow her, and is attacked by a bird and awakes in a house where an old woman (Dorothy Neumann) claims never to have seen the wom",
        "page": "https://archive.org/details/RogerCormansTheTerror720p",
        "id": "RogerCormansTheTerror720p",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Beyond The Door 1974",
-       "logo": "https://archive.org/services/img/beyond-the-door-1974",
-       "url": "https://archive.org/details/beyond-the-door-1974",
-       "date": null,
-       "plot": "Juliet Mills plays a young pregnant woman in San Francisco who is going to have the devil's baby during her strange possession. A man shows up to help her... but what does he really want?",
-       "page": "https://archive.org/details/beyond-the-door-1974",
-       "id": "beyond-the-door-1974",
        "duration": null,
        "resolve": "archive"
       },
@@ -9030,17 +9030,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
-       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
-       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "date": null,
-       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
-       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "id": "eyes-without-a-face-1960-restored-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Ghoul - better copy",
        "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
        "url": "https://archive.org/details/TheGhoul-BetterCopy",
@@ -9049,6 +9038,17 @@
        "page": "https://archive.org/details/TheGhoul-BetterCopy",
        "id": "TheGhoul-BetterCopy",
        "duration": "1:20:12",
+       "resolve": "archive"
+      },
+      {
+       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
+       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
+       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "date": null,
+       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
+       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "id": "eyes-without-a-face-1960-restored-720p-hd",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10339,17 +10339,6 @@
        "resolve": "archive"
       },
       {
-       "name": "A Bay Of Blood 1971",
-       "logo": "https://archive.org/services/img/a-bay-of-blood-1971_202405",
-       "url": "https://archive.org/details/a-bay-of-blood-1971_202405",
-       "date": null,
-       "plot": "The murder of a wealthy countess triggers a chain reaction of brutal killings in the surrounding bay area, as several unscrupulous characters try to seize her large estate.",
-       "page": "https://archive.org/details/a-bay-of-blood-1971_202405",
-       "id": "a-bay-of-blood-1971_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Drive In Massacre (1976) Horror",
        "logo": "https://archive.org/services/img/drive-in-massacre-1976-horror-mystery-full-length-movie",
        "url": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
@@ -10357,6 +10346,17 @@
        "plot": "Two police detectives try to catch a serial killer who is stalking a rural California drive-in theater, randomly killing people with a sword.",
        "page": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
        "id": "drive-in-massacre-1976-horror-mystery-full-length-movie",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "A Bay Of Blood 1971",
+       "logo": "https://archive.org/services/img/a-bay-of-blood-1971_202405",
+       "url": "https://archive.org/details/a-bay-of-blood-1971_202405",
+       "date": null,
+       "plot": "The murder of a wealthy countess triggers a chain reaction of brutal killings in the surrounding bay area, as several unscrupulous characters try to seize her large estate.",
+       "page": "https://archive.org/details/a-bay-of-blood-1971_202405",
+       "id": "a-bay-of-blood-1971_202405",
        "duration": null,
        "resolve": "archive"
       },
