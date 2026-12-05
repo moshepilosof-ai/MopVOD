@@ -6,11 +6,31 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-12-04 09:07",
+   "updated": "2026-12-05 02:54",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "חוה אלברשטיין חוגגת 80: מסע הקסם שהתחיל במעברה בחיפה והסתיים בלבבות של מיליוני מעריצים",
+       "logo": "https://www.kan.org.il/media/gvkam5kh/חווה-אתר.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2271822/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-04",
+       "plot": "כשמדברים על המוזיקאים הגדולים מכולם, כמעט תמיד מתגלעים אי הסכמות וניטשים ויכוחים עזים, אבל במקרה אחד נראה שיש הסכמה מקיר אל קיר - חוה אלברשטיין היא הזמרת הישראלית הגדולה בכל הזמנים. בקריירה של למעלה משישים שנים הספיקה אלברשטיין להוציא יותר מ-80 אלבומים, לבצע ולכתוב עשרות שירים שמרכיבים את פס קול חיינו וללוות אותנו בקולה החם והחכם",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1126553/",
+       "id": "1126553",
+       "season": 2
+      },
+      {
+       "name": "החיים החדשים של הח״כים הפורשים: הטלפון כבר לא מצלצל",
+       "logo": "https://www.kan.org.il/media/kelj22de/02-נקי.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2271818/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-04",
+       "plot": "כמעט חצי מהח\"כים שכיהנו בכנסת העשרים-וחמש לא המשיכו לכנסת העשרים-ושש. חלקם עשו זאת אחרי שנים ארוכות במשכן, חלקם אחרי קדנציה אחת, כך או כך כולם צריכים עכשיו להסתגל מחדש לחיים שהשאירו מאחור ולהחליט לאן יילכו מכאן. החיים החדשים של הח״כים הפורשים",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1126547/",
+       "id": "1126547",
+       "season": 2
+      },
       {
        "name": "פסקול של ילדות ישראלית: כך כבש הפסטיגל דור אחר דור כבר 45 שנה",
        "logo": "https://www.kan.org.il/media/jvjjc2p4/פסיטיגל-לאתר.jpg",
