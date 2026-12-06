@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-05 10:15",
+   "updated": "2026-12-06 09:53",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3754,6 +3754,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Devil's Nightmare 1971",
+       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
+       "url": "https://archive.org/details/the-devils-nightmare-1971",
+       "date": "1971-01-01",
+       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
+       "page": "https://archive.org/details/the-devils-nightmare-1971",
+       "id": "the-devils-nightmare-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Countess Dracula 1971",
        "logo": "https://archive.org/services/img/countess-dracula-1971_20240614",
        "url": "https://archive.org/details/countess-dracula-1971_20240614",
@@ -3794,17 +3805,6 @@
        "plot": "After his eye is gauged out during an attempted robbery, a man goes on a killing spree keeping the victims eyes to preserve and use in his bizarre artwork.",
        "page": "https://archive.org/details/the-headless-eye-1971",
        "id": "the-headless-eye-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Devil's Nightmare 1971",
-       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
-       "url": "https://archive.org/details/the-devils-nightmare-1971",
-       "date": "1971-01-01",
-       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
-       "page": "https://archive.org/details/the-devils-nightmare-1971",
-       "id": "the-devils-nightmare-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -5266,6 +5266,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Horrible Dr. Hichcock 1962",
+       "logo": "https://archive.org/services/img/the-horrible-dr.-hichcock-1962",
+       "url": "https://archive.org/details/the-horrible-dr.-hichcock-1962",
+       "date": "1962-01-01",
+       "plot": "In 19th century London, a woman marries a renowned doctor then discovers his bizarre necrophiliac tendencies and that his first wife died under very mysterious circumstances",
+       "page": "https://archive.org/details/the-horrible-dr.-hichcock-1962",
+       "id": "the-horrible-dr.-hichcock-1962",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Night Creatures (1962)",
        "logo": "https://archive.org/services/img/night.-creatures.-1962",
        "url": "https://archive.org/details/night.-creatures.-1962",
@@ -5295,17 +5306,6 @@
        "plot": "\"The Brain That Wouldn't Die\" is a 1962 science fiction horror film directed by Joseph Green. The story revolves around a mad scientist, Dr. Bill Cortner, who saves the disembodied head of his fiancée, Jan, after a tragic car accident. He attempts to find a suitable body for her while she remains conscious, leading to a mix of horror and dark humor. Though not critically acclaimed upon release, it has since become a cult classic, often referenced in discussions about early horror and sci-fi cinema. Its mixture of sci-fi elements with horror tropes has influenced various films and serves as a n",
        "page": "https://archive.org/details/the.-brain.-that.-wouldnt.-die.-1962",
        "id": "the.-brain.-that.-wouldnt.-die.-1962",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Horrible Dr. Hichcock 1962",
-       "logo": "https://archive.org/services/img/the-horrible-dr.-hichcock-1962",
-       "url": "https://archive.org/details/the-horrible-dr.-hichcock-1962",
-       "date": "1962-01-01",
-       "plot": "In 19th century London, a woman marries a renowned doctor then discovers his bizarre necrophiliac tendencies and that his first wife died under very mysterious circumstances",
-       "page": "https://archive.org/details/the-horrible-dr.-hichcock-1962",
-       "id": "the-horrible-dr.-hichcock-1962",
        "duration": null,
        "resolve": "archive"
       },
@@ -5651,6 +5651,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Leech Woman",
        "logo": "https://archive.org/services/img/the-leech-woman",
        "url": "https://archive.org/details/the-leech-woman",
@@ -5702,17 +5713,6 @@
        "plot": "Película sobre brujería con la presencia del siempre inquietante Christopher Lee, que dos años antes se había estrenado como el nuevo Conde Drácula. La película (que en su origen iba a ser una serie de televisión protagonizada por Boris Karloff) se llamó inicialmente City of the Dead , pero no sería estrenada hasta 1963 bajo el título de Horror Hotel .",
        "page": "https://archive.org/details/ElHotelDelTerror1960Espanol",
        "id": "ElHotelDelTerror1960Espanol",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
-       "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -9415,17 +9415,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Creature from the Haunted Sea",
-       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
-       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "date": null,
-       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
-       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
-       "id": "creaturefromthehauntedsea_1961",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
        "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
@@ -9434,6 +9423,17 @@
        "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
        "duration": "3:36:58",
+       "resolve": "archive"
+      },
+      {
+       "name": "Creature from the Haunted Sea",
+       "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
+       "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
+       "date": null,
+       "plot": "A crook decides to bump off members of his inept crew and blame their deaths on a legendary sea creature. What he doesn't know is that the creature is real. You can find out more about this movie on its IMDB page .",
+       "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
+       "id": "creaturefromthehauntedsea_1961",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9767,17 +9767,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
-       "logo": "https://archive.org/services/img/Week68",
-       "url": "https://archive.org/details/Week68",
-       "date": null,
-       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
-       "page": "https://archive.org/details/Week68",
-       "id": "Week68",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "City of the Dead (Horror Hotel)",
        "logo": "https://archive.org/services/img/HorrorHotel",
        "url": "https://archive.org/details/HorrorHotel",
@@ -9785,6 +9774,17 @@
        "plot": "This film has fallen into the Public Domain.",
        "page": "https://archive.org/details/HorrorHotel",
        "id": "HorrorHotel",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 68: \"Chaos & Confusion\" Double Feature",
+       "logo": "https://archive.org/services/img/Week68",
+       "url": "https://archive.org/details/Week68",
+       "date": null,
+       "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
+       "page": "https://archive.org/details/Week68",
+       "id": "Week68",
        "duration": null,
        "resolve": "archive"
       },
@@ -10064,17 +10064,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Volume 2",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume2",
-       "url": "https://archive.org/details/CountSchlockulasShockShowVolume2",
-       "date": null,
-       "plot": "Greetings from The COUNT....Our feature presentation is INDESTRUCTIBLE MAN starring Lon Chaney followed by the next chapter of FLASH GORDON CONQUERS THE UNIVERSE. Enjoy the Show.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowVolume2",
-       "id": "CountSchlockulasShockShowVolume2",
-       "duration": "1:28:13",
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In Week 118: \"Mansion Murder\" Double Feature",
        "logo": "https://archive.org/services/img/week118",
        "url": "https://archive.org/details/week118",
@@ -10083,6 +10072,17 @@
        "page": "https://archive.org/details/week118",
        "id": "week118",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Count Schlockula's Shock Show Volume 2",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume2",
+       "url": "https://archive.org/details/CountSchlockulasShockShowVolume2",
+       "date": null,
+       "plot": "Greetings from The COUNT....Our feature presentation is INDESTRUCTIBLE MAN starring Lon Chaney followed by the next chapter of FLASH GORDON CONQUERS THE UNIVERSE. Enjoy the Show.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowVolume2",
+       "id": "CountSchlockulasShockShowVolume2",
+       "duration": "1:28:13",
        "resolve": "archive"
       },
       {
