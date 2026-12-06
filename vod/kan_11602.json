@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-11602/",
    "series_id": "11602",
-   "updated": "2026-12-04 09:01",
+   "updated": "2026-12-06 22:42",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "חדשות הלילה | 06.12.2026",
+       "logo": "https://www.kan.org.il/media/45kptqxh/artboard-1.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272425/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-06",
+       "plot": "רגע לפני שהיום נגמר, חדשות הלילה תסכם עבורכם את כל הדברים החשובים והמעניינים שקרו היום – מזווית קצת אחרת.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-11602/1127225/",
+       "id": "1127225"
+      },
       {
        "name": "חדשות הלילה | 03.12.26",
        "logo": "https://www.kan.org.il/media/yxshw045/חדשות-הלילה.jpg",

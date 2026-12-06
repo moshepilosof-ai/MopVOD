@@ -6,11 +6,31 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-12-05 22:47",
+   "updated": "2026-12-06 22:47",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "איך התעודה החיונית הפכה לתעשיית זיופים וניצול? | התור לפטור מתור - חלק 1",
+       "logo": "https://www.kan.org.il/media/qjwke15p/5_אתר.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272404/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-06",
+       "plot": "נראה שהמדינה איבדה שליטה על הפטור מתור - וזה פוגע בראש ובראשונה באנשים עם מוגבלויות, שזקוקים לו כאוויר לנשימה. הם מוצאים את עצמם חסרי אונים, בגלל אינפלציה אדירה במתן פטורים, תעשיית זיופים רחבה ונוהלי שימוש אפורים",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127154/",
+       "id": "1127154",
+       "season": 2
+      },
+      {
+       "name": "הקרב על הנייר: כמה עולים לנו המכתבים מהבנק - ומי לא רוצה שניפרד מהם? | משחקי הכיס",
+       "logo": "https://www.kan.org.il/media/b3zluynb/artboard-1.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272397/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-06",
+       "plot": "הקרב על הנייר: הבנקים שולחים לנו בכל שנה כמעט ארבעה מיליון מכתבים כדי לעדכן אותנו על מה שקורה בחשבונות שלנו. והניירת הזאת, שחלק גדול מאיתנו זורק אפילו בלי לפתוח, עולה להם בערך 180 מיליון שקל כל שנה - עלות שכמובן מתגלגלת בסוף אלינו הלקוחות. בנק ישראל ניסה לשים סוף לניירת הבלתי נגמרת, ונתקל בהתנגדות מהסוג שלא דמיין שתגיע. למי דחוף שנמשיך לקבל דואר, וכמה זה עולה לכולנו?",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127140/",
+       "id": "1127140",
+       "season": 2
+      },
       {
        "name": "הריבה כבר מזמן מאחורינו: כך נולדים הטעמים המפתיעים של סופגניות חנוכה",
        "logo": "https://www.kan.org.il/media/r5acopnq/4אתר.jpg",

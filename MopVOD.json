@@ -1,6 +1,6 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-06 12:45",
+ "updated": "2026-12-06 22:52",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
@@ -23,10 +23,10 @@
   {
    "name": "כאן 11 - המהדורה המרכזית",
    "file": "vod/kan11_news.json",
-   "episodes": 2295,
+   "episodes": 2296,
    "seasons": 1,
-   "updated": "2026-12-04 09:05",
-   "newest": "2026-12-03",
+   "updated": "2026-12-06 22:45",
+   "newest": "2026-12-06",
    "oldest": "2017-11-28"
   },
   {
@@ -466,9 +466,9 @@
    "file": "vod/kan_1075348.json",
    "episodes": 51,
    "seasons": 2,
-   "updated": "2026-12-04 08:59",
-   "newest": "2026-11-19",
-   "oldest": "2026-07-22"
+   "updated": "2026-12-06 22:39",
+   "newest": "2026-11-22",
+   "oldest": "2026-07-23"
   },
   {
    "name": "כאן 11 - אדם בתוך עצמו | חגיגות 80 לשלום חנוך",
@@ -527,10 +527,10 @@
   {
    "name": "כאן 11 - כאן חדשות +",
    "file": "vod/kan_1080424.json",
-   "episodes": 57,
+   "episodes": 58,
    "seasons": 1,
-   "updated": "2026-12-04 09:02",
-   "newest": "2026-12-03",
+   "updated": "2026-12-06 22:43",
+   "newest": "2026-12-06",
    "oldest": "2026-07-26"
   },
   {
@@ -968,9 +968,9 @@
   {
    "name": "כאן 11 - ברקוני - המדריך לאנושות",
    "file": "vod/kan_1115517.json",
-   "episodes": 4,
+   "episodes": 5,
    "seasons": 2,
-   "updated": "2026-11-29 22:23",
+   "updated": "2026-12-06 22:37",
    "newest": "2026-11-12",
    "oldest": "2026-11-03"
   },
@@ -1193,10 +1193,10 @@
   {
    "name": "כאן 11 - חדשות הלילה",
    "file": "vod/kan_11602.json",
-   "episodes": 2069,
+   "episodes": 2070,
    "seasons": 1,
-   "updated": "2026-12-04 09:01",
-   "newest": "2026-12-03",
+   "updated": "2026-12-06 22:42",
+   "newest": "2026-12-06",
    "oldest": "2017-12-10"
   },
   {
@@ -1256,10 +1256,10 @@
   {
    "name": "כאן 11 - העולם היום",
    "file": "vod/kan_11719.json",
-   "episodes": 1839,
+   "episodes": 1840,
    "seasons": 1,
-   "updated": "2026-12-03 12:06",
-   "newest": "2026-12-02",
+   "updated": "2026-12-06 22:40",
+   "newest": "2026-12-06",
    "oldest": "2017-12-31"
   },
   {
@@ -1544,10 +1544,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1747,
+   "episodes": 1748,
    "seasons": 3,
-   "updated": "2026-12-04 09:05",
-   "newest": "2026-12-03",
+   "updated": "2026-12-06 22:45",
+   "newest": "2026-12-06",
    "oldest": "2019-02-17"
   },
   {
@@ -1643,9 +1643,9 @@
   {
    "name": "כאן 11 - קופה ראשית",
    "file": "vod/kan_12832.json",
-   "episodes": 86,
+   "episodes": 87,
    "seasons": 7,
-   "updated": "2026-11-29 22:35",
+   "updated": "2026-12-06 22:49",
    "newest": "2026-10-27",
    "oldest": "2023-04-22"
   },
@@ -3677,18 +3677,18 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 166,
+   "episodes": 167,
    "seasons": 1,
-   "updated": "2026-12-04 18:24",
-   "newest": "2026-12-04",
+   "updated": "2026-12-06 22:37",
+   "newest": "2026-12-06",
    "oldest": "2024-11-09"
   },
   {
    "name": "כאן 11 - כאן בשש",
    "file": "vod/kan_821794.json",
-   "episodes": 450,
+   "episodes": 451,
    "seasons": 1,
-   "updated": "2026-12-04 09:02",
+   "updated": "2026-12-06 22:43",
    "newest": "2027-07-23",
    "oldest": "2024-11-10"
   },
@@ -4118,10 +4118,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 751,
+   "episodes": 753,
    "seasons": 2,
-   "updated": "2026-12-05 22:47",
-   "newest": "2026-12-05",
+   "updated": "2026-12-06 22:47",
+   "newest": "2026-12-06",
    "oldest": "2024-09-18"
   },
   {
