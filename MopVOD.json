@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-05 22:51",
+ "updated": "2026-12-06 12:45",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-05 10:15",
+   "updated": "2026-12-06 09:53",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-05 10:15",
+   "updated": "2026-12-06 09:53",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -3693,6 +3693,15 @@
    "oldest": "2024-11-10"
   },
   {
+   "name": "כאן 11 - לקט ניסים לכבוד החנוכה",
+   "file": "vod/kan_826642.json",
+   "episodes": 1,
+   "seasons": 1,
+   "updated": "2026-12-06 12:39",
+   "newest": "2024-12-21",
+   "oldest": "2024-12-21"
+  },
+  {
    "name": "כאן 11 - מסע הצדעה נוסטלגי למילואימניקים",
    "file": "vod/kan_826974.json",
    "episodes": 18,
@@ -4386,11 +4395,11 @@
    "oldest": null
   },
   {
-   "name": "TV Binge Worthy Mega Episodes",
+   "name": "The Story Of God with Morgan Freeman MEGA EPISODES | National Geographic",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
-   "episodes": 7,
+   "episodes": 2,
    "seasons": 1,
-   "updated": "2026-12-05 09:53",
+   "updated": "2026-12-06 09:32",
    "newest": null,
    "oldest": null
   },
@@ -4399,7 +4408,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-05 10:15",
+   "updated": "2026-12-06 09:53",
    "newest": null,
    "oldest": null
   },
