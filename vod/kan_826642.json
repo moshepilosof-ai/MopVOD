@@ -6,8 +6,263 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/archive1/projects/p-826642/",
    "series_id": "826642",
-   "updated": "2026-12-06 12:39",
+   "updated": "2026-12-07 14:15",
    "sub_categories": [
+    {
+     "name": "עונה 1",
+     "channels": [
+      {
+       "name": "שעת סיפור עם \"ניסים ונפלאות\"",
+       "logo": "https://www.kan.org.il/media/1vpnrxqs/השעה-שלנו.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_rpcbb4a0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-12-24",
+       "plot": "סיפור מאת לאה גולדברג על תל אביב הקטנה והילד \"ניסים\" שפגש את הקוף ''נפלאות''. מתוך \"השעה שלנו\" בבימויה של שרי ספיר",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/839796/",
+       "id": "839796",
+       "season": 1
+      },
+      {
+       "name": "אביגיל אשת חיל | עם ישראל מאמין בניסים",
+       "logo": "https://www.kan.org.il/media/d1mja5xc/2911.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_gqdbaqm4/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-12-23",
+       "plot": "המכנה המשותף של פסיכולוגיה ודת: משאל רחוב רוחני במיוחד, והמלצות למופעים לילדים בחופש חנוכה",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/839282/",
+       "id": "839282",
+       "season": 1
+      },
+      {
+       "name": "\"הדליקו נר אל תוך הלילה\"",
+       "logo": "https://www.kan.org.il/media/xeeferas/נעמי-שמר.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_z7wrkq8p/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "נעמי שמר והחתול שמיל בדואט על אור וחושך. מתוך התוכנית \"מועדון החתול שמיל\" בבימויו של אלי ריבנבך",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829825/",
+       "id": "829825",
+       "season": 1
+      },
+      {
+       "name": "מחרוזת הלהיטים של החנוכה",
+       "logo": "https://www.kan.org.il/media/5mihjuwc/להקת-פעמוני-השלום.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_b3pjfp10/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "מ\"אנו נושאים לפידים\" ועד \"סביבון סוב סוב סוב\": להקת הילדים \"פעמוני השלום\" נכנסת לאווירת החג. מתוך התוכנית \"מועדון החתול שמיל\" בבימויו של אלי ריבנבך",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829821/",
+       "id": "829821",
+       "season": 1
+      },
+      {
+       "name": "מקדישים שיר לחג",
+       "logo": "https://www.kan.org.il/media/be3dj21j/נס-קטן-שמיל.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0hav7d9n/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "נתן דטנר החתול,  ששי קשת, עפרה חזה, גליה ישי ורותי נבון שרים \"כל יום קורה לי נס קטן\". מתוך \"מועדון החתול שמיל\" בבימויו של אלי ריבנבך",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829817/",
+       "id": "829817",
+       "season": 1
+      },
+      {
+       "name": "עושים סדר לחנוכה",
+       "logo": "https://www.kan.org.il/media/xtin20mn/עושים-סדר-עם-מירב-מיכאליע.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_mq0nhipl/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "מרב מיכאלי, פרופ' מיכאל הרסגור, רוני הלפרין וג'קי לוי משוחחים על המכבים, המתייוונים ועל השיר השנוי במחלוקת \"אנו נושאים לפידים\". מתוך \"עושים סדר לחנוכה\" בבימויו של חגי מאוטנר",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829815/",
+       "id": "829815",
+       "season": 1
+      },
+      {
+       "name": "\"ואז נס חנוכה קרה\"",
+       "logo": "https://www.kan.org.il/media/oayfkzt5/משאל-רחוב.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_iajauftn/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "כולנו אוהבים את חג האורים, אבל האם ילדי ישראל יודעים מדוע אנו חוגגים? משאל רחוב בספיישל לחג. מתוך \"המהדורה\" בבימויו של אלי בן דוד",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829813/",
+       "id": "829813",
+       "season": 1
+      },
+      {
+       "name": "חג מתוק היה פה",
+       "logo": "https://www.kan.org.il/media/2hilhx5p/הסביבון-הגדול-בעולם.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2z05l4bs/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "לאחר עשרות שעות עבודה ו-1000 ביצים, מאפיה תל אביבית חושפת את עוגת הסביבונים הגדולה בעולם במשקל 200 ק\"ג. כתבה מתוך \"מבט\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829811/",
+       "id": "829811",
+       "season": 1
+      },
+      {
+       "name": "המחזה \"העושה נפלאות\"",
+       "logo": "https://www.kan.org.il/media/wtjesxmc/העושה-נפלאות.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_rk5k58fu/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "הסיפור שכתב י\"ל פרץ על עיירה יהודית אליה מגיע יום אחד איש מסתורי, למה הוא לא אוכל דבר? ומהי מטרת המסע האמיתית שלו? בהשתתפות: אילי גורליצקי ודבורה קידר. בבימויים של שמואל בונים ומייקל גרינספן",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829769/",
+       "id": "829769",
+       "season": 1
+      },
+      {
+       "name": "שלוש ארבע חמש וחצי - לכבוד החנוכה",
+       "logo": "https://www.kan.org.il/media/p34mxg44/שלוש-ארבע-חמש-וחצי.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_c86j9cmn/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "נירה עדי וישראל גוריון בתוכנית מיוחדת לכבוד חג האורים, מכינים לביבות ומספרים לצ'ומפי ולאינשם על המנהגים והמאכלים שמייחדים את החג. מתוך התוכנית \"שלוש ארבע חמש וחצי\" בבימויו של ניל וייסברוד",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829759/",
+       "id": "829759",
+       "season": 1
+      },
+      {
+       "name": "סיפורה של נס ציונה",
+       "logo": "https://www.kan.org.il/media/22fagyqu/דר-מרדכי-נאור.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2ock27hp/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-27",
+       "plot": "נס ציונה: סיפור המושבה שהוקמה לפני למעלה מ-140 שנה והנס שהונף בחנוכתה והיקנה לה את שמה. מתוך התוכנית \"סיפורי הארץ הטובה\" בהפקתו של יעקב למדן ובהגשתו של ד\"ר מרדכי נאור",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/829669/",
+       "id": "829669",
+       "season": 1
+      },
+      {
+       "name": "סמל לדו קיום",
+       "logo": "https://www.kan.org.il/media/xhoboqp3/יומן-השבוע.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tsxpz7iy/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "אורי גולדשטיין פגש את התושבים של מושב נס-עמים, שהוקם בשנת 1965 על ידי תושבים יהודים ונוצרים שהגיעו מהולנד. מתוך \"יומן השבוע\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826766/",
+       "id": "826766",
+       "season": 1
+      },
+      {
+       "name": "מוצ\"ש לחג החנוכה",
+       "logo": "https://www.kan.org.il/media/cdqaobxl/מוצש.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_rgiccfny/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "על אף שנפל על מכוניתו גוש כבד של אבן שמעך אותה כליל, רפי סויסה שרד כנגד כל הסיכויים. גיטה מכלין וד\"ר אנילביץ משתפים בתחושות שחוו במהלך הצפייה במטפל העל חושי אנטולי קשפירובסקי",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826762/",
+       "id": "826762",
+       "season": 1
+      },
+      {
+       "name": "\"העולם מלא ניסים ונפלאות\"",
+       "logo": "https://www.kan.org.il/media/jd0fvvy3/שולה-חן-איזה-יום-שמח.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_b867msyi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "שולה חן שרה \"איזה יום שמח\" בפסטיבל שירי הילדים 1971. בבימויו של דוד גרינברג",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826758/",
+       "id": "826758",
+       "season": 1
+      },
+      {
+       "name": "סודות הלוח העברי",
+       "logo": "https://www.kan.org.il/media/knwjlqhk/סודות-הלוח-העברי.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_31fv2c8k/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "דב אלבוים יוצא למסע מרתק אחר נפלאות חג החנוכה, בניסיון למצוא תשובה לשאלה: מדוע אנו מצפים לגאולה רוחנית? והאם הגאולה שאבות אבותינו חוו תגיע גם אלינו? בבימויו של צבי סלפון",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826756/",
+       "id": "826756",
+       "season": 1
+      },
+      {
+       "name": "המבוא לזימון ניסים",
+       "logo": "https://www.kan.org.il/media/4qnk20o2/עלtv.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_bzyllcu1/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "אפרת שר-שלום בנתה קורס שמלמד את תורת הנפלאות, וטוענת כי אפשר ללמוד איך לעורר את התופעות העל טבעיות להתגשמות ממשית. מתוך התוכנית \"על T.V\" בהגשת אפרת אשל ומייק הולר",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826752/",
+       "id": "826752",
+       "season": 1
+      },
+      {
+       "name": "המעבדה לייצור נסים",
+       "logo": "https://www.kan.org.il/media/pxoiut42/המעבדה.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_09mhypz6/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "איתי ורד ומדריך הכימיה עופר ישראל מחפשים הסברים מדעיים לאירועים המופלאים שקרו לבני ישראל בתורה. מתוך התוכנית \"המעבדה\" בבימויו של ג'מאל סובחי",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826746/",
+       "id": "826746",
+       "season": 1
+      },
+      {
+       "name": "התינוקת שנולדה פעמיים",
+       "logo": "https://www.kan.org.il/media/wy4l3kym/מבט-תינוקת.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_hd3yn6pt/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "פאיזה ילדה בבית החולים בנהריה תינוקת פגה בחודש החמישי ונקבע מותה. שעות ספורות לאחר מכן התגלה שהיא בחיים - מעשה נסים או רשלנות רפואית? כתבתו של אלירן טל מתוך \"מבט\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826740/",
+       "id": "826740",
+       "season": 1
+      },
+      {
+       "name": "הניתוח שצלח כנגד כל הסיכויים",
+       "logo": "https://www.kan.org.il/media/j4vlao2x/מבט-ניתוח.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_xi2dilw8/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "ריאיון עם הנערה מהכפר אעבלין שטוענת כי נותחה בידי שמיים ופגשה את ישוע. כתבתו של מוטי עדן מתוך \"מבט\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826716/",
+       "id": "826716",
+       "season": 1
+      },
+      {
+       "name": "\"אירוע פלאי\" בפולקלור היהודי",
+       "logo": "https://www.kan.org.il/media/vw2h3st3/בין-הכיסאות.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_0sk2qftu/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "עמוס ארבל בשיחה על אמונה, קברי צדיקים ומעשי ניסים עם ד\"ר יששכר בן עמי. מתוך התוכנית \"בין הכסאות\" בבימויו של דן בירון",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826704/",
+       "id": "826704",
+       "season": 1
+      },
+      {
+       "name": "\"זכותו תגן עלינו\"",
+       "logo": "https://www.kan.org.il/media/e2yb4gue/צירופים.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_j557v4i3/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "חיים הויזמן מבקר בהילולה השנתית לזכרו של רבי מאיר בעל הנס עם המתפללים שפוקדים את המקום כדי לקבל מסגולותיו. מתוך התוכנית \"צירופים\"",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826701/",
+       "id": "826701",
+       "season": 1
+      },
+      {
+       "name": "אגדה של מקום",
+       "logo": "https://www.kan.org.il/media/hxehim5s/אגדה-של-מקום.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ct97uv25/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "טבריה הקדושה: סיור בקברו של רבי מאיר בעל הנס. מתוך התוכנית \"אגדה של מקום\" בבימויו של יעקב למדן",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826693/",
+       "id": "826693",
+       "season": 1
+      },
+      {
+       "name": "על טלפתיה וטלקנזיס",
+       "logo": "https://www.kan.org.il/media/rgqfa35o/מעשי-ניסים.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_w9umapy0/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "ירון לונדון, נוירולוגים ופסיכולוגים בדיון מדעי על תורת הנסתר. מתוך התוכנית \"מעשי ניסים ונפלאות\" בבימויה של שרה טראוויס",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826684/",
+       "id": "826684",
+       "season": 1
+      },
+      {
+       "name": "הנס האמיתי",
+       "logo": "https://www.kan.org.il/media/nd0p33xa/הנס-האמיתי.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_tncw5ulf/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "דרמה מיסטית: בעקבות מעבר לדירה חדשה, קטיה (יבגניה דודינה) מתחילה לחוות מפגשים דמיוניים עם הבן שאיבדה בתאונת מסוק. בבימויו של ליאוניד הורוביץ",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826671/",
+       "id": "826671",
+       "season": 1
+      },
+      {
+       "name": "ההצגה \"ניסים על הים\"",
+       "logo": "https://www.kan.org.il/media/uzhnqeeq/ניסים-על-הים.jpg",
+       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_gspqrk6y/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2024-11-20",
+       "plot": "ע''פ י\"ל פרץ: דייג עני ייעשה הכול כדי להשיג דג לחג. בבימויה של אתי רזניק",
+       "page": "https://www.kan.org.il/content/archive1/projects/p-826642/s1/826661/",
+       "id": "826661",
+       "season": 1
+      }
+     ]
+    },
     {
      "name": "כל הפרקים",
      "channels": [

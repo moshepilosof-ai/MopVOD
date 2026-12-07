@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-06 22:52",
+ "updated": "2026-12-07 14:21",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-06 09:53",
+   "updated": "2026-12-07 10:55",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-06 09:53",
+   "updated": "2026-12-07 10:55",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -696,6 +696,15 @@
    "oldest": "2026-09-06"
   },
   {
+   "name": "כאן 11 - סוד הלוח העברי",
+   "file": "vod/kan_1096589.json",
+   "episodes": 7,
+   "seasons": 2,
+   "updated": "2026-12-07 14:17",
+   "newest": "2026-09-23",
+   "oldest": "2026-09-06"
+  },
+  {
    "name": "כאן 11 - דרך הודו",
    "file": "vod/kan_1097937.json",
    "episodes": 5,
@@ -1081,6 +1090,15 @@
    "updated": "2026-11-08 20:11",
    "newest": "2025-05-15",
    "oldest": "2023-04-23"
+  },
+  {
+   "name": "כאן 11 - נפרדים ממיכה בר-עם",
+   "file": "vod/kan_1127363.json",
+   "episodes": 7,
+   "seasons": 1,
+   "updated": "2026-12-07 14:17",
+   "newest": "2026-12-07",
+   "oldest": "2026-12-07"
   },
   {
    "name": "כאן 11 - הכול פוליטי",
@@ -3695,11 +3713,11 @@
   {
    "name": "כאן 11 - לקט ניסים לכבוד החנוכה",
    "file": "vod/kan_826642.json",
-   "episodes": 1,
-   "seasons": 1,
-   "updated": "2026-12-06 12:39",
-   "newest": "2024-12-21",
-   "oldest": "2024-12-21"
+   "episodes": 26,
+   "seasons": 2,
+   "updated": "2026-12-07 14:15",
+   "newest": "2024-12-24",
+   "oldest": "2024-11-20"
   },
   {
    "name": "כאן 11 - מסע הצדעה נוסטלגי למילואימניקים",
@@ -4399,7 +4417,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 2,
    "seasons": 1,
-   "updated": "2026-12-06 09:32",
+   "updated": "2026-12-07 10:36",
    "newest": null,
    "oldest": null
   },
@@ -4408,7 +4426,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-06 09:53",
+   "updated": "2026-12-07 10:55",
    "newest": null,
    "oldest": null
   },
