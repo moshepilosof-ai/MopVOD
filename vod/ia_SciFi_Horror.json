@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-06 09:53",
+   "updated": "2026-12-07 10:55",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -2687,17 +2687,6 @@
        "resolve": "archive"
       },
       {
-       "name": "All the Kind Strangers",
-       "logo": "https://archive.org/services/img/AlltheKindStrangers",
-       "url": "https://archive.org/details/AlltheKindStrangers",
-       "date": "1974-01-01",
-       "plot": "A couple traveling through a backwoods area are held by a a group of orphans who want them to become their parents. Unfortunately, the kids have a habit of killing adults who refuse that particular honor.",
-       "page": "https://archive.org/details/AlltheKindStrangers",
-       "id": "AlltheKindStrangers",
-       "duration": "73 min.",
-       "resolve": "archive"
-      },
-      {
        "name": "Grave of the Vampire",
        "logo": "https://archive.org/services/img/GraveOfTheVampire",
        "url": "https://archive.org/details/GraveOfTheVampire",
@@ -2706,6 +2695,17 @@
        "page": "https://archive.org/details/GraveOfTheVampire",
        "id": "GraveOfTheVampire",
        "duration": "1:29:40",
+       "resolve": "archive"
+      },
+      {
+       "name": "All the Kind Strangers",
+       "logo": "https://archive.org/services/img/AlltheKindStrangers",
+       "url": "https://archive.org/details/AlltheKindStrangers",
+       "date": "1974-01-01",
+       "plot": "A couple traveling through a backwoods area are held by a a group of orphans who want them to become their parents. Unfortunately, the kids have a habit of killing adults who refuse that particular honor.",
+       "page": "https://archive.org/details/AlltheKindStrangers",
+       "id": "AlltheKindStrangers",
+       "duration": "73 min.",
        "resolve": "archive"
       },
       {
@@ -5464,6 +5464,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Shadow Of The Cat 1961",
+       "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
+       "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
+       "date": "1961-01-01",
+       "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
+       "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
+       "id": "the-shadow-of-the-cat-1961",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Innocents 1961",
        "logo": "https://archive.org/services/img/the-innocents-1961",
        "url": "https://archive.org/details/the-innocents-1961",
@@ -5515,17 +5526,6 @@
        "plot": "In the sixteenth century, Francis Barnard travels to Spain to clarify the strange circumstances of his sister's death after she had married the son of a cruel Spanish Inquisitor.",
        "page": "https://archive.org/details/pit-and-the-pendulum-1961_202406",
        "id": "pit-and-the-pendulum-1961_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Shadow Of The Cat 1961",
-       "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
-       "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
-       "date": "1961-01-01",
-       "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
-       "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
-       "id": "the-shadow-of-the-cat-1961",
        "duration": null,
        "resolve": "archive"
       },
@@ -8513,6 +8513,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Jesse James Meets Frankenstein's Daughter (1966)",
+       "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
+       "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
+       "date": null,
+       "plot": "Taken from the IMDB: Legendary outlaw of the Old West Jesse James, on the run from Marshal MacPhee, hides out in the castle of Baron Frankenstein's granddaughter Maria, who proceeds to transform Jesse's slow-witted pal Hank into a bald zombie, which she names Igor.",
+       "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
+       "id": "JesseJamesMeetsFrankensteinsDaughter1966",
+       "duration": "1:23:07",
+       "resolve": "archive"
+      },
+      {
        "name": "The Little Shop of Horrors (1960)",
        "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
        "url": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
@@ -8557,17 +8568,6 @@
        "resolve": "archive"
       },
       {
-       "name": "First Spaceship on Venus",
-       "logo": "https://archive.org/services/img/FirstSpaceshipOnVenus_586",
-       "url": "https://archive.org/details/FirstSpaceshipOnVenus_586",
-       "date": null,
-       "plot": "Filmoteca Stanislaw Lem (Revista de Letras)",
-       "page": "https://archive.org/details/FirstSpaceshipOnVenus_586",
-       "id": "FirstSpaceshipOnVenus_586",
-       "duration": "1:18:33",
-       "resolve": "archive"
-      },
-      {
        "name": "Beast Of Borneo 1934",
        "logo": "https://archive.org/services/img/BeastOfBorneo1934",
        "url": "https://archive.org/details/BeastOfBorneo1934",
@@ -8579,14 +8579,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Jesse James Meets Frankenstein's Daughter (1966)",
-       "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
-       "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
+       "name": "First Spaceship on Venus",
+       "logo": "https://archive.org/services/img/FirstSpaceshipOnVenus_586",
+       "url": "https://archive.org/details/FirstSpaceshipOnVenus_586",
        "date": null,
-       "plot": "Taken from the IMDB: Legendary outlaw of the Old West Jesse James, on the run from Marshal MacPhee, hides out in the castle of Baron Frankenstein's granddaughter Maria, who proceeds to transform Jesse's slow-witted pal Hank into a bald zombie, which she names Igor.",
-       "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
-       "id": "JesseJamesMeetsFrankensteinsDaughter1966",
-       "duration": "1:23:07",
+       "plot": "Filmoteca Stanislaw Lem (Revista de Letras)",
+       "page": "https://archive.org/details/FirstSpaceshipOnVenus_586",
+       "id": "FirstSpaceshipOnVenus_586",
+       "duration": "1:18:33",
        "resolve": "archive"
       },
       {
@@ -8634,17 +8634,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Creature Of Destruction",
-       "logo": "https://archive.org/services/img/CreatureOfDestruction",
-       "url": "https://archive.org/details/CreatureOfDestruction",
-       "date": null,
-       "plot": "A color remake of \"The She Creature\", Les Tremayne is a mad hypnotist who regresses a girl back to a previous life, which, in her case, was a sea monster. The monster from this Larry Buchanan film was reused in his later movie, \"It's Alive\".",
-       "page": "https://archive.org/details/CreatureOfDestruction",
-       "id": "CreatureOfDestruction",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "I Eat Your Skin (1970)",
        "logo": "https://archive.org/services/img/IEatYourSkin1970",
        "url": "https://archive.org/details/IEatYourSkin1970",
@@ -8653,6 +8642,17 @@
        "page": "https://archive.org/details/IEatYourSkin1970",
        "id": "IEatYourSkin1970",
        "duration": "1:20:49",
+       "resolve": "archive"
+      },
+      {
+       "name": "Creature Of Destruction",
+       "logo": "https://archive.org/services/img/CreatureOfDestruction",
+       "url": "https://archive.org/details/CreatureOfDestruction",
+       "date": null,
+       "plot": "A color remake of \"The She Creature\", Les Tremayne is a mad hypnotist who regresses a girl back to a previous life, which, in her case, was a sea monster. The monster from this Larry Buchanan film was reused in his later movie, \"It's Alive\".",
+       "page": "https://archive.org/details/CreatureOfDestruction",
+       "id": "CreatureOfDestruction",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8711,17 +8711,6 @@
        "resolve": "archive"
       },
       {
-       "name": "In the Year 2889 (1967)",
-       "logo": "https://archive.org/services/img/InTheYear28891967",
-       "url": "https://archive.org/details/InTheYear28891967",
-       "date": null,
-       "plot": "Survivors of post nuclear war struggle against mutants and radioactive fallout. Mystic Nights Videos",
-       "page": "https://archive.org/details/InTheYear28891967",
-       "id": "InTheYear28891967",
-       "duration": "1:19:46",
-       "resolve": "archive"
-      },
-      {
        "name": "Beast from Haunted Cave",
        "logo": "https://archive.org/services/img/BeastFromHauntedCave",
        "url": "https://archive.org/details/BeastFromHauntedCave",
@@ -8730,6 +8719,17 @@
        "page": "https://archive.org/details/BeastFromHauntedCave",
        "id": "BeastFromHauntedCave",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "In the Year 2889 (1967)",
+       "logo": "https://archive.org/services/img/InTheYear28891967",
+       "url": "https://archive.org/details/InTheYear28891967",
+       "date": null,
+       "plot": "Survivors of post nuclear war struggle against mutants and radioactive fallout. Mystic Nights Videos",
+       "page": "https://archive.org/details/InTheYear28891967",
+       "id": "InTheYear28891967",
+       "duration": "1:19:46",
        "resolve": "archive"
       },
       {
@@ -8843,17 +8843,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Fall of the House of Usher (1928)",
-       "logo": "https://archive.org/services/img/TheFallOfTheHouseOfUsher1928",
-       "url": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
-       "date": null,
-       "plot": "This adaptation of Edgar Allan Poe's classic tale was directed by James Sibley Watson & Melville Webber. It is a silent movie, with a run time of just thirteen minutes, and offers an interesting interpretation of the story. You can find out more about The Fall of the House of Usher at A Passion For Horror .",
-       "page": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
-       "id": "TheFallOfTheHouseOfUsher1928",
-       "duration": "12:50",
-       "resolve": "archive"
-      },
-      {
        "name": "John Parker's DAUGHTER OF HORROR (1955)",
        "logo": "https://archive.org/services/img/JohnParkersDaughterOfHorror1955",
        "url": "https://archive.org/details/JohnParkersDaughterOfHorror1955",
@@ -8862,6 +8851,17 @@
        "page": "https://archive.org/details/JohnParkersDaughterOfHorror1955",
        "id": "JohnParkersDaughterOfHorror1955",
        "duration": "54:43",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Fall of the House of Usher (1928)",
+       "logo": "https://archive.org/services/img/TheFallOfTheHouseOfUsher1928",
+       "url": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
+       "date": null,
+       "plot": "This adaptation of Edgar Allan Poe's classic tale was directed by James Sibley Watson & Melville Webber. It is a silent movie, with a run time of just thirteen minutes, and offers an interesting interpretation of the story. You can find out more about The Fall of the House of Usher at A Passion For Horror .",
+       "page": "https://archive.org/details/TheFallOfTheHouseOfUsher1928",
+       "id": "TheFallOfTheHouseOfUsher1928",
+       "duration": "12:50",
        "resolve": "archive"
       },
       {
@@ -9030,17 +9030,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Ghoul - better copy",
-       "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
-       "url": "https://archive.org/details/TheGhoul-BetterCopy",
-       "date": null,
-       "plot": "better resolution and 12 minutes longer than the previously uploaded version. Written by Rupert Downing (adaptation), Leonard Hines (play)",
-       "page": "https://archive.org/details/TheGhoul-BetterCopy",
-       "id": "TheGhoul-BetterCopy",
-       "duration": "1:20:12",
-       "resolve": "archive"
-      },
-      {
        "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
        "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
        "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
@@ -9049,6 +9038,17 @@
        "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
        "id": "eyes-without-a-face-1960-restored-720p-hd",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Ghoul - better copy",
+       "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
+       "url": "https://archive.org/details/TheGhoul-BetterCopy",
+       "date": null,
+       "plot": "better resolution and 12 minutes longer than the previously uploaded version. Written by Rupert Downing (adaptation), Leonard Hines (play)",
+       "page": "https://archive.org/details/TheGhoul-BetterCopy",
+       "id": "TheGhoul-BetterCopy",
+       "duration": "1:20:12",
        "resolve": "archive"
       },
       {
@@ -9140,17 +9140,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The White Gorilla (1945)",
-       "logo": "https://archive.org/services/img/TheWhiteGorilla1945",
-       "url": "https://archive.org/details/TheWhiteGorilla1945",
-       "date": null,
-       "plot": "A group of white men are menaced by a mysterious white ape in this jungle thriller.",
-       "page": "https://archive.org/details/TheWhiteGorilla1945",
-       "id": "TheWhiteGorilla1945",
-       "duration": "1:01:57",
-       "resolve": "archive"
-      },
-      {
        "name": "House On Haunted Hill 720p",
        "logo": "https://archive.org/services/img/HouseOnHauntedHill720p",
        "url": "https://archive.org/details/HouseOnHauntedHill720p",
@@ -9162,14 +9151,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Dr Jekyll and Mr Hyde (1913)",
-       "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
-       "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
+       "name": "The White Gorilla (1945)",
+       "logo": "https://archive.org/services/img/TheWhiteGorilla1945",
+       "url": "https://archive.org/details/TheWhiteGorilla1945",
        "date": null,
-       "plot": "William King Baggot stars in this early dramatization of Robert Louis Stephensonâs classic horror story. Although the script maintains the essence of the original story there are a quite a few differences. In this version, for instance, Jekyll is romantically involved with a woman named Alice. Please note that this is a silent movie and no soundtrack has been added. You can learn more about the film at A Passion for Horror",
-       "page": "https://archive.org/details/DrJekyllAndMrHyde1913",
-       "id": "DrJekyllAndMrHyde1913",
-       "duration": "26:41",
+       "plot": "A group of white men are menaced by a mysterious white ape in this jungle thriller.",
+       "page": "https://archive.org/details/TheWhiteGorilla1945",
+       "id": "TheWhiteGorilla1945",
+       "duration": "1:01:57",
        "resolve": "archive"
       },
       {
@@ -9181,6 +9170,17 @@
        "page": "https://archive.org/details/BrainThatWouldntDie_201607",
        "id": "BrainThatWouldntDie_201607",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dr Jekyll and Mr Hyde (1913)",
+       "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
+       "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
+       "date": null,
+       "plot": "William King Baggot stars in this early dramatization of Robert Louis Stephensonâs classic horror story. Although the script maintains the essence of the original story there are a quite a few differences. In this version, for instance, Jekyll is romantically involved with a woman named Alice. Please note that this is a silent movie and no soundtrack has been added. You can learn more about the film at A Passion for Horror",
+       "page": "https://archive.org/details/DrJekyllAndMrHyde1913",
+       "id": "DrJekyllAndMrHyde1913",
+       "duration": "26:41",
        "resolve": "archive"
       },
       {
@@ -9294,17 +9294,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Primitif ( 1980) Indonesian Dub",
-       "logo": "https://archive.org/services/img/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
-       "url": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
-       "date": null,
-       "plot": "After a raft accident in the jungle, three anthropology students and their guides attempt to escape from a primitive cannibal tribe that has hunted them down. Sorry for the lack of subs.",
-       "page": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
-       "id": "y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE BEACH GIRLS AND THE MONSTER & SPIDER BABY",
        "logo": "https://archive.org/services/img/SPIDERBABYBEACHGIRLSMONSTER",
        "url": "https://archive.org/details/SPIDERBABYBEACHGIRLSMONSTER",
@@ -9312,6 +9301,17 @@
        "plot": "A COMPLETE DVD. Features a custom menu with either poster art or a still photo from one of the movies. Burning this DVD is beyond easy: Download the zipped folder, open it, and extract the VIDEO TS folder. Grab a blank disc and burn the VIDEO TS folder onto it. I've also uploaded the files outside the .zip so they can be viewed here on this site. This DVD features a double-bill of THE BEACH GIRLS AND THE MONSTER (A.K.A. MONSTER FROM THE SURF) & SPIDER BABY, with preview and intermission reels included. Enjoy the show!",
        "page": "https://archive.org/details/SPIDERBABYBEACHGIRLSMONSTER",
        "id": "SPIDERBABYBEACHGIRLSMONSTER",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Primitif ( 1980) Indonesian Dub",
+       "logo": "https://archive.org/services/img/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
+       "url": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
+       "date": null,
+       "plot": "After a raft accident in the jungle, three anthropology students and their guides attempt to escape from a primitive cannibal tribe that has hunted them down. Sorry for the lack of subs.",
+       "page": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
+       "id": "y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
        "duration": null,
        "resolve": "archive"
       },
@@ -9382,17 +9382,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Curtis Harrington's \"NIGHT TIDE\" (1961) HQ 16/9 + movie trailer",
-       "logo": "https://archive.org/services/img/CurtisHarringtonsnightTide1961Hq169",
-       "url": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
-       "date": null,
-       "plot": "Struggling young actor Dennis Hopper in this nice little tale. Love stronger than fear... This is a much better copy of the film, especially concerning the night and underwater scenes. As a bonus, the original movie tailer follows. more info on http://www.imdb.com/title/tt0055230/",
-       "page": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
-       "id": "CurtisHarringtonsnightTide1961Hq169",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Phantom Carraige",
        "logo": "https://archive.org/services/img/PhantomCarraige",
        "url": "https://archive.org/details/PhantomCarraige",
@@ -9401,6 +9390,17 @@
        "page": "https://archive.org/details/PhantomCarraige",
        "id": "PhantomCarraige",
        "duration": "1:46:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "Curtis Harrington's \"NIGHT TIDE\" (1961) HQ 16/9 + movie trailer",
+       "logo": "https://archive.org/services/img/CurtisHarringtonsnightTide1961Hq169",
+       "url": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
+       "date": null,
+       "plot": "Struggling young actor Dennis Hopper in this nice little tale. Love stronger than fear... This is a much better copy of the film, especially concerning the night and underwater scenes. As a bonus, the original movie tailer follows. more info on http://www.imdb.com/title/tt0055230/",
+       "page": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
+       "id": "CurtisHarringtonsnightTide1961Hq169",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9547,17 +9547,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Deep Red 256 K Stream",
-       "logo": "https://archive.org/services/img/DeepRed256K",
-       "url": "https://archive.org/details/DeepRed256K",
-       "date": null,
-       "plot": "",
-       "page": "https://archive.org/details/DeepRed256K",
-       "id": "DeepRed256K",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: NIGHTMARE CASTLE and CEMETARY OF THE LIVING DEAD",
        "logo": "https://archive.org/services/img/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
        "url": "https://archive.org/details/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
@@ -9565,6 +9554,17 @@
        "plot": "COMPLETE DVD. Contains menu, opening previews, first feature, intermission, second feature, and closing. Here's how: Download the zipped folder, open it and extract the VIDEO_TS folder. Now you're ready to burn your dvd. It's all set up for you. Too flamin' easy! I've also uploaded the files outside the .zip so they can be viewed here on this site. This dvd has a Barbara Steele double feature, NIGHTMARE CASTLE and CEMATARY OF THE LIVING DEAD (a.k.a. TERROR CREATURES FROM THE GRAVE). Enjoy the show!",
        "page": "https://archive.org/details/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
        "id": "DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Deep Red 256 K Stream",
+       "logo": "https://archive.org/services/img/DeepRed256K",
+       "url": "https://archive.org/details/DeepRed256K",
+       "date": null,
+       "plot": "",
+       "page": "https://archive.org/details/DeepRed256K",
+       "id": "DeepRed256K",
        "duration": null,
        "resolve": "archive"
       },
@@ -9591,17 +9591,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Little Shop Of Horrors - Weirdness Bad movie",
-       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "url": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "date": null,
-       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the 1960 Roger Corman cult classic \"The Little Shop of Horrors\"",
-       "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "duration": "1:59:25",
-       "resolve": "archive"
-      },
-      {
        "name": "Rituals ( 1977) upgrade",
        "logo": "https://archive.org/services/img/Rituals1977",
        "url": "https://archive.org/details/Rituals1977",
@@ -9610,6 +9599,17 @@
        "page": "https://archive.org/details/Rituals1977",
        "id": "Rituals1977",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Little Shop Of Horrors - Weirdness Bad movie",
+       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "url": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "date": null,
+       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the 1960 Roger Corman cult classic \"The Little Shop of Horrors\"",
+       "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "duration": "1:59:25",
        "resolve": "archive"
       },
       {
@@ -9855,17 +9855,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Volume 1",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume1",
-       "url": "https://archive.org/details/CountSchlockulasShockShowVolume1",
-       "date": null,
-       "plot": "The Count presents Bela Lugosi in THE DEVIL BAT, with a chapter of Flash Gordon Conquers The Universe serial. Happy Viewing.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowVolume1",
-       "id": "CountSchlockulasShockShowVolume1",
-       "duration": "1:28:20",
-       "resolve": "archive"
-      },
-      {
        "name": "DARWAZA",
        "logo": "https://archive.org/services/img/DARWAZA",
        "url": "https://archive.org/details/DARWAZA",
@@ -9877,14 +9866,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 41: \"Boo's For Bela\" Double Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
+       "name": "Count Schlockula's Shock Show Volume 1",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume1",
+       "url": "https://archive.org/details/CountSchlockulasShockShowVolume1",
        "date": null,
-       "plot": "Just in time for Halloween and those cold, creepy nights at the Ol' Shocker Internet Drive In, we are very happy to bring you another Bela Lugosi triple feature in glorious black and white! After some Bela coming attractions, we are pleased to bring you \"Black Dragons\" with Lugosi playing Dr. Melcher, a Nazi(?) terminating Japanese spies (confused - so are we). Then, our second feature is a bit more traditional as Bela portrays the \"Voodoo Man\". Finally, as the witching hour creeps closer, we proudly present \"The Bowery At Midnight\" with our hero as a criminologist who uses his soup kitchen as",
-       "page": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
-       "id": "ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
-       "duration": "3:22:28",
+       "plot": "The Count presents Bela Lugosi in THE DEVIL BAT, with a chapter of Flash Gordon Conquers The Universe serial. Happy Viewing.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowVolume1",
+       "id": "CountSchlockulasShockShowVolume1",
+       "duration": "1:28:20",
        "resolve": "archive"
       },
       {
@@ -9896,6 +9885,17 @@
        "page": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
        "id": "CountSchlockulasShockShowSpecialVolume",
        "duration": "1:25:05",
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 41: \"Boo's For Bela\" Double Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
+       "date": null,
+       "plot": "Just in time for Halloween and those cold, creepy nights at the Ol' Shocker Internet Drive In, we are very happy to bring you another Bela Lugosi triple feature in glorious black and white! After some Bela coming attractions, we are pleased to bring you \"Black Dragons\" with Lugosi playing Dr. Melcher, a Nazi(?) terminating Japanese spies (confused - so are we). Then, our second feature is a bit more traditional as Bela portrays the \"Voodoo Man\". Finally, as the witching hour creeps closer, we proudly present \"The Bowery At Midnight\" with our hero as a criminologist who uses his soup kitchen as",
+       "page": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
+       "id": "ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
+       "duration": "3:22:28",
        "resolve": "archive"
       },
       {
@@ -10097,17 +10097,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Frankenstein's Castle Of Freaks",
-       "logo": "https://archive.org/services/img/frankensteins-castle-of-freaks-full-movie",
-       "url": "https://archive.org/details/frankensteins-castle-of-freaks-full-movie",
-       "date": null,
-       "plot": "A castle with dwarfs, giants and women is the location for an evening of embalming.",
-       "page": "https://archive.org/details/frankensteins-castle-of-freaks-full-movie",
-       "id": "frankensteins-castle-of-freaks-full-movie",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - THE BRAIN & WEREWOLF IN A GIRL'S DORMITORY",
        "logo": "https://archive.org/services/img/BRAINWEREWOLF",
        "url": "https://archive.org/details/BRAINWEREWOLF",
@@ -10115,6 +10104,17 @@
        "plot": "A COMPLETE DVD. Zipped folder contains the pre-programed dvd, with the custom menu w/ poster art and audio. Just down load the .zip, open it, extract the VIDEO_TS folder and burn, that's the quickest way. I've also upload the files outside the .zip so they can be viewed here on the site. This disc contains the movies THE BRAIN & WEREWOLF IN A GIRLS DORMITORY, as well as the preview and intermission reels, laid out to play like an old drive-in show.",
        "page": "https://archive.org/details/BRAINWEREWOLF",
        "id": "BRAINWEREWOLF",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Frankenstein's Castle Of Freaks",
+       "logo": "https://archive.org/services/img/frankensteins-castle-of-freaks-full-movie",
+       "url": "https://archive.org/details/frankensteins-castle-of-freaks-full-movie",
+       "date": null,
+       "plot": "A castle with dwarfs, giants and women is the location for an evening of embalming.",
+       "page": "https://archive.org/details/frankensteins-castle-of-freaks-full-movie",
+       "id": "frankensteins-castle-of-freaks-full-movie",
        "duration": null,
        "resolve": "archive"
       },
@@ -10152,17 +10152,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In Week 112: \"Better Late...\" Double Feature",
-       "logo": "https://archive.org/services/img/week112",
-       "url": "https://archive.org/details/week112",
-       "date": null,
-       "plot": "Hello and welcome back to everyone's favorite film grave yard and, since we took a little vacation, we thought it was better late than never to get back to the daily grind of boring... errr... entertaining you. So, what better way to get our blood flowing again than to present two flicks made years before their release.. at least in the good ol' USA. First up, after a few coming attractions and a nifty Bugs Bunny short, we bring you \"Tomb Of Torture\". This Italian ghost story was actually produced in 1963, but did not see an English release until 1966. Then, after the usual intermission fun, w",
-       "page": "https://archive.org/details/week112",
-       "id": "week112",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In Week 131: \"Covid Christmas\" Double Feature",
        "logo": "https://archive.org/services/img/week-131",
        "url": "https://archive.org/details/week-131",
@@ -10170,6 +10159,17 @@
        "plot": "Ho, Ho - Hello and welcome back to everyone's favorite festive film vault of fun. This week, since the world is still toiling in the grip of Covid-19 during these holiday times, we thought we would try and take your minds off your fears with a bit of cinema craziness aimed at our younger set of patrons. First up, after a few Stooge coming attractions and a vintage holiday short, we bring you \"Little Red Riding Hood And The Monsters\"; a strange 1962 Mexican masterpiece that some may consider more torment that entertainment for kids. Then, after an intermission that features a \"newer\" holiday ca",
        "page": "https://archive.org/details/week-131",
        "id": "week-131",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In Week 112: \"Better Late...\" Double Feature",
+       "logo": "https://archive.org/services/img/week112",
+       "url": "https://archive.org/details/week112",
+       "date": null,
+       "plot": "Hello and welcome back to everyone's favorite film grave yard and, since we took a little vacation, we thought it was better late than never to get back to the daily grind of boring... errr... entertaining you. So, what better way to get our blood flowing again than to present two flicks made years before their release.. at least in the good ol' USA. First up, after a few coming attractions and a nifty Bugs Bunny short, we bring you \"Tomb Of Torture\". This Italian ghost story was actually produced in 1963, but did not see an English release until 1966. Then, after the usual intermission fun, w",
+       "page": "https://archive.org/details/week112",
+       "id": "week112",
        "duration": null,
        "resolve": "archive"
       },
@@ -10192,6 +10192,17 @@
        "plot": "This film has fallen into the Public Domain.",
        "page": "https://archive.org/details/horror_express_201508",
        "id": "horror_express_201508",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Night Of The Devils 1972",
+       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
+       "url": "https://archive.org/details/night-of-the-devils-1972",
+       "date": null,
+       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
+       "page": "https://archive.org/details/night-of-the-devils-1972",
+       "id": "night-of-the-devils-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -10247,17 +10258,6 @@
        "plot": "Narcotics agent Tom Wilde is given a second chance at life after being shot and killed. In a futuristic experiment, agent Wilde is returned to life as an Android Robot. He is sent on a very dangerous mission into the depths of the golder Triangle to rescue Sophie, a beautiful undercover agent who has been captured by the evil drug warlord Mr. Young and his inhuman creation the Vampire Beast.",
        "page": "https://archive.org/details/RoboVampire",
        "id": "RoboVampire",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Night Of The Devils 1972",
-       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
-       "url": "https://archive.org/details/night-of-the-devils-1972",
-       "date": null,
-       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
-       "page": "https://archive.org/details/night-of-the-devils-1972",
-       "id": "night-of-the-devils-1972",
        "duration": null,
        "resolve": "archive"
       },
