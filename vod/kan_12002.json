@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-12002/",
    "series_id": "12002",
-   "updated": "2026-12-02 07:23",
+   "updated": "2026-12-08 21:44",
    "sub_categories": [
     {
      "name": "עונה 9",
      "channels": [
+      {
+       "name": "זהו זה! עונה 9 | פרק 6 - 08.12.26",
+       "logo": "https://www.kan.org.il/media/zrmceomu/תמונה-לאתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261429/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-11-02",
+       "plot": "בחור שמחפש עבודה בנרות בלשכת התעסוקה, חבורה שחייבת להתאפק לא לנאחס את הממשלה החדשה ומה שמפריד בין ליא קינג לשיא גינס הוא הנאום הארוך בעולם. זמר אורח: שולי רנד.",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-12002/s9/1115148/",
+       "id": "1115148",
+       "season": 9
+      },
       {
        "name": "זהו זה! עונה 9 | פרק 5 - 01.12.26",
        "logo": "https://www.kan.org.il/media/yqojxlqw/נקי.jpg",

@@ -6,11 +6,31 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-12-08 04:52",
+   "updated": "2026-12-08 21:50",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "פרויקט מיוחד: תאיר - 20 שנות תעלומה לרצח תאיר ראדה",
+       "logo": "https://www.kan.org.il/media/dsvbottc/3אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2273096/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-08",
+       "plot": "לא נתנו תשובה לשאלה – מי רצח את תאיר ראדה? נחזור לאנשים שהיו שם, מאותו יום רביעי בבית הספר נופי גולן – ועד לחקירה שנפתחת מחדש. תאיר: עשרים שנות תעלומה",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127941/",
+       "id": "1127941",
+       "season": 2
+      },
+      {
+       "name": "המתנדבים שמטפלים בחסרי הבית בדרום תל אביב | אור גדול - הפרק השני",
+       "logo": "https://www.kan.org.il/media/p2cdjqml/אור-גדול.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2273116/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-08",
+       "plot": "הם יוצאים לרחובות דרום ת\"א ומעניקים בהתנדבות סיוע רפואי מלא לחסרי בית – מחבישות מורכבות ועד בדיקת אולטרסאונד. הפרק השני של הפרויקט המיוחד שלנו לחנוכה \"אור גדול\"",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127939/",
+       "id": "1127939",
+       "season": 2
+      },
       {
        "name": "זהו זה ולא אחרת: ארבעת הגדולים של התוכנית על העונה החדשה",
        "logo": "https://www.kan.org.il/media/aiunzgj5/כתבה-5-אתר.jpg",

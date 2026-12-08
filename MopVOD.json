@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-08 04:56",
+ "updated": "2026-12-08 21:54",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-07 10:55",
+   "updated": "2026-12-08 12:43",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,17 +16,17 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-07 10:55",
+   "updated": "2026-12-08 12:43",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
   {
    "name": "כאן 11 - המהדורה המרכזית",
    "file": "vod/kan11_news.json",
-   "episodes": 2297,
+   "episodes": 2298,
    "seasons": 1,
-   "updated": "2026-12-08 04:50",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:48",
+   "newest": "2026-12-08",
    "oldest": "2017-11-28"
   },
   {
@@ -475,8 +475,8 @@
    "file": "vod/kan_1075348.json",
    "episodes": 51,
    "seasons": 2,
-   "updated": "2026-12-06 22:39",
-   "newest": "2026-11-22",
+   "updated": "2026-12-08 21:42",
+   "newest": "2026-11-24",
    "oldest": "2026-07-23"
   },
   {
@@ -536,10 +536,10 @@
   {
    "name": "כאן 11 - כאן חדשות +",
    "file": "vod/kan_1080424.json",
-   "episodes": 59,
+   "episodes": 60,
    "seasons": 1,
-   "updated": "2026-12-08 04:48",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:46",
+   "newest": "2026-12-08",
    "oldest": "2026-07-26"
   },
   {
@@ -1283,10 +1283,10 @@
   {
    "name": "כאן 11 - העולם היום",
    "file": "vod/kan_11719.json",
-   "episodes": 1841,
+   "episodes": 1842,
    "seasons": 1,
-   "updated": "2026-12-08 04:45",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:43",
+   "newest": "2026-12-08",
    "oldest": "2017-12-31"
   },
   {
@@ -1400,9 +1400,9 @@
   {
    "name": "כאן 11 - זהו זה!",
    "file": "vod/kan_12002.json",
-   "episodes": 200,
+   "episodes": 201,
    "seasons": 10,
-   "updated": "2026-12-02 07:23",
+   "updated": "2026-12-08 21:44",
    "newest": "2026-11-05",
    "oldest": "2023-04-23"
   },
@@ -1571,10 +1571,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1749,
+   "episodes": 1750,
    "seasons": 3,
-   "updated": "2026-12-08 04:50",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:48",
+   "newest": "2026-12-08",
    "oldest": "2019-02-17"
   },
   {
@@ -2030,10 +2030,10 @@
   {
    "name": "כאן 11 - מישהו לגור איתו",
    "file": "vod/kan_327417.json",
-   "episodes": 11,
+   "episodes": 12,
    "seasons": 2,
-   "updated": "2026-12-02 07:27",
-   "newest": "2025-04-07",
+   "updated": "2026-12-08 21:49",
+   "newest": "2026-12-07",
    "oldest": "2023-05-14"
   },
   {
@@ -3704,18 +3704,18 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 168,
+   "episodes": 169,
    "seasons": 1,
-   "updated": "2026-12-08 04:42",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:40",
+   "newest": "2026-12-08",
    "oldest": "2024-11-09"
   },
   {
    "name": "כאן 11 - כאן בשש",
    "file": "vod/kan_821794.json",
-   "episodes": 452,
+   "episodes": 453,
    "seasons": 1,
-   "updated": "2026-12-08 04:48",
+   "updated": "2026-12-08 21:46",
    "newest": "2027-07-23",
    "oldest": "2024-11-10"
   },
@@ -4145,10 +4145,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 758,
+   "episodes": 760,
    "seasons": 2,
-   "updated": "2026-12-08 04:52",
-   "newest": "2026-12-07",
+   "updated": "2026-12-08 21:50",
+   "newest": "2026-12-08",
    "oldest": "2024-09-18"
   },
   {
@@ -4397,11 +4397,11 @@
   {
    "name": "כאן 11 - FOMO",
    "file": "vod/kan_996166.json",
-   "episodes": 48,
+   "episodes": 49,
    "seasons": 1,
-   "updated": "2026-12-03 12:01",
-   "newest": "2026-12-02",
-   "oldest": "2026-08-17"
+   "updated": "2026-12-08 21:38",
+   "newest": "2026-12-08",
+   "oldest": "2026-08-19"
   },
   {
    "name": "כאן 11 - לוחמת",
@@ -4422,11 +4422,11 @@
    "oldest": null
   },
   {
-   "name": "The Story Of God with Morgan Freeman MEGA EPISODES | National Geographic",
+   "name": "Ocean Unknown | National Geographic",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 2,
    "seasons": 1,
-   "updated": "2026-12-07 10:36",
+   "updated": "2026-12-08 12:27",
    "newest": null,
    "oldest": null
   },
@@ -4435,7 +4435,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-07 10:55",
+   "updated": "2026-12-08 12:43",
    "newest": null,
    "oldest": null
   },
