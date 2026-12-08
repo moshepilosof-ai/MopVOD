@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-07 10:55",
+   "updated": "2026-12-08 12:43",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -824,17 +824,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Deadfall Trail",
-       "logo": "https://archive.org/services/img/deadfall-trail-2009-dvdrip",
-       "url": "https://archive.org/details/deadfall-trail-2009-dvdrip",
-       "date": "2009-01-01",
-       "plot": "The tough, no-nonsense Julian and his more laid-back friend John are a couple of veteran campers who decide to embark on a no-frills expedition into the deep Arizona wilderness. Obnoxious troublemaker and blundering tenderfoot Paul tags along. However, things go horribly awry after John gets seriously wounded and the subsequent pressure causes Julian to degenerate into a ferocious primal state.",
-       "page": "https://archive.org/details/deadfall-trail-2009-dvdrip",
-       "id": "deadfall-trail-2009-dvdrip",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Clear Lake WI",
        "logo": "https://archive.org/services/img/clear-lake-wi-2009-dvdrip",
        "url": "https://archive.org/details/clear-lake-wi-2009-dvdrip",
@@ -842,6 +831,17 @@
        "plot": "A group of childhood friends return to their former hometown to revisit the horrors that happened there 15 years ago.",
        "page": "https://archive.org/details/clear-lake-wi-2009-dvdrip",
        "id": "clear-lake-wi-2009-dvdrip",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Deadfall Trail",
+       "logo": "https://archive.org/services/img/deadfall-trail-2009-dvdrip",
+       "url": "https://archive.org/details/deadfall-trail-2009-dvdrip",
+       "date": "2009-01-01",
+       "plot": "The tough, no-nonsense Julian and his more laid-back friend John are a couple of veteran campers who decide to embark on a no-frills expedition into the deep Arizona wilderness. Obnoxious troublemaker and blundering tenderfoot Paul tags along. However, things go horribly awry after John gets seriously wounded and the subsequent pressure causes Julian to degenerate into a ferocious primal state.",
+       "page": "https://archive.org/details/deadfall-trail-2009-dvdrip",
+       "id": "deadfall-trail-2009-dvdrip",
        "duration": null,
        "resolve": "archive"
       },
@@ -2775,6 +2775,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Captain Kronos Vampire Hunter 1974",
+       "logo": "https://archive.org/services/img/captain-kronos-vampire-hunter-1974_202412",
+       "url": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
+       "date": "1974-01-01",
+       "plot": "An ex soldier turned master swordsman and his hunchback assistant must solve a macabre mystery surrounding a village where vampires drain all women of their vitality leaving them decrepit and frail.",
+       "page": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
+       "id": "captain-kronos-vampire-hunter-1974_202412",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Black Christmas 1974",
        "logo": "https://archive.org/services/img/black-christmas-1974_202405",
        "url": "https://archive.org/details/black-christmas-1974_202405",
@@ -2826,17 +2837,6 @@
        "plot": "Police investigate the apparent suicide of teenage girl only to uncover details of a teenage prostitution ring.",
        "page": "https://archive.org/details/what-have-they-done-to-your-daughters-1974",
        "id": "what-have-they-done-to-your-daughters-1974",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Captain Kronos Vampire Hunter 1974",
-       "logo": "https://archive.org/services/img/captain-kronos-vampire-hunter-1974_202412",
-       "url": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
-       "date": "1974-01-01",
-       "plot": "An ex soldier turned master swordsman and his hunchback assistant must solve a macabre mystery surrounding a village where vampires drain all women of their vitality leaving them decrepit and frail.",
-       "page": "https://archive.org/details/captain-kronos-vampire-hunter-1974_202412",
-       "id": "captain-kronos-vampire-hunter-1974_202412",
        "duration": null,
        "resolve": "archive"
       },
@@ -2918,6 +2918,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Dead People",
+       "logo": "https://archive.org/services/img/dead_people_ipod",
+       "url": "https://archive.org/details/dead_people_ipod",
+       "date": "1973-01-01",
+       "plot": "Creepy Drive-In style living dead movie",
+       "page": "https://archive.org/details/dead_people_ipod",
+       "id": "dead_people_ipod",
+       "duration": "01:29:35",
+       "resolve": "archive"
+      },
+      {
        "name": "Werewolf of Washington",
        "logo": "https://archive.org/services/img/werewolf_washington",
        "url": "https://archive.org/details/werewolf_washington",
@@ -2937,17 +2948,6 @@
        "page": "https://archive.org/details/HorrorExpresswithSpanishSubtitles",
        "id": "HorrorExpresswithSpanishSubtitles",
        "duration": "1:27:04",
-       "resolve": "archive"
-      },
-      {
-       "name": "Dead People",
-       "logo": "https://archive.org/services/img/dead_people_ipod",
-       "url": "https://archive.org/details/dead_people_ipod",
-       "date": "1973-01-01",
-       "plot": "Creepy Drive-In style living dead movie",
-       "page": "https://archive.org/details/dead_people_ipod",
-       "id": "dead_people_ipod",
-       "duration": "01:29:35",
        "resolve": "archive"
       },
       {
@@ -3182,6 +3182,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Vengeance Of The Zombies 1973",
+       "logo": "https://archive.org/services/img/vengeance-of-the-zombies-1973",
+       "url": "https://archive.org/details/vengeance-of-the-zombies-1973",
+       "date": "1973-01-01",
+       "plot": "An Indian mystic uses magical chants to raise women from the dead, then sends them out to perform revenge killings for him.",
+       "page": "https://archive.org/details/vengeance-of-the-zombies-1973",
+       "id": "vengeance-of-the-zombies-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Count Dracula's Great Love 1973",
        "logo": "https://archive.org/services/img/count-draculas-great-love",
        "url": "https://archive.org/details/count-draculas-great-love",
@@ -3200,17 +3211,6 @@
        "plot": "A young woman looking for her missing father finds herself in a strange California coastal city ruled by a mysterious cult of the walking dead.",
        "page": "https://archive.org/details/messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
        "id": "messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Vengeance Of The Zombies 1973",
-       "logo": "https://archive.org/services/img/vengeance-of-the-zombies-1973",
-       "url": "https://archive.org/details/vengeance-of-the-zombies-1973",
-       "date": "1973-01-01",
-       "plot": "An Indian mystic uses magical chants to raise women from the dead, then sends them out to perform revenge killings for him.",
-       "page": "https://archive.org/details/vengeance-of-the-zombies-1973",
-       "id": "vengeance-of-the-zombies-1973",
        "duration": null,
        "resolve": "archive"
       },
@@ -3457,17 +3457,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hands Of The Ripper 1971",
-       "logo": "https://archive.org/services/img/hands-of-the-ripper-1971",
-       "url": "https://archive.org/details/hands-of-the-ripper-1971",
-       "date": "1972-01-01",
-       "plot": "A psychiatrist tries to cure a young woman, the daughter of Jack The Ripper from committing atrocious crimes as she remembers seeing her father murder her mother.",
-       "page": "https://archive.org/details/hands-of-the-ripper-1971",
-       "id": "hands-of-the-ripper-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Saga Of Dracula 1972",
        "logo": "https://archive.org/services/img/saga-of-dracula-1972",
        "url": "https://archive.org/details/saga-of-dracula-1972",
@@ -3475,6 +3464,17 @@
        "plot": "Count Dracula's pregnant granddaughter arrives at his castle, along with her husband, who is not a vampire. While she prepares to give birth to a new member of the Dracula line, her husband secretly launches into a series of affairs with the Count's resident \"brides\".",
        "page": "https://archive.org/details/saga-of-dracula-1972",
        "id": "saga-of-dracula-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hands Of The Ripper 1971",
+       "logo": "https://archive.org/services/img/hands-of-the-ripper-1971",
+       "url": "https://archive.org/details/hands-of-the-ripper-1971",
+       "date": "1972-01-01",
+       "plot": "A psychiatrist tries to cure a young woman, the daughter of Jack The Ripper from committing atrocious crimes as she remembers seeing her father murder her mother.",
+       "page": "https://archive.org/details/hands-of-the-ripper-1971",
+       "id": "hands-of-the-ripper-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3490,17 +3490,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Demons Of The Mind 1972",
-       "logo": "https://archive.org/services/img/demons-of-the-mind-1972",
-       "url": "https://archive.org/details/demons-of-the-mind-1972",
-       "date": "1972-01-01",
-       "plot": "A physician discovers that two children are being kept virtually imprisoned in their house by their father. He investigates, and discovers a web of sex, incest, and Satanic possession.",
-       "page": "https://archive.org/details/demons-of-the-mind-1972",
-       "id": "demons-of-the-mind-1972",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Vampire Circus 1972",
        "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
        "url": "https://archive.org/details/vampire-circus-1972_202406",
@@ -3508,6 +3497,17 @@
        "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
        "page": "https://archive.org/details/vampire-circus-1972_202406",
        "id": "vampire-circus-1972_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Demons Of The Mind 1972",
+       "logo": "https://archive.org/services/img/demons-of-the-mind-1972",
+       "url": "https://archive.org/details/demons-of-the-mind-1972",
+       "date": "1972-01-01",
+       "plot": "A physician discovers that two children are being kept virtually imprisoned in their house by their father. He investigates, and discovers a web of sex, incest, and Satanic possession.",
+       "page": "https://archive.org/details/demons-of-the-mind-1972",
+       "id": "demons-of-the-mind-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -3545,17 +3545,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Murder Mansion 1972",
-       "logo": "https://archive.org/services/img/the-murder-mansion-1972_202408",
-       "url": "https://archive.org/details/the-murder-mansion-1972_202408",
-       "date": "1972-01-01",
-       "plot": "A couple lost in thick fog take refuge in an old mansion next to a cemetery, where strange things start to happen.",
-       "page": "https://archive.org/details/the-murder-mansion-1972_202408",
-       "id": "the-murder-mansion-1972_202408",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Fear In The Night 1972",
        "logo": "https://archive.org/services/img/fear-in-the-night-1972_202511",
        "url": "https://archive.org/details/fear-in-the-night-1972_202511",
@@ -3574,6 +3563,17 @@
        "plot": "A gentleman photographer in Victorian England searches for immortality when he tries to trap the human spirit at the moment of death.",
        "page": "https://archive.org/details/the-asphyx-1972",
        "id": "the-asphyx-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Murder Mansion 1972",
+       "logo": "https://archive.org/services/img/the-murder-mansion-1972_202408",
+       "url": "https://archive.org/details/the-murder-mansion-1972_202408",
+       "date": "1972-01-01",
+       "plot": "A couple lost in thick fog take refuge in an old mansion next to a cemetery, where strange things start to happen.",
+       "page": "https://archive.org/details/the-murder-mansion-1972_202408",
+       "id": "the-murder-mansion-1972_202408",
        "duration": null,
        "resolve": "archive"
       },
@@ -3732,17 +3732,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Werewolf Vs The Vampire Woman 1971",
-       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman-1971",
-       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
-       "date": "1971-01-01",
-       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
-       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
-       "id": "the-werewolf-vs-the-vampire-woman-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "A Lizard In A Woman's Skin 1971",
        "logo": "https://archive.org/services/img/a-lizard-in-a-womans-skin-1971_202405",
        "url": "https://archive.org/details/a-lizard-in-a-womans-skin-1971_202405",
@@ -3754,13 +3743,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Devil's Nightmare 1971",
-       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
-       "url": "https://archive.org/details/the-devils-nightmare-1971",
+       "name": "The Werewolf Vs The Vampire Woman 1971",
+       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman-1971",
+       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
        "date": "1971-01-01",
-       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
-       "page": "https://archive.org/details/the-devils-nightmare-1971",
-       "id": "the-devils-nightmare-1971",
+       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
+       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
+       "id": "the-werewolf-vs-the-vampire-woman-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3776,13 +3765,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Fifth Cord 1971",
-       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
-       "url": "https://archive.org/details/the-fifth-cord-1971",
+       "name": "The Devil's Nightmare 1971",
+       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
+       "url": "https://archive.org/details/the-devils-nightmare-1971",
        "date": "1971-01-01",
-       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
-       "page": "https://archive.org/details/the-fifth-cord-1971",
-       "id": "the-fifth-cord-1971",
+       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
+       "page": "https://archive.org/details/the-devils-nightmare-1971",
+       "id": "the-devils-nightmare-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3798,13 +3787,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Headless Eyes 1971",
-       "logo": "https://archive.org/services/img/the-headless-eye-1971",
-       "url": "https://archive.org/details/the-headless-eye-1971",
+       "name": "The Fifth Cord 1971",
+       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
+       "url": "https://archive.org/details/the-fifth-cord-1971",
        "date": "1971-01-01",
-       "plot": "After his eye is gauged out during an attempted robbery, a man goes on a killing spree keeping the victims eyes to preserve and use in his bizarre artwork.",
-       "page": "https://archive.org/details/the-headless-eye-1971",
-       "id": "the-headless-eye-1971",
+       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
+       "page": "https://archive.org/details/the-fifth-cord-1971",
+       "id": "the-fifth-cord-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3816,6 +3805,17 @@
        "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
        "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
        "id": "the-werewolf-vs-the-vampire-woman_202407",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Headless Eyes 1971",
+       "logo": "https://archive.org/services/img/the-headless-eye-1971",
+       "url": "https://archive.org/details/the-headless-eye-1971",
+       "date": "1971-01-01",
+       "plot": "After his eye is gauged out during an attempted robbery, a man goes on a killing spree keeping the victims eyes to preserve and use in his bizarre artwork.",
+       "page": "https://archive.org/details/the-headless-eye-1971",
+       "id": "the-headless-eye-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -4029,17 +4029,6 @@
        "resolve": "archive"
       },
       {
-       "name": "吸血鬼の人形 The Vampire Doll 1970",
-       "logo": "https://archive.org/services/img/the-vampire-doll-1970_202507",
-       "url": "https://archive.org/details/the-vampire-doll-1970_202507",
-       "date": "1970-01-01",
-       "plot": "A young man who visits his girlfriend's remote countryside home suddenly goes missing, leaving his sister in search for him.",
-       "page": "https://archive.org/details/the-vampire-doll-1970_202507",
-       "id": "the-vampire-doll-1970_202507",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The House That Would Not Die 1970",
        "logo": "https://archive.org/services/img/the-house-that-would-not-die-1970",
        "url": "https://archive.org/details/the-house-that-would-not-die-1970",
@@ -4047,6 +4036,17 @@
        "plot": "A woman and her niece, heirs to a large family manor soon discover their new home is a breeding ground for the supernatural.",
        "page": "https://archive.org/details/the-house-that-would-not-die-1970",
        "id": "the-house-that-would-not-die-1970",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "吸血鬼の人形 The Vampire Doll 1970",
+       "logo": "https://archive.org/services/img/the-vampire-doll-1970_202507",
+       "url": "https://archive.org/details/the-vampire-doll-1970_202507",
+       "date": "1970-01-01",
+       "plot": "A young man who visits his girlfriend's remote countryside home suddenly goes missing, leaving his sister in search for him.",
+       "page": "https://archive.org/details/the-vampire-doll-1970_202507",
+       "id": "the-vampire-doll-1970_202507",
        "duration": null,
        "resolve": "archive"
       }
@@ -4694,17 +4694,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Collector (1965)",
-       "logo": "https://archive.org/services/img/the.-collector.-1965",
-       "url": "https://archive.org/details/the.-collector.-1965",
-       "date": "1965-01-01",
-       "plot": "The Collector is a 1965 psychological horror film directed by William Wyler, adapted by Stanley Mann and John Kohn from the 1963 novel by John Fowles. It stars Terence Stamp as a young man who abducts a beautiful art student, played by Samantha Eggar, holding her captive in the basement of his rural farmhouse. The film premiered at the 1965 Cannes Film Festival, where both Stamp and Eggar won the awards for Best Actor and Best Actress, respectively.",
-       "page": "https://archive.org/details/the.-collector.-1965",
-       "id": "the.-collector.-1965",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dr Terror's House Of Horrors 1965",
        "logo": "https://archive.org/services/img/dr-terrors-house-of-horrors-1965",
        "url": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
@@ -4716,13 +4705,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Two On A Guillotine 1965",
-       "logo": "https://archive.org/services/img/two-on-a-guillotine-1965",
-       "url": "https://archive.org/details/two-on-a-guillotine-1965",
+       "name": "The Collector (1965)",
+       "logo": "https://archive.org/services/img/the.-collector.-1965",
+       "url": "https://archive.org/details/the.-collector.-1965",
        "date": "1965-01-01",
-       "plot": "The daughter of a psychotic magician must stay in his mansion for seven nights in order to inherit his fortune.",
-       "page": "https://archive.org/details/two-on-a-guillotine-1965",
-       "id": "two-on-a-guillotine-1965",
+       "plot": "The Collector is a 1965 psychological horror film directed by William Wyler, adapted by Stanley Mann and John Kohn from the 1963 novel by John Fowles. It stars Terence Stamp as a young man who abducts a beautiful art student, played by Samantha Eggar, holding her captive in the basement of his rural farmhouse. The film premiered at the 1965 Cannes Film Festival, where both Stamp and Eggar won the awards for Best Actor and Best Actress, respectively.",
+       "page": "https://archive.org/details/the.-collector.-1965",
+       "id": "the.-collector.-1965",
        "duration": null,
        "resolve": "archive"
       },
@@ -4734,6 +4723,17 @@
        "plot": "A young woman is held captive and terrorized by her deceased fiancés demented mother who blames her for her son's death.",
        "page": "https://archive.org/details/die-die-my-darling-1965",
        "id": "die-die-my-darling-1965",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Two On A Guillotine 1965",
+       "logo": "https://archive.org/services/img/two-on-a-guillotine-1965",
+       "url": "https://archive.org/details/two-on-a-guillotine-1965",
+       "date": "1965-01-01",
+       "plot": "The daughter of a psychotic magician must stay in his mansion for seven nights in order to inherit his fortune.",
+       "page": "https://archive.org/details/two-on-a-guillotine-1965",
+       "id": "two-on-a-guillotine-1965",
        "duration": null,
        "resolve": "archive"
       },
@@ -5497,17 +5497,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hercules in the Haunted World (1961)",
-       "logo": "https://archive.org/services/img/hercules.-in.-the.-haunted.-world.-1961",
-       "url": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
-       "date": "1961-01-01",
-       "plot": "\"Hercules in the Haunted World\" is a 1961 Italian film directed by the renowned filmmaker Mario Bava . Known as \"Ercole al centro della Terra\" in Italian, this film blends the sword-and-sandal genre with elements of fantasy and horror, creating a unique viewing experience. In this adventure, Hercules, portrayed by Reg Park , embarks on a perilous journey to rescue his beloved Princess Deianira (played by Leonora Ruffo ), who has fallen into a catatonic state due to a curse. Deianira's uncle, King Lico (played by Christopher Lee ), usurps the throne, leading Hercules to consult the oracle Medea",
-       "page": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
-       "id": "hercules.-in.-the.-haunted.-world.-1961",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Pit And The Pendulum (1961)",
        "logo": "https://archive.org/services/img/pit-and-the-pendulum-1961_202510",
        "url": "https://archive.org/details/pit-and-the-pendulum-1961_202510",
@@ -5515,6 +5504,17 @@
        "plot": "The Pit and the Pendulum is a 1961 American horror film directed by Roger Corman, starring Vincent Price, Barbara Steele, John Kerr, and Luana Anders. The screenplay by Richard Matheson was loosely inspired by Edgar Allan Poe's 1842 short story of the same name. Set in sixteenth-century Spain, the story is about a young Englishman who visits a foreboding castle to investigate his sister's mysterious death. After a series of horrific revelations, apparently ghostly appearances and violent deaths, the young man becomes strapped to the titular torture device by his lunatic brother-in-law during t",
        "page": "https://archive.org/details/pit-and-the-pendulum-1961_202510",
        "id": "pit-and-the-pendulum-1961_202510",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hercules in the Haunted World (1961)",
+       "logo": "https://archive.org/services/img/hercules.-in.-the.-haunted.-world.-1961",
+       "url": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
+       "date": "1961-01-01",
+       "plot": "\"Hercules in the Haunted World\" is a 1961 Italian film directed by the renowned filmmaker Mario Bava . Known as \"Ercole al centro della Terra\" in Italian, this film blends the sword-and-sandal genre with elements of fantasy and horror, creating a unique viewing experience. In this adventure, Hercules, portrayed by Reg Park , embarks on a perilous journey to rescue his beloved Princess Deianira (played by Leonora Ruffo ), who has fallen into a catatonic state due to a curse. Deianira's uncle, King Lico (played by Christopher Lee ), usurps the throne, leading Hercules to consult the oracle Medea",
+       "page": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
+       "id": "hercules.-in.-the.-haunted.-world.-1961",
        "duration": null,
        "resolve": "archive"
       },
@@ -5651,6 +5651,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Atom Age Vampire (1960)",
+       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
+       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "date": "1960-01-01",
+       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
+       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "id": "atom.-age.-vampire.-1960",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Black Sunday 1960",
        "logo": "https://archive.org/services/img/black-sunday-1960_202405",
        "url": "https://archive.org/details/black-sunday-1960_202405",
@@ -5669,17 +5680,6 @@
        "plot": "An endocrinologist in a dysfunctional marriage with an aging, alcoholic wife journeys to Africa seeking a drug that will restore youth.",
        "page": "https://archive.org/details/the-leech-woman",
        "id": "the-leech-woman",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Atom Age Vampire (1960)",
-       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
-       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "date": "1960-01-01",
-       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
-       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "id": "atom.-age.-vampire.-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -5854,17 +5854,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Killer Shrews",
-       "logo": "https://archive.org/services/img/The_Killer_Shrews",
-       "url": "https://archive.org/details/The_Killer_Shrews",
-       "date": "1959-01-01",
-       "plot": "You can find more information regarding this film on its IMDb page .",
-       "page": "https://archive.org/details/The_Killer_Shrews",
-       "id": "The_Killer_Shrews",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Bat",
        "logo": "https://archive.org/services/img/The_Bat_Vincent_Price",
        "url": "https://archive.org/details/The_Bat_Vincent_Price",
@@ -5873,6 +5862,17 @@
        "page": "https://archive.org/details/The_Bat_Vincent_Price",
        "id": "The_Bat_Vincent_Price",
        "duration": "82 min.",
+       "resolve": "archive"
+      },
+      {
+       "name": "Killer Shrews",
+       "logo": "https://archive.org/services/img/The_Killer_Shrews",
+       "url": "https://archive.org/details/The_Killer_Shrews",
+       "date": "1959-01-01",
+       "plot": "You can find more information regarding this film on its IMDb page .",
+       "page": "https://archive.org/details/The_Killer_Shrews",
+       "id": "The_Killer_Shrews",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -6074,17 +6074,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Fiend Without a Face",
-       "logo": "https://archive.org/services/img/FriendWithoutAFace104",
-       "url": "https://archive.org/details/FriendWithoutAFace104",
-       "date": "1958-01-01",
-       "plot": "Title: Fiend Without a Face Summary: Invisible atomic monsters attack a U.S. Armed Forces base and the local residents. Directed by: Arthur Crabtree Actors: Marshall Thompson, Terry Kilburn, Kynaston Reeves Production Company: Producers Associates Release Date: December 1958 (UK) Aspect Ratio: 1.66 : 1 A Scientist, experimenting with telekinetic powers enhanced by a nearby nuclear power plant succeeds in creating a new form of life. This new creature grows in intelligence until it finally escapes his laboratory. Once outside the lab, and closer to its nuclear power source it multiplies. The cr",
-       "page": "https://archive.org/details/FriendWithoutAFace104",
-       "id": "FriendWithoutAFace104",
-       "duration": "1:13:47",
-       "resolve": "archive"
-      },
-      {
        "name": "Monster On Campus",
        "logo": "https://archive.org/services/img/monster-on-campus",
        "url": "https://archive.org/details/monster-on-campus",
@@ -6093,6 +6082,17 @@
        "page": "https://archive.org/details/monster-on-campus",
        "id": "monster-on-campus",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Fiend Without a Face",
+       "logo": "https://archive.org/services/img/FriendWithoutAFace104",
+       "url": "https://archive.org/details/FriendWithoutAFace104",
+       "date": "1958-01-01",
+       "plot": "Title: Fiend Without a Face Summary: Invisible atomic monsters attack a U.S. Armed Forces base and the local residents. Directed by: Arthur Crabtree Actors: Marshall Thompson, Terry Kilburn, Kynaston Reeves Production Company: Producers Associates Release Date: December 1958 (UK) Aspect Ratio: 1.66 : 1 A Scientist, experimenting with telekinetic powers enhanced by a nearby nuclear power plant succeeds in creating a new form of life. This new creature grows in intelligence until it finally escapes his laboratory. Once outside the lab, and closer to its nuclear power source it multiplies. The cr",
+       "page": "https://archive.org/details/FriendWithoutAFace104",
+       "id": "FriendWithoutAFace104",
+       "duration": "1:13:47",
        "resolve": "archive"
       },
       {
@@ -6717,17 +6717,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Monster Maker, The",
-       "logo": "https://archive.org/services/img/monster_maker_ipod",
-       "url": "https://archive.org/details/monster_maker_ipod",
-       "date": "1944-01-01",
-       "plot": "Mad scientist injects his enemies with acromegaly virus, causing them to become hideously deformed.",
-       "page": "https://archive.org/details/monster_maker_ipod",
-       "id": "monster_maker_ipod",
-       "duration": "01:02:17",
-       "resolve": "archive"
-      },
-      {
        "name": "One Body Too Many",
        "logo": "https://archive.org/services/img/one_body_too_many_ipod",
        "url": "https://archive.org/details/one_body_too_many_ipod",
@@ -6736,6 +6725,17 @@
        "page": "https://archive.org/details/one_body_too_many_ipod",
        "id": "one_body_too_many_ipod",
        "duration": "01:15:33",
+       "resolve": "archive"
+      },
+      {
+       "name": "Monster Maker, The",
+       "logo": "https://archive.org/services/img/monster_maker_ipod",
+       "url": "https://archive.org/details/monster_maker_ipod",
+       "date": "1944-01-01",
+       "plot": "Mad scientist injects his enemies with acromegaly virus, causing them to become hideously deformed.",
+       "page": "https://archive.org/details/monster_maker_ipod",
+       "id": "monster_maker_ipod",
+       "duration": "01:02:17",
        "resolve": "archive"
       },
       {
@@ -7190,17 +7190,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Man with Nine Lives (1940)",
-       "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
-       "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
-       "date": "1940-01-01",
-       "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
-       "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
-       "id": "the.-man.-with.-nine.-lives.-1940",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Before I Hang (1940)",
        "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
        "url": "https://archive.org/details/before.-i.-hang.-1940",
@@ -7208,6 +7197,17 @@
        "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
        "page": "https://archive.org/details/before.-i.-hang.-1940",
        "id": "before.-i.-hang.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Man with Nine Lives (1940)",
+       "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
+       "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
+       "date": "1940-01-01",
+       "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
+       "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
+       "id": "the.-man.-with.-nine.-lives.-1940",
        "duration": null,
        "resolve": "archive"
       }
@@ -8425,6 +8425,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Phantom Carriage",
+       "logo": "https://archive.org/services/img/ThePhantomCarriage",
+       "url": "https://archive.org/details/ThePhantomCarriage",
+       "date": null,
+       "plot": "(From Wikipedia) The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. it was directed by and starred Victor SjÃ¶strÃ¶m, The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influence on Ingmar Bergman.",
+       "page": "https://archive.org/details/ThePhantomCarriage",
+       "id": "ThePhantomCarriage",
+       "duration": "1:46:29",
+       "resolve": "archive"
+      },
+      {
        "name": "Shocker Internet Drive In - Week 18: \"A Naschy Double Feature\"",
        "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week18aNaschyDoubleFeature",
        "url": "https://archive.org/details/ShockerInternetDriveIn-Week18aNaschyDoubleFeature",
@@ -8433,17 +8444,6 @@
        "page": "https://archive.org/details/ShockerInternetDriveIn-Week18aNaschyDoubleFeature",
        "id": "ShockerInternetDriveIn-Week18aNaschyDoubleFeature",
        "duration": "3:08:34",
-       "resolve": "archive"
-      },
-      {
-       "name": "VAMPYR (1932)",
-       "logo": "https://archive.org/services/img/Vampyr1932",
-       "url": "https://archive.org/details/Vampyr1932",
-       "date": null,
-       "plot": "Classic surreal horror movie. An arthouse type of film. This is an unrestored print with non English subtitles. CASTLE OF DOOM an Americanize version dubbed in English is also here in the Archives.",
-       "page": "https://archive.org/details/Vampyr1932",
-       "id": "Vampyr1932",
-       "duration": "1:12:49",
        "resolve": "archive"
       },
       {
@@ -8458,14 +8458,14 @@
        "resolve": "archive"
       },
       {
-       "name": "The Phantom Carriage",
-       "logo": "https://archive.org/services/img/ThePhantomCarriage",
-       "url": "https://archive.org/details/ThePhantomCarriage",
+       "name": "VAMPYR (1932)",
+       "logo": "https://archive.org/services/img/Vampyr1932",
+       "url": "https://archive.org/details/Vampyr1932",
        "date": null,
-       "plot": "(From Wikipedia) The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. it was directed by and starred Victor SjÃ¶strÃ¶m, The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influence on Ingmar Bergman.",
-       "page": "https://archive.org/details/ThePhantomCarriage",
-       "id": "ThePhantomCarriage",
-       "duration": "1:46:29",
+       "plot": "Classic surreal horror movie. An arthouse type of film. This is an unrestored print with non English subtitles. CASTLE OF DOOM an Americanize version dubbed in English is also here in the Archives.",
+       "page": "https://archive.org/details/Vampyr1932",
+       "id": "Vampyr1932",
+       "duration": "1:12:49",
        "resolve": "archive"
       },
       {
@@ -8502,6 +8502,28 @@
        "resolve": "archive"
       },
       {
+       "name": "Trauma (1962)",
+       "logo": "https://archive.org/services/img/Trauma1962",
+       "url": "https://archive.org/details/Trauma1962",
+       "date": null,
+       "plot": "As a teenager, Emmaline witnesses the murder of her aunt, who was drowned in her swimming pool. The shock of this causes amnesia. She returns to the estate at the age of 21, at her doctor's suggestion, to face her fear. Was it such a good idea after all?",
+       "page": "https://archive.org/details/Trauma1962",
+       "id": "Trauma1962",
+       "duration": "1:33:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Vampire Bat (1933)",
+       "logo": "https://archive.org/services/img/TheVampireBat1933",
+       "url": "https://archive.org/details/TheVampireBat1933",
+       "date": null,
+       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
+       "page": "https://archive.org/details/TheVampireBat1933",
+       "id": "TheVampireBat1933",
+       "duration": "59:45",
+       "resolve": "archive"
+      },
+      {
        "name": "Creature From The Haunted Sea (1961)",
        "logo": "https://archive.org/services/img/CreatureFromTheHauntedSea1961",
        "url": "https://archive.org/details/CreatureFromTheHauntedSea1961",
@@ -8535,17 +8557,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Vampire Bat (1933)",
-       "logo": "https://archive.org/services/img/TheVampireBat1933",
-       "url": "https://archive.org/details/TheVampireBat1933",
-       "date": null,
-       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
-       "page": "https://archive.org/details/TheVampireBat1933",
-       "id": "TheVampireBat1933",
-       "duration": "59:45",
-       "resolve": "archive"
-      },
-      {
        "name": "Sword And The Dragon (1960)",
        "logo": "https://archive.org/services/img/SwordAndTheDragon",
        "url": "https://archive.org/details/SwordAndTheDragon",
@@ -8554,17 +8565,6 @@
        "page": "https://archive.org/details/SwordAndTheDragon",
        "id": "SwordAndTheDragon",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Trauma (1962)",
-       "logo": "https://archive.org/services/img/Trauma1962",
-       "url": "https://archive.org/details/Trauma1962",
-       "date": null,
-       "plot": "As a teenager, Emmaline witnesses the murder of her aunt, who was drowned in her swimming pool. The shock of this causes amnesia. She returns to the estate at the age of 21, at her doctor's suggestion, to face her fear. Was it such a good idea after all?",
-       "page": "https://archive.org/details/Trauma1962",
-       "id": "Trauma1962",
-       "duration": "1:33:29",
        "resolve": "archive"
       },
       {
@@ -8656,17 +8656,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Driller Killer - 96 Minute Uncut Version",
-       "logo": "https://archive.org/services/img/TheDrillerKiller",
-       "url": "https://archive.org/details/TheDrillerKiller",
-       "date": null,
-       "plot": "Comparison between the BBFC 18 Cut Version and The Uncut Version found here: http://ww.movie-censorship.com/report.php?ID=4285",
-       "page": "https://archive.org/details/TheDrillerKiller",
-       "id": "TheDrillerKiller",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Hands of Orlac (1924)",
        "logo": "https://archive.org/services/img/TheHandsOfOrlac1924",
        "url": "https://archive.org/details/TheHandsOfOrlac1924",
@@ -8678,14 +8667,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 14: \"Corman Creature Feature\"",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week14cormanCreatureFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveIn-Week14cormanCreatureFeature",
+       "name": "The Driller Killer - 96 Minute Uncut Version",
+       "logo": "https://archive.org/services/img/TheDrillerKiller",
+       "url": "https://archive.org/details/TheDrillerKiller",
        "date": null,
-       "plot": "Welcome back for another warm night of creepy fun at the good old Shocker Internet Drive! Tonight we proudly present a Roger Corman double feature. Though it is open for debate, we think these are two of the master director's best movies. Grab your munchies from the snack bar and enjoy a bite with Aldry in \"The Little Shop of Horrors\" and then finish out the night with a little bit of art in \"A Bucket of Blood\". Of course we tempt you with the usual trailers, advertisements and a wonderfully racy Tex Avery cartoon. So snuggle up in the back (or front) seat, turn the speaker volume up loud and ",
-       "page": "https://archive.org/details/ShockerInternetDriveIn-Week14cormanCreatureFeature",
-       "id": "ShockerInternetDriveIn-Week14cormanCreatureFeature",
-       "duration": "2:48:10",
+       "plot": "Comparison between the BBFC 18 Cut Version and The Uncut Version found here: http://ww.movie-censorship.com/report.php?ID=4285",
+       "page": "https://archive.org/details/TheDrillerKiller",
+       "id": "TheDrillerKiller",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8697,6 +8686,17 @@
        "page": "https://archive.org/details/Vengence_of_the_Zombies",
        "id": "Vengence_of_the_Zombies",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 14: \"Corman Creature Feature\"",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week14cormanCreatureFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveIn-Week14cormanCreatureFeature",
+       "date": null,
+       "plot": "Welcome back for another warm night of creepy fun at the good old Shocker Internet Drive! Tonight we proudly present a Roger Corman double feature. Though it is open for debate, we think these are two of the master director's best movies. Grab your munchies from the snack bar and enjoy a bite with Aldry in \"The Little Shop of Horrors\" and then finish out the night with a little bit of art in \"A Bucket of Blood\". Of course we tempt you with the usual trailers, advertisements and a wonderfully racy Tex Avery cartoon. So snuggle up in the back (or front) seat, turn the speaker volume up loud and ",
+       "page": "https://archive.org/details/ShockerInternetDriveIn-Week14cormanCreatureFeature",
+       "id": "ShockerInternetDriveIn-Week14cormanCreatureFeature",
+       "duration": "2:48:10",
        "resolve": "archive"
       },
       {
@@ -8887,6 +8887,17 @@
        "resolve": "archive"
       },
       {
+       "name": "\"NIGHTMARE CASTLE\" uncut",
+       "logo": "https://archive.org/services/img/NIGHTMARECASTLEUNCUT",
+       "url": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
+       "date": null,
+       "plot": "This is a complete version of “Nightmare Castle,” (“Amanti d'Oltretomba”) running 1:44; other versions in the Archive are the US edit, at 1:19. According to imdb.com, “Cut scenes are mainly plot to increase the tempo, as well as some scenes with violence.” This print is considerably sharper, and with better contrast, than the others, as well. Although the opening and closing credits are in Italian, all dialogue is in dubbed English. I’ve included an Italian movie poster, which misspells the star’s surname as “Steel,” just as in the movie’s credits.",
+       "page": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
+       "id": "NIGHTMARECASTLEUNCUT",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "A Bucket of Blood (1959)",
        "logo": "https://archive.org/services/img/ABucketOfBlood1959_931",
        "url": "https://archive.org/details/ABucketOfBlood1959_931",
@@ -8938,17 +8949,6 @@
        "plot": "a bunch of people who don't know each other are invited to a party in a haunted house.",
        "page": "https://archive.org/details/HouseOnHauntedHill_201605",
        "id": "HouseOnHauntedHill_201605",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "\"NIGHTMARE CASTLE\" uncut",
-       "logo": "https://archive.org/services/img/NIGHTMARECASTLEUNCUT",
-       "url": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
-       "date": null,
-       "plot": "This is a complete version of “Nightmare Castle,” (“Amanti d'Oltretomba”) running 1:44; other versions in the Archive are the US edit, at 1:19. According to imdb.com, “Cut scenes are mainly plot to increase the tempo, as well as some scenes with violence.” This print is considerably sharper, and with better contrast, than the others, as well. Although the opening and closing credits are in Italian, all dialogue is in dubbed English. I’ve included an Italian movie poster, which misspells the star’s surname as “Steel,” just as in the movie’s credits.",
-       "page": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
-       "id": "NIGHTMARECASTLEUNCUT",
        "duration": null,
        "resolve": "archive"
       },
@@ -9030,17 +9030,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
-       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
-       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "date": null,
-       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
-       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
-       "id": "eyes-without-a-face-1960-restored-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Ghoul - better copy",
        "logo": "https://archive.org/services/img/TheGhoul-BetterCopy",
        "url": "https://archive.org/details/TheGhoul-BetterCopy",
@@ -9049,6 +9038,17 @@
        "page": "https://archive.org/details/TheGhoul-BetterCopy",
        "id": "TheGhoul-BetterCopy",
        "duration": "1:20:12",
+       "resolve": "archive"
+      },
+      {
+       "name": "Eyes Without a Face - Les yeux sans visage (restored, uncut) (1960, France, horror, imdb score: 7.7)",
+       "logo": "https://archive.org/services/img/eyes-without-a-face-1960-restored-720p-hd",
+       "url": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "date": null,
+       "plot": "Eyes Without a Face (French: Les Yeux sans visage) is a 1960 French-language horror film co-written and directed by Georges Franju. The film, a French-Italian co-production, stars Pierre Brasseur and Alida Valli. Based on the novel of the same name by Jean Redon, it revolves around a plastic surgeon who is determined to perform a face transplant on his daughter, who was disfigured in an auto crash. During the film's production, consideration was given to the standards of European censors by setting the right tone, minimizing gore and eliminating the mad scientist character. Although the film p",
+       "page": "https://archive.org/details/eyes-without-a-face-1960-restored-720p-hd",
+       "id": "eyes-without-a-face-1960-restored-720p-hd",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9096,17 +9096,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Devil's Partner (1958)",
-       "logo": "https://archive.org/services/img/TheDevilsPartner1958",
-       "url": "https://archive.org/details/TheDevilsPartner1958",
-       "date": null,
-       "plot": "An old man dies in his shack while performing satanic rites. Shortly afterward, a strange man shows up claiming to be the old man's nephew. When he moves in, strange things begin to happen, like a man being attacked by his own dog.",
-       "page": "https://archive.org/details/TheDevilsPartner1958",
-       "id": "TheDevilsPartner1958",
-       "duration": "1:13:15",
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE TERROR & DEMENTIA 13",
        "logo": "https://archive.org/services/img/TERRORDEMENTIA13",
        "url": "https://archive.org/details/TERRORDEMENTIA13",
@@ -9115,6 +9104,17 @@
        "page": "https://archive.org/details/TERRORDEMENTIA13",
        "id": "TERRORDEMENTIA13",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Devil's Partner (1958)",
+       "logo": "https://archive.org/services/img/TheDevilsPartner1958",
+       "url": "https://archive.org/details/TheDevilsPartner1958",
+       "date": null,
+       "plot": "An old man dies in his shack while performing satanic rites. Shortly afterward, a strange man shows up claiming to be the old man's nephew. When he moves in, strange things begin to happen, like a man being attacked by his own dog.",
+       "page": "https://archive.org/details/TheDevilsPartner1958",
+       "id": "TheDevilsPartner1958",
+       "duration": "1:13:15",
        "resolve": "archive"
       },
       {
@@ -9140,17 +9140,6 @@
        "resolve": "archive"
       },
       {
-       "name": "House On Haunted Hill 720p",
-       "logo": "https://archive.org/services/img/HouseOnHauntedHill720p",
-       "url": "https://archive.org/details/HouseOnHauntedHill720p",
-       "date": null,
-       "plot": "(1959) Eccentric millionaire Fredrick Loren and his 4th wife, Annabelle, have invited 5 people to the house on Haunted Hill for a \"haunted house\" party. Whoever will stay in the house for one night will earn ten thousand dollars each. - IMDB This version is 720p.",
-       "page": "https://archive.org/details/HouseOnHauntedHill720p",
-       "id": "HouseOnHauntedHill720p",
-       "duration": "1:14:50",
-       "resolve": "archive"
-      },
-      {
        "name": "The White Gorilla (1945)",
        "logo": "https://archive.org/services/img/TheWhiteGorilla1945",
        "url": "https://archive.org/details/TheWhiteGorilla1945",
@@ -9159,6 +9148,17 @@
        "page": "https://archive.org/details/TheWhiteGorilla1945",
        "id": "TheWhiteGorilla1945",
        "duration": "1:01:57",
+       "resolve": "archive"
+      },
+      {
+       "name": "House On Haunted Hill 720p",
+       "logo": "https://archive.org/services/img/HouseOnHauntedHill720p",
+       "url": "https://archive.org/details/HouseOnHauntedHill720p",
+       "date": null,
+       "plot": "(1959) Eccentric millionaire Fredrick Loren and his 4th wife, Annabelle, have invited 5 people to the house on Haunted Hill for a \"haunted house\" party. Whoever will stay in the house for one night will earn ten thousand dollars each. - IMDB This version is 720p.",
+       "page": "https://archive.org/details/HouseOnHauntedHill720p",
+       "id": "HouseOnHauntedHill720p",
+       "duration": "1:14:50",
        "resolve": "archive"
       },
       {
@@ -9184,17 +9184,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hands Of A Stranger",
-       "logo": "https://archive.org/services/img/HandsOfAStranger",
-       "url": "https://archive.org/details/HandsOfAStranger",
-       "date": null,
-       "plot": "[1962]starring Paul Lukather ,James Stapleton A concert pianist loses his hands in a car crash, but a surgeon gives him new ones. The experimental medical procedure goes awry when the new hands drive the pianist mad.",
-       "page": "https://archive.org/details/HandsOfAStranger",
-       "id": "HandsOfAStranger",
-       "duration": "1:25:18",
-       "resolve": "archive"
-      },
-      {
        "name": "Carnival of Souls ( iPod Video Version )",
        "logo": "https://archive.org/services/img/carnival_of_souls",
        "url": "https://archive.org/details/carnival_of_souls",
@@ -9203,6 +9192,17 @@
        "page": "https://archive.org/details/carnival_of_souls",
        "id": "carnival_of_souls",
        "duration": "01:22:59",
+       "resolve": "archive"
+      },
+      {
+       "name": "Hands Of A Stranger",
+       "logo": "https://archive.org/services/img/HandsOfAStranger",
+       "url": "https://archive.org/details/HandsOfAStranger",
+       "date": null,
+       "plot": "[1962]starring Paul Lukather ,James Stapleton A concert pianist loses his hands in a car crash, but a surgeon gives him new ones. The experimental medical procedure goes awry when the new hands drive the pianist mad.",
+       "page": "https://archive.org/details/HandsOfAStranger",
+       "id": "HandsOfAStranger",
+       "duration": "1:25:18",
        "resolve": "archive"
       },
       {
@@ -9261,6 +9261,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Wasp Woman (1959)",
+       "logo": "https://archive.org/services/img/TheWaspWoman1959",
+       "url": "https://archive.org/details/TheWaspWoman1959",
+       "date": null,
+       "plot": "Susan Cabot stars as Janice Starlin, the owner a large cosmetics company. Worried about her failing looks, Janice allows herself to be injected with an experimental serum, that may turn back her biological clock. The serum works, but has some nasty side effects. You can find out more about The Wasp Woman at A Passion For Horror .",
+       "page": "https://archive.org/details/TheWaspWoman1959",
+       "id": "TheWaspWoman1959",
+       "duration": "1:12:32",
+       "resolve": "archive"
+      },
+      {
        "name": "The Brain That Wouldn't Die - extended version (1962)",
        "logo": "https://archive.org/services/img/TheBrainThatWouldntDie-ExtendedVersion1962",
        "url": "https://archive.org/details/TheBrainThatWouldntDie-ExtendedVersion1962",
@@ -9280,17 +9291,6 @@
        "page": "https://archive.org/details/Tormented-WeirdnessBadMovie",
        "id": "Tormented-WeirdnessBadMovie",
        "duration": "1:57:31",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Wasp Woman (1959)",
-       "logo": "https://archive.org/services/img/TheWaspWoman1959",
-       "url": "https://archive.org/details/TheWaspWoman1959",
-       "date": null,
-       "plot": "Susan Cabot stars as Janice Starlin, the owner a large cosmetics company. Worried about her failing looks, Janice allows herself to be injected with an experimental serum, that may turn back her biological clock. The serum works, but has some nasty side effects. You can find out more about The Wasp Woman at A Passion For Horror .",
-       "page": "https://archive.org/details/TheWaspWoman1959",
-       "id": "TheWaspWoman1959",
-       "duration": "1:12:32",
        "resolve": "archive"
       },
       {
@@ -9415,17 +9415,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "date": null,
-       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
-       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "duration": "3:36:58",
-       "resolve": "archive"
-      },
-      {
        "name": "Creature from the Haunted Sea",
        "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
        "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
@@ -9434,6 +9423,17 @@
        "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
        "id": "creaturefromthehauntedsea_1961",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "date": null,
+       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
+       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "duration": "3:36:58",
        "resolve": "archive"
       },
       {
@@ -9591,17 +9591,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Rituals ( 1977) upgrade",
-       "logo": "https://archive.org/services/img/Rituals1977",
-       "url": "https://archive.org/details/Rituals1977",
-       "date": null,
-       "plot": "Also known as \"The Creeper.\" This higher-quality version includes all of the opening credits, and has a runtime of about 1:36. The other copy in the Archive run around 1:29. Just for fun, i have included an image of an advertisement for the movie. A large file, but half the size of the source material. \"Five doctors go on vacation deep in the Canadian wilderness. After all but one pair of the party's shoes disappear, the remaining shoed camper decides to hike out and go look for help. Soon after he leaves, however, his four companions realizes that something is very wrong when someone leaves a",
-       "page": "https://archive.org/details/Rituals1977",
-       "id": "Rituals1977",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Little Shop Of Horrors - Weirdness Bad movie",
        "logo": "https://archive.org/services/img/TheLittleShopOfHorrors-WeirdnessBadMovie",
        "url": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
@@ -9610,6 +9599,17 @@
        "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
        "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
        "duration": "1:59:25",
+       "resolve": "archive"
+      },
+      {
+       "name": "Rituals ( 1977) upgrade",
+       "logo": "https://archive.org/services/img/Rituals1977",
+       "url": "https://archive.org/details/Rituals1977",
+       "date": null,
+       "plot": "Also known as \"The Creeper.\" This higher-quality version includes all of the opening credits, and has a runtime of about 1:36. The other copy in the Archive run around 1:29. Just for fun, i have included an image of an advertisement for the movie. A large file, but half the size of the source material. \"Five doctors go on vacation deep in the Canadian wilderness. After all but one pair of the party's shoes disappear, the remaining shoed camper decides to hike out and go look for help. Soon after he leaves, however, his four companions realizes that something is very wrong when someone leaves a",
+       "page": "https://archive.org/details/Rituals1977",
+       "id": "Rituals1977",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9745,17 +9745,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 22: \"Woof Woof\" A Father's Day Special",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
-       "url": "https://archive.org/details/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
-       "date": null,
-       "plot": "Hello and Welcome Back! We may be a day or two late, but we are proud to bring our own special tribute to all the fathers out there. For today only, all you Dads out there get into the drive in for half price! And we have package of cinema sin set up just for you. After a few coming attractions and a rather fun dance number by Rachel Welch, we bring you that werewolf in presidential clothing, \"Werewolf of Washington\" followed by \"The Rat Are Coming, The Werewolves Are Here\" by Staten Island's version of Ed Wood - Andy Mulligan. So come on Dads and let the dogs out with our special \"Woof Woof\" ",
-       "page": "https://archive.org/details/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
-       "id": "ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
-       "duration": "3:27:41",
-       "resolve": "archive"
-      },
-      {
        "name": "Devil Times Five - Upgrade",
        "logo": "https://archive.org/services/img/DevilTimesFiveUpgrade",
        "url": "https://archive.org/details/DevilTimesFiveUpgrade",
@@ -9767,14 +9756,14 @@
        "resolve": "archive"
       },
       {
-       "name": "City of the Dead (Horror Hotel)",
-       "logo": "https://archive.org/services/img/HorrorHotel",
-       "url": "https://archive.org/details/HorrorHotel",
+       "name": "Shocker Internet Drive In - Week 22: \"Woof Woof\" A Father's Day Special",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
+       "url": "https://archive.org/details/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
        "date": null,
-       "plot": "This film has fallen into the Public Domain.",
-       "page": "https://archive.org/details/HorrorHotel",
-       "id": "HorrorHotel",
-       "duration": null,
+       "plot": "Hello and Welcome Back! We may be a day or two late, but we are proud to bring our own special tribute to all the fathers out there. For today only, all you Dads out there get into the drive in for half price! And we have package of cinema sin set up just for you. After a few coming attractions and a rather fun dance number by Rachel Welch, we bring you that werewolf in presidential clothing, \"Werewolf of Washington\" followed by \"The Rat Are Coming, The Werewolves Are Here\" by Staten Island's version of Ed Wood - Andy Mulligan. So come on Dads and let the dogs out with our special \"Woof Woof\" ",
+       "page": "https://archive.org/details/ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
+       "id": "ShockerInternetDriveIn-Week22woofWoofAFathersDaySpecial",
+       "duration": "3:27:41",
        "resolve": "archive"
       },
       {
@@ -9785,6 +9774,17 @@
        "plot": "Well hello and welcome back to your favorite Shocker Internet Drive In! Good to see that you survived the holidays. You maybe a bit dazed and confused, but we are glad you came to relax and chill out. And, what better way than to chase away those Winter blues than with a bit of chaotic film making. First up, after some coming attractions and a \"Melvin The Monster\" cartoon, we happily present \"The Doomsday Machine\" - a nifty piece of confusion started in 1967, but completed in 1972 with different actors playing the same characters. Good luck figuring this one out! Second, after a brief 10 minut",
        "page": "https://archive.org/details/Week68",
        "id": "Week68",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "City of the Dead (Horror Hotel)",
+       "logo": "https://archive.org/services/img/HorrorHotel",
+       "url": "https://archive.org/details/HorrorHotel",
+       "date": null,
+       "plot": "This film has fallen into the Public Domain.",
+       "page": "https://archive.org/details/HorrorHotel",
+       "id": "HorrorHotel",
        "duration": null,
        "resolve": "archive"
       },
@@ -9877,17 +9877,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Special Volume",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowSpecialVolume",
-       "url": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
-       "date": null,
-       "plot": "The Count returns with this encore edition of Shock Show. Our feature's are the 1960 gem \"THE AMAZING TRANSPARENT MAN\" with a chapter of \"Radar Men from The Moon\". A bloody good show! Happy Viewing.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
-       "id": "CountSchlockulasShockShowSpecialVolume",
-       "duration": "1:25:05",
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In - Week 41: \"Boo's For Bela\" Double Feature",
        "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
        "url": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
@@ -9896,6 +9885,17 @@
        "page": "https://archive.org/details/ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
        "id": "ShockerInternetDriveIn-Week41boosForBelaDoubleFeature",
        "duration": "3:22:28",
+       "resolve": "archive"
+      },
+      {
+       "name": "Count Schlockula's Shock Show Special Volume",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowSpecialVolume",
+       "url": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
+       "date": null,
+       "plot": "The Count returns with this encore edition of Shock Show. Our feature's are the 1960 gem \"THE AMAZING TRANSPARENT MAN\" with a chapter of \"Radar Men from The Moon\". A bloody good show! Happy Viewing.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowSpecialVolume",
+       "id": "CountSchlockulasShockShowSpecialVolume",
+       "duration": "1:25:05",
        "resolve": "archive"
       },
       {
@@ -9910,17 +9910,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Volume 4",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume4",
-       "url": "https://archive.org/details/CountSchlockulasShockShowVolume4",
-       "date": null,
-       "plot": "The Count bids you welcome.....as he brings you the 1980 thriller ALIEN CONTAMINATION. Also, The next thrilling chapter of FLASH GORDON CONQUERS THE UNIVERSE. The Count wishes pleasant viewing.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowVolume4",
-       "id": "CountSchlockulasShockShowVolume4",
-       "duration": "1:41:48",
-       "resolve": "archive"
-      },
-      {
        "name": "Attack Of The Giant Leeches (1959) Horror, Sci Fi",
        "logo": "https://archive.org/services/img/attack-of-the-giant-leeches-1959-horror-sci",
        "url": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
@@ -9929,6 +9918,17 @@
        "page": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
        "id": "attack-of-the-giant-leeches-1959-horror-sci",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Count Schlockula's Shock Show Volume 4",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume4",
+       "url": "https://archive.org/details/CountSchlockulasShockShowVolume4",
+       "date": null,
+       "plot": "The Count bids you welcome.....as he brings you the 1980 thriller ALIEN CONTAMINATION. Also, The next thrilling chapter of FLASH GORDON CONQUERS THE UNIVERSE. The Count wishes pleasant viewing.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowVolume4",
+       "id": "CountSchlockulasShockShowVolume4",
+       "duration": "1:41:48",
        "resolve": "archive"
       },
       {
@@ -9987,17 +9987,6 @@
        "resolve": "archive"
       },
       {
-       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL",
-       "logo": "https://archive.org/services/img/nighttidehorrorhotel_201904",
-       "url": "https://archive.org/details/nighttidehorrorhotel_201904",
-       "date": null,
-       "plot": "A COMPLETE DVD SIMPLE BURN INSTRUCTIONS: Download the zipped folder, open it, extract the VIDEO_TS folder and burn it, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This disc contains the movies NIGHT TIDE & HORROR HOTEL, along with the preview and intermission reels, laid out like an old drive-in show",
-       "page": "https://archive.org/details/nighttidehorrorhotel_201904",
-       "id": "nighttidehorrorhotel_201904",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Shocker Internet Drive In - Week 45: \"Slice and Dice\" Double Feature",
        "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
        "url": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
@@ -10006,6 +9995,17 @@
        "page": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
        "id": "ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
        "duration": "3:42:11",
+       "resolve": "archive"
+      },
+      {
+       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL",
+       "logo": "https://archive.org/services/img/nighttidehorrorhotel_201904",
+       "url": "https://archive.org/details/nighttidehorrorhotel_201904",
+       "date": null,
+       "plot": "A COMPLETE DVD SIMPLE BURN INSTRUCTIONS: Download the zipped folder, open it, extract the VIDEO_TS folder and burn it, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This disc contains the movies NIGHT TIDE & HORROR HOTEL, along with the preview and intermission reels, laid out like an old drive-in show",
+       "page": "https://archive.org/details/nighttidehorrorhotel_201904",
+       "id": "nighttidehorrorhotel_201904",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10262,17 +10262,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Nightmare Never Ends (1980) horror",
-       "logo": "https://archive.org/services/img/TheNightmareNeverEnds",
-       "url": "https://archive.org/details/TheNightmareNeverEnds",
-       "date": null,
-       "plot": "A cop (Cameron Mitchell) crosses paths with the seemingly ageless leader of a satanic cult.",
-       "page": "https://archive.org/details/TheNightmareNeverEnds",
-       "id": "TheNightmareNeverEnds",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Crucible Of Terror 1971",
        "logo": "https://archive.org/services/img/crucible-of-terror-1971",
        "url": "https://archive.org/details/crucible-of-terror-1971",
@@ -10280,6 +10269,17 @@
        "plot": "A deranged sculptor who creates particularly lifelike bronze sculptures edges to the brink of artistic success when the art market latches onto one of his masterpieces. No one realises that he is a maniac who uses real women as moulds for his sculptures, but lurking inside his latest work is a live model hell-bent on avenging her submersion in liquid bronze.",
        "page": "https://archive.org/details/crucible-of-terror-1971",
        "id": "crucible-of-terror-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Nightmare Never Ends (1980) horror",
+       "logo": "https://archive.org/services/img/TheNightmareNeverEnds",
+       "url": "https://archive.org/details/TheNightmareNeverEnds",
+       "date": null,
+       "plot": "A cop (Cameron Mitchell) crosses paths with the seemingly ageless leader of a satanic cult.",
+       "page": "https://archive.org/details/TheNightmareNeverEnds",
+       "id": "TheNightmareNeverEnds",
        "duration": null,
        "resolve": "archive"
       },
@@ -10339,17 +10339,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Drive In Massacre (1976) Horror",
-       "logo": "https://archive.org/services/img/drive-in-massacre-1976-horror-mystery-full-length-movie",
-       "url": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
-       "date": null,
-       "plot": "Two police detectives try to catch a serial killer who is stalking a rural California drive-in theater, randomly killing people with a sword.",
-       "page": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
-       "id": "drive-in-massacre-1976-horror-mystery-full-length-movie",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "A Bay Of Blood 1971",
        "logo": "https://archive.org/services/img/a-bay-of-blood-1971_202405",
        "url": "https://archive.org/details/a-bay-of-blood-1971_202405",
@@ -10357,6 +10346,17 @@
        "plot": "The murder of a wealthy countess triggers a chain reaction of brutal killings in the surrounding bay area, as several unscrupulous characters try to seize her large estate.",
        "page": "https://archive.org/details/a-bay-of-blood-1971_202405",
        "id": "a-bay-of-blood-1971_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Drive In Massacre (1976) Horror",
+       "logo": "https://archive.org/services/img/drive-in-massacre-1976-horror-mystery-full-length-movie",
+       "url": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
+       "date": null,
+       "plot": "Two police detectives try to catch a serial killer who is stalking a rural California drive-in theater, randomly killing people with a sword.",
+       "page": "https://archive.org/details/drive-in-massacre-1976-horror-mystery-full-length-movie",
+       "id": "drive-in-massacre-1976-horror-mystery-full-length-movie",
        "duration": null,
        "resolve": "archive"
       },
