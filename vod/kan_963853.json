@@ -6,11 +6,61 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-12-06 22:47",
+   "updated": "2026-12-08 04:52",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "זהו זה ולא אחרת: ארבעת הגדולים של התוכנית על העונה החדשה",
+       "logo": "https://www.kan.org.il/media/aiunzgj5/כתבה-5-אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272901/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "הם כבר היו ביחד, נפרדו, עשו כל אחד את שלו, ואז חזרו. \nכבר תשע עונות שגידי, דבלה, מוני וקושניר עושים \"\"סדר\"\" בימים המטורפים שעוברים עלינו, מצחיקים ואפילו מרגשים אותנו מדי שבוע.\nארבעה אנשים, עשרות שנים של היכרות וחברות ששרדה גם את הזמן וגם את המרחק. אבל מה קורה ביניהם כשאין תסריט על השולחן? לקחנו את זהו זה למפגש קצת אחר, שבו לא הכל צפוי, ולא בטוח שכולם יצאו ממנו בשלום",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127580/",
+       "id": "1127580",
+       "season": 2
+      },
+      {
+       "name": "יומני הנסיכה: ראיון עם נסיכת סבורגה  ",
+       "logo": "https://www.kan.org.il/media/wirjf51i/נסיכה-אתר.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272899/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "יש לה כתר, המנון ודגל, אבל הנסיכה הזאת לא חיה בארמון, נוסעת לסופר כמו כולם - ומשלמת מיסים. לא רחוק ממילאנו מסתתרת נסיכות סבורגה, שחולמת על עצמאות והיפרדות מאיטליה - ובֿוחרת את המלוכה שלה בקלפי",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127572/",
+       "id": "1127572",
+       "season": 2
+      },
+      {
+       "name": "השקית שהפכה ללהיט: מה הסוד של רשת הסופרים \"טריידר ג'ו\"?",
+       "logo": "https://www.kan.org.il/media/3g4hcgd5/שקית-מיוחדת-לאתר.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272895/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "המונים עומדים בתור, לפעמים במשך שעות, ולא בשביל מוצר מבוקש או מבצע משתלם - אלא בשביל שקית קניות. ברשת הסופרמרקטים האמריקנית \"טריידר ג'ו\" שקית הבד הפשוטה היא פריט אופנה נחשק עם קהילות מעריצים. איך הפכו הרשת והשקית לתופעה תרבותית?",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127571/",
+       "id": "1127571",
+       "season": 2
+      },
+      {
+       "name": "יוסי אהרון מציל מכוניות לחללי צה\"ל | אור גדול - הפרק הראשון",
+       "logo": "https://www.kan.org.il/media/x5norgfv/כתבה-4-אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272892/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "סיפורו של יוסי אהרון, שמקדיש את חייו כבר שנים לתיקון רכבים של חללי צה\"ל. מבחינת המשפחות השכולות מדובר בהרבה יותר מרכבים - עבורן מדובר במזכרת מרגשת מהבן שנפל",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127566/",
+       "id": "1127566",
+       "season": 2
+      },
+      {
+       "name": "תיעוד: איך מזייפים את תעודת הפטור הנחשקת | התור לפטור מתור - חלק 2",
+       "logo": "https://www.kan.org.il/media/wgwktpbm/כתבה-פטור.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272885/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "בפרק השני נכיר לעומק את האנשים שהם הנפגעים העיקריים מהפארסה - אנשים שזקוקים לפטור כאוויר לנשימה ומעידים שבשנים האחרונות שימוש בו נהיה סיוט. הם הסבירו לנו, מה זה תור עבורם ומה זה אומר להוציא היום תעודת פטור מתור, כשלמאות אלפים כמוהם יש - ואיך זה לא פעם מוביל לעימותים, מצבים מאד לא נעימים או פשוט אירוע שהם מעדיפים לוותר עליו. וכלשתמונה הזו נכנסת גם תעשיית זיופים רחבה, המצב הרבה יותר מורכב",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1127553/",
+       "id": "1127553",
+       "season": 2
+      },
       {
        "name": "איך התעודה החיונית הפכה לתעשיית זיופים וניצול? | התור לפטור מתור - חלק 1",
        "logo": "https://www.kan.org.il/media/qjwke15p/5_אתר.png",

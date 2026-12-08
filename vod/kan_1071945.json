@@ -1,0 +1,43 @@
+{
+ "categories": [
+  {
+   "name": "כאן 11 - להב 433",
+   "type": "vod",
+   "source": "kan.org.il",
+   "program_url": "https://www.kan.org.il/content/kan/kan-11/p-1071945/",
+   "series_id": "1071945",
+   "updated": "2026-12-08 04:49",
+   "sub_categories": [
+    {
+     "name": "עונה 1",
+     "channels": [
+      {
+       "name": "להב 433 | פרק 1 - תיק המיליארדרים",
+       "logo": "https://www.kan.org.il/media/3bzjvw0y/מובהר-נקי.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2222139/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-07-06",
+       "plot": "היחידה הרגישה ביותר במשטרה, המכונה \"ה-FBI הישראלי\", פותחת לראשונה את שעריה. פרק הבכורה חוזר לחקירת פרשת זיוף החשבוניות הפיקטיביות, באמצעות ריאיונות בלעדיים עם החוקרים ואנשי המודיעין",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-1071945/s1/1071947/",
+       "id": "1071947",
+       "season": 1
+      }
+     ]
+    },
+    {
+     "name": "כל הפרקים",
+     "channels": [
+      {
+       "name": "להב 433 | טריילר",
+       "logo": "https://www.kan.org.il/media/x0no1abf/תמונה-לטיילר.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2272846/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-07",
+       "plot": "היחידה הרגישה ביותר במשטרה, המכונה \"ה-FBI הישראלי\", פותחת לראשונה את שעריה בסדרת דוקו",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-1071945/1127461/",
+       "id": "1127461"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
