@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-11719/",
    "series_id": "11719",
-   "updated": "2026-12-08 21:43",
+   "updated": "2026-12-09 17:22",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "העולם היום | 09.12.26",
+       "logo": "https://www.kan.org.il/media/1hzfgeuz/העולם-היום.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2273543/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-09",
+       "plot": "יומן חדשות החוץ שלוקח אתכם למסע יומי חוצה יבשות. סיקור האירועים, ניתוח, ודיווחים מיוחדים מכל נקודות ההתרחשות המרכזיות מעבר לים.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-11719/1128264/",
+       "id": "1128264"
+      },
       {
        "name": "העולם היום | 08.12.26",
        "logo": "https://www.kan.org.il/media/pjxfgci5/העולם-היום.jpg",

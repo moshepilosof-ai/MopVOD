@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-08 21:54",
+ "updated": "2026-12-09 17:33",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-08 12:43",
+   "updated": "2026-12-09 14:05",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-08 12:43",
+   "updated": "2026-12-09 14:05",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -1220,10 +1220,10 @@
   {
    "name": "כאן 11 - חדשות הלילה",
    "file": "vod/kan_11602.json",
-   "episodes": 2071,
+   "episodes": 2072,
    "seasons": 1,
-   "updated": "2026-12-08 04:46",
-   "newest": "2026-12-07",
+   "updated": "2026-12-09 17:24",
+   "newest": "2026-12-08",
    "oldest": "2017-12-10"
   },
   {
@@ -1283,10 +1283,10 @@
   {
    "name": "כאן 11 - העולם היום",
    "file": "vod/kan_11719.json",
-   "episodes": 1842,
+   "episodes": 1843,
    "seasons": 1,
-   "updated": "2026-12-08 21:43",
-   "newest": "2026-12-08",
+   "updated": "2026-12-09 17:22",
+   "newest": "2026-12-09",
    "oldest": "2017-12-31"
   },
   {
@@ -1571,10 +1571,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1750,
+   "episodes": 1751,
    "seasons": 3,
-   "updated": "2026-12-08 21:48",
-   "newest": "2026-12-08",
+   "updated": "2026-12-09 17:27",
+   "newest": "2026-12-09",
    "oldest": "2019-02-17"
   },
   {
@@ -3704,10 +3704,10 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 169,
+   "episodes": 170,
    "seasons": 1,
-   "updated": "2026-12-08 21:40",
-   "newest": "2026-12-08",
+   "updated": "2026-12-09 17:19",
+   "newest": "2026-12-09",
    "oldest": "2024-11-09"
   },
   {
@@ -4422,20 +4422,20 @@
    "oldest": null
   },
   {
-   "name": "Ocean Unknown | National Geographic",
+   "name": "Tucci in Italy | National Geographic",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
-   "episodes": 2,
+   "episodes": 3,
    "seasons": 1,
-   "updated": "2026-12-08 12:27",
-   "newest": null,
-   "oldest": null
+   "updated": "2026-12-09 13:47",
+   "newest": "2026-05-03",
+   "oldest": "2026-02-12"
   },
   {
    "name": "חדשות בעולם",
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-08 12:43",
+   "updated": "2026-12-09 14:05",
    "newest": null,
    "oldest": null
   },

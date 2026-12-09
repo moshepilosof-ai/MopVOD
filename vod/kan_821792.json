@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-821792/",
    "series_id": "821792",
-   "updated": "2026-12-08 21:40",
+   "updated": "2026-12-09 17:19",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "גליק ותמר | 09.12.26",
+       "logo": "https://www.kan.org.il/media/2jgnz5vm/גליק-ותמר-0912.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2273537/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-09",
+       "plot": "מגזין אקטואליה יומי. יפעת גליק ותמר אלמוג עם כותרות החדשות, ראיונות עומק, אנשי השעה, והרגעים האנושיים שמרכיבים את המציאות הישראלית.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-821792/1128243/",
+       "id": "1128243"
+      },
       {
        "name": "גליק ותמר | 08.12.26",
        "logo": "https://www.kan.org.il/media/olheuz50/גליק-ותמר.jpg",
