@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-09 14:05",
+   "updated": "2026-12-10 16:16",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -2445,17 +2445,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Cathy's Curse",
-       "logo": "https://archive.org/services/img/CathysCurse767",
-       "url": "https://archive.org/details/CathysCurse767",
-       "date": "1977-01-01",
-       "plot": "Title: Cathy's Curse Summary: A young girl is possessed by the spirit of her aunt, who died, as a child, in a car accident. Soon, people around her begin to mysteriously die off. Directed by: Eddy Matalon Actors: Alan Scarfe, Beverly Murray, Randi Allen Production Company: Les Productions Agora Release Date: July 1980 (USA) Aspect Ratio: 1.85 : 1 A young girl is possessed by the spirit of her aunt, who died, as a child, in a car accident. Soon, people around her begin to mysteriously die off.",
-       "page": "https://archive.org/details/CathysCurse767",
-       "id": "CathysCurse767",
-       "duration": "1:21:29",
-       "resolve": "archive"
-      },
-      {
        "name": "Satan's Cheerleaders 1977",
        "logo": "https://archive.org/services/img/satans-cheerleaders-1977_202406",
        "url": "https://archive.org/details/satans-cheerleaders-1977_202406",
@@ -2464,6 +2453,17 @@
        "page": "https://archive.org/details/satans-cheerleaders-1977_202406",
        "id": "satans-cheerleaders-1977_202406",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Cathy's Curse",
+       "logo": "https://archive.org/services/img/CathysCurse767",
+       "url": "https://archive.org/details/CathysCurse767",
+       "date": "1977-01-01",
+       "plot": "Title: Cathy's Curse Summary: A young girl is possessed by the spirit of her aunt, who died, as a child, in a car accident. Soon, people around her begin to mysteriously die off. Directed by: Eddy Matalon Actors: Alan Scarfe, Beverly Murray, Randi Allen Production Company: Les Productions Agora Release Date: July 1980 (USA) Aspect Ratio: 1.85 : 1 A young girl is possessed by the spirit of her aunt, who died, as a child, in a car accident. Soon, people around her begin to mysteriously die off.",
+       "page": "https://archive.org/details/CathysCurse767",
+       "id": "CathysCurse767",
+       "duration": "1:21:29",
        "resolve": "archive"
       },
       {
@@ -3204,17 +3204,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Loreley's Grasp 1973",
-       "logo": "https://archive.org/services/img/the-loreleys-grasp-1973_202406",
-       "url": "https://archive.org/details/the-loreleys-grasp-1973_202406",
-       "date": "1973-01-01",
-       "plot": "The legendary Loreley has been living for centuries in a grotto beneath the river Rhein in Germany. Every night when the moon is full, she turns into a reptile-like creature craving for human blood. When one girl after another of a nearby boarding school is killed by her, a hunter named Sirgurd is engaged to kill the monster.",
-       "page": "https://archive.org/details/the-loreleys-grasp-1973_202406",
-       "id": "the-loreleys-grasp-1973_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Messiah Of Evil 1973",
        "logo": "https://archive.org/services/img/messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
        "url": "https://archive.org/details/messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
@@ -3222,6 +3211,17 @@
        "plot": "A young woman looking for her missing father finds herself in a strange California coastal city ruled by a mysterious cult of the walking dead.",
        "page": "https://archive.org/details/messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
        "id": "messiah.of.-evil.-1973.1080p.-blu-ray.-h-264.-aac-rarbg_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Loreley's Grasp 1973",
+       "logo": "https://archive.org/services/img/the-loreleys-grasp-1973_202406",
+       "url": "https://archive.org/details/the-loreleys-grasp-1973_202406",
+       "date": "1973-01-01",
+       "plot": "The legendary Loreley has been living for centuries in a grotto beneath the river Rhein in Germany. Every night when the moon is full, she turns into a reptile-like creature craving for human blood. When one girl after another of a nearby boarding school is killed by her, a hunter named Sirgurd is engaged to kill the monster.",
+       "page": "https://archive.org/details/the-loreleys-grasp-1973_202406",
+       "id": "the-loreleys-grasp-1973_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -3391,6 +3391,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Hands Of The Ripper 1971",
+       "logo": "https://archive.org/services/img/hands-of-the-ripper-1971",
+       "url": "https://archive.org/details/hands-of-the-ripper-1971",
+       "date": "1972-01-01",
+       "plot": "A psychiatrist tries to cure a young woman, the daughter of Jack The Ripper from committing atrocious crimes as she remembers seeing her father murder her mother.",
+       "page": "https://archive.org/details/hands-of-the-ripper-1971",
+       "id": "hands-of-the-ripper-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Night Of The Scorpion 1972",
        "logo": "https://archive.org/services/img/night-of-the-scorpion-1972_202406",
        "url": "https://archive.org/details/night-of-the-scorpion-1972_202406",
@@ -3457,17 +3468,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hands Of The Ripper 1971",
-       "logo": "https://archive.org/services/img/hands-of-the-ripper-1971",
-       "url": "https://archive.org/details/hands-of-the-ripper-1971",
-       "date": "1972-01-01",
-       "plot": "A psychiatrist tries to cure a young woman, the daughter of Jack The Ripper from committing atrocious crimes as she remembers seeing her father murder her mother.",
-       "page": "https://archive.org/details/hands-of-the-ripper-1971",
-       "id": "hands-of-the-ripper-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Saga Of Dracula 1972",
        "logo": "https://archive.org/services/img/saga-of-dracula-1972",
        "url": "https://archive.org/details/saga-of-dracula-1972",
@@ -3490,17 +3490,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Demons Of The Mind 1972",
-       "logo": "https://archive.org/services/img/demons-of-the-mind-1972",
-       "url": "https://archive.org/details/demons-of-the-mind-1972",
-       "date": "1972-01-01",
-       "plot": "A physician discovers that two children are being kept virtually imprisoned in their house by their father. He investigates, and discovers a web of sex, incest, and Satanic possession.",
-       "page": "https://archive.org/details/demons-of-the-mind-1972",
-       "id": "demons-of-the-mind-1972",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Vampire Circus 1972",
        "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
        "url": "https://archive.org/details/vampire-circus-1972_202406",
@@ -3508,6 +3497,17 @@
        "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
        "page": "https://archive.org/details/vampire-circus-1972_202406",
        "id": "vampire-circus-1972_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Demons Of The Mind 1972",
+       "logo": "https://archive.org/services/img/demons-of-the-mind-1972",
+       "url": "https://archive.org/details/demons-of-the-mind-1972",
+       "date": "1972-01-01",
+       "plot": "A physician discovers that two children are being kept virtually imprisoned in their house by their father. He investigates, and discovers a web of sex, incest, and Satanic possession.",
+       "page": "https://archive.org/details/demons-of-the-mind-1972",
+       "id": "demons-of-the-mind-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -3545,13 +3545,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Fear In The Night 1972",
-       "logo": "https://archive.org/services/img/fear-in-the-night-1972_202511",
-       "url": "https://archive.org/details/fear-in-the-night-1972_202511",
+       "name": "The Asphyx 1972",
+       "logo": "https://archive.org/services/img/the-asphyx-1972",
+       "url": "https://archive.org/details/the-asphyx-1972",
        "date": "1972-01-01",
-       "plot": "A young woman recovering from a nervous breakdown moves with her husband to a boys' school, and finds herself being terrorized by a mysterious one-armed man, but nobody believes her.",
-       "page": "https://archive.org/details/fear-in-the-night-1972_202511",
-       "id": "fear-in-the-night-1972_202511",
+       "plot": "A gentleman photographer in Victorian England searches for immortality when he tries to trap the human spirit at the moment of death.",
+       "page": "https://archive.org/details/the-asphyx-1972",
+       "id": "the-asphyx-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -3567,13 +3567,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Asphyx 1972",
-       "logo": "https://archive.org/services/img/the-asphyx-1972",
-       "url": "https://archive.org/details/the-asphyx-1972",
+       "name": "Fear In The Night 1972",
+       "logo": "https://archive.org/services/img/fear-in-the-night-1972_202511",
+       "url": "https://archive.org/details/fear-in-the-night-1972_202511",
        "date": "1972-01-01",
-       "plot": "A gentleman photographer in Victorian England searches for immortality when he tries to trap the human spirit at the moment of death.",
-       "page": "https://archive.org/details/the-asphyx-1972",
-       "id": "the-asphyx-1972",
+       "plot": "A young woman recovering from a nervous breakdown moves with her husband to a boys' school, and finds herself being terrorized by a mysterious one-armed man, but nobody believes her.",
+       "page": "https://archive.org/details/fear-in-the-night-1972_202511",
+       "id": "fear-in-the-night-1972_202511",
        "duration": null,
        "resolve": "archive"
       },
@@ -3732,17 +3732,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Werewolf Vs The Vampire Woman 1971",
-       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman-1971",
-       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
-       "date": "1971-01-01",
-       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
-       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
-       "id": "the-werewolf-vs-the-vampire-woman-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "A Lizard In A Woman's Skin 1971",
        "logo": "https://archive.org/services/img/a-lizard-in-a-womans-skin-1971_202405",
        "url": "https://archive.org/details/a-lizard-in-a-womans-skin-1971_202405",
@@ -3750,6 +3739,17 @@
        "plot": "A woman begins having realistic dreams about killing her neighbour. After she confesses her gruesome dreams to her therapist, her neighbour is actually murdered just as she described.",
        "page": "https://archive.org/details/a-lizard-in-a-womans-skin-1971_202405",
        "id": "a-lizard-in-a-womans-skin-1971_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Werewolf Vs The Vampire Woman 1971",
+       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman-1971",
+       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
+       "date": "1971-01-01",
+       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
+       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman-1971",
+       "id": "the-werewolf-vs-the-vampire-woman-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3798,17 +3798,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Headless Eyes 1971",
-       "logo": "https://archive.org/services/img/the-headless-eye-1971",
-       "url": "https://archive.org/details/the-headless-eye-1971",
-       "date": "1971-01-01",
-       "plot": "After his eye is gauged out during an attempted robbery, a man goes on a killing spree keeping the victims eyes to preserve and use in his bizarre artwork.",
-       "page": "https://archive.org/details/the-headless-eye-1971",
-       "id": "the-headless-eye-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Werewolf Vs The Vampire Woman 1971",
        "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
        "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
@@ -3816,6 +3805,17 @@
        "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
        "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
        "id": "the-werewolf-vs-the-vampire-woman_202407",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Headless Eyes 1971",
+       "logo": "https://archive.org/services/img/the-headless-eye-1971",
+       "url": "https://archive.org/details/the-headless-eye-1971",
+       "date": "1971-01-01",
+       "plot": "After his eye is gauged out during an attempted robbery, a man goes on a killing spree keeping the victims eyes to preserve and use in his bizarre artwork.",
+       "page": "https://archive.org/details/the-headless-eye-1971",
+       "id": "the-headless-eye-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3941,17 +3941,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Bird with the Crystal Plumage (1970)",
-       "logo": "https://archive.org/services/img/the.-bird.-with.-the.-crystal.-plumage.-1970",
-       "url": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
-       "date": "1970-01-01",
-       "plot": "The Bird with the Crystal Plumage is a 1970 giallo film written and directed by Dario Argento. It follows an American writer named Sam Dalmas, who witnesses an attempted murder in an art gallery while vacationing in Rome. As he becomes embroiled in the investigation of a serial killer targeting young women, he must uncover the murderer's identity before he and his girlfriend become the next victims.",
-       "page": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
-       "id": "the.-bird.-with.-the.-crystal.-plumage.-1970",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Taste The Blood Of Dacula 1970",
        "logo": "https://archive.org/services/img/taste-the-blood-of-dacula-1970",
        "url": "https://archive.org/details/taste-the-blood-of-dacula-1970",
@@ -3959,6 +3948,17 @@
        "plot": "Three distinguished English gentlemen seeking new levels of excitement and pleasure unwittingly resurrect the blasphemous Count Dracula.",
        "page": "https://archive.org/details/taste-the-blood-of-dacula-1970",
        "id": "taste-the-blood-of-dacula-1970",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Bird with the Crystal Plumage (1970)",
+       "logo": "https://archive.org/services/img/the.-bird.-with.-the.-crystal.-plumage.-1970",
+       "url": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
+       "date": "1970-01-01",
+       "plot": "The Bird with the Crystal Plumage is a 1970 giallo film written and directed by Dario Argento. It follows an American writer named Sam Dalmas, who witnesses an attempted murder in an art gallery while vacationing in Rome. As he becomes embroiled in the investigation of a serial killer targeting young women, he must uncover the murderer's identity before he and his girlfriend become the next victims.",
+       "page": "https://archive.org/details/the.-bird.-with.-the.-crystal.-plumage.-1970",
+       "id": "the.-bird.-with.-the.-crystal.-plumage.-1970",
        "duration": null,
        "resolve": "archive"
       },
@@ -4029,17 +4029,6 @@
        "resolve": "archive"
       },
       {
-       "name": "吸血鬼の人形 The Vampire Doll 1970",
-       "logo": "https://archive.org/services/img/the-vampire-doll-1970_202507",
-       "url": "https://archive.org/details/the-vampire-doll-1970_202507",
-       "date": "1970-01-01",
-       "plot": "A young man who visits his girlfriend's remote countryside home suddenly goes missing, leaving his sister in search for him.",
-       "page": "https://archive.org/details/the-vampire-doll-1970_202507",
-       "id": "the-vampire-doll-1970_202507",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The House That Would Not Die 1970",
        "logo": "https://archive.org/services/img/the-house-that-would-not-die-1970",
        "url": "https://archive.org/details/the-house-that-would-not-die-1970",
@@ -4047,6 +4036,17 @@
        "plot": "A woman and her niece, heirs to a large family manor soon discover their new home is a breeding ground for the supernatural.",
        "page": "https://archive.org/details/the-house-that-would-not-die-1970",
        "id": "the-house-that-would-not-die-1970",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "吸血鬼の人形 The Vampire Doll 1970",
+       "logo": "https://archive.org/services/img/the-vampire-doll-1970_202507",
+       "url": "https://archive.org/details/the-vampire-doll-1970_202507",
+       "date": "1970-01-01",
+       "plot": "A young man who visits his girlfriend's remote countryside home suddenly goes missing, leaving his sister in search for him.",
+       "page": "https://archive.org/details/the-vampire-doll-1970_202507",
+       "id": "the-vampire-doll-1970_202507",
        "duration": null,
        "resolve": "archive"
       }
@@ -4243,17 +4243,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Kuroneko (1968)",
-       "logo": "https://archive.org/services/img/kuroneko-1968_202510",
-       "url": "https://archive.org/details/kuroneko-1968_202510",
-       "date": "1968-01-01",
-       "plot": "Kuroneko is a 1968 Japanese historical drama horror film directed by Kaneto Shindō, and an adaptation of a supernatural folktale. Set during a civil war in feudal Japan, the film's plot concerns the vengeful spirits, or onryō, of a woman and her daughter-in-law, who died at the hands of a band of samurai. It stars Kichiemon Nakamura, Nobuko Otowa, and Kiwako Taichi. Kuroneko was shot in black-and-white and in TohoScope format, and distributed by Toho.",
-       "page": "https://archive.org/details/kuroneko-1968_202510",
-       "id": "kuroneko-1968_202510",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Genocide",
        "logo": "https://archive.org/services/img/genocide_202102",
        "url": "https://archive.org/details/genocide_202102",
@@ -4261,6 +4250,17 @@
        "plot": "The insects are taking over in this nasty piece of disaster horror directed by Kazui Nihonmatsu. A group of military personnel transporting a hydrogen bomb are left to figure out how and why swarms of killer bugs took down their plane; the answer is more deliriously nihilistic—and convoluted—than you could imagine. Also known as War of the Insects, Genocide enacts a cracked doomsday scenario like no other.",
        "page": "https://archive.org/details/genocide_202102",
        "id": "genocide_202102",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Kuroneko (1968)",
+       "logo": "https://archive.org/services/img/kuroneko-1968_202510",
+       "url": "https://archive.org/details/kuroneko-1968_202510",
+       "date": "1968-01-01",
+       "plot": "Kuroneko is a 1968 Japanese historical drama horror film directed by Kaneto Shindō, and an adaptation of a supernatural folktale. Set during a civil war in feudal Japan, the film's plot concerns the vengeful spirits, or onryō, of a woman and her daughter-in-law, who died at the hands of a band of samurai. It stars Kichiemon Nakamura, Nobuko Otowa, and Kiwako Taichi. Kuroneko was shot in black-and-white and in TohoScope format, and distributed by Toho.",
+       "page": "https://archive.org/details/kuroneko-1968_202510",
+       "id": "kuroneko-1968_202510",
        "duration": null,
        "resolve": "archive"
       },
@@ -4694,17 +4694,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dr Terror's House Of Horrors 1965",
-       "logo": "https://archive.org/services/img/dr-terrors-house-of-horrors-1965",
-       "url": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
-       "date": "1965-01-01",
-       "plot": "Aboard a British train, mysterious fortune teller Dr. Schreck uses tarot cards to read the futures of five fellow passengers.",
-       "page": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
-       "id": "dr-terrors-house-of-horrors-1965",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Collector (1965)",
        "logo": "https://archive.org/services/img/the.-collector.-1965",
        "url": "https://archive.org/details/the.-collector.-1965",
@@ -4712,6 +4701,17 @@
        "plot": "The Collector is a 1965 psychological horror film directed by William Wyler, adapted by Stanley Mann and John Kohn from the 1963 novel by John Fowles. It stars Terence Stamp as a young man who abducts a beautiful art student, played by Samantha Eggar, holding her captive in the basement of his rural farmhouse. The film premiered at the 1965 Cannes Film Festival, where both Stamp and Eggar won the awards for Best Actor and Best Actress, respectively.",
        "page": "https://archive.org/details/the.-collector.-1965",
        "id": "the.-collector.-1965",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dr Terror's House Of Horrors 1965",
+       "logo": "https://archive.org/services/img/dr-terrors-house-of-horrors-1965",
+       "url": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
+       "date": "1965-01-01",
+       "plot": "Aboard a British train, mysterious fortune teller Dr. Schreck uses tarot cards to read the futures of five fellow passengers.",
+       "page": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
+       "id": "dr-terrors-house-of-horrors-1965",
        "duration": null,
        "resolve": "archive"
       },
@@ -5057,17 +5057,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Maniac",
-       "logo": "https://archive.org/services/img/maniac_202107",
-       "url": "https://archive.org/details/maniac_202107",
-       "date": "1963-01-01",
-       "plot": "An American painter has an affair with a bar owner in a French village and agrees to help her murderer husband escape from a prison for the criminally insane.",
-       "page": "https://archive.org/details/maniac_202107",
-       "id": "maniac_202107",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Girl Who Knew Too Much (1963)",
        "logo": "https://archive.org/services/img/the.-girl.-who.-knew.-too.-much.-1963",
        "url": "https://archive.org/details/the.-girl.-who.-knew.-too.-much.-1963",
@@ -5075,6 +5064,17 @@
        "plot": "The Girl Who Knew Too Much is a 1963 Italian giallo film directed by Mario Bava, featuring a young American woman named Nora who witnesses a murder in Rome but struggles to convince others of what she saw. Nora witnesses a murder while in Rome, but the police do not believe her due to the lack of a body. As she investigates, she becomes embroiled in a series of murders linked to an \"Alphabet Killer,\" who targets victims in alphabetical order. The film explores themes of illusion versus reality, as Nora's credibility is questioned.",
        "page": "https://archive.org/details/the.-girl.-who.-knew.-too.-much.-1963",
        "id": "the.-girl.-who.-knew.-too.-much.-1963",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Maniac",
+       "logo": "https://archive.org/services/img/maniac_202107",
+       "url": "https://archive.org/details/maniac_202107",
+       "date": "1963-01-01",
+       "plot": "An American painter has an affair with a bar owner in a French village and agrees to help her murderer husband escape from a prison for the criminally insane.",
+       "page": "https://archive.org/details/maniac_202107",
+       "id": "maniac_202107",
        "duration": null,
        "resolve": "archive"
       },
@@ -5651,6 +5651,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Mill Of The Stone Women 1960",
+       "logo": "https://archive.org/services/img/mill-of-the-stone-women-1960_202406",
+       "url": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
+       "date": "1960-01-01",
+       "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
+       "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
+       "id": "mill-of-the-stone-women-1960_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Atom Age Vampire (1960)",
        "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
        "url": "https://archive.org/details/atom.-age.-vampire.-1960",
@@ -5724,17 +5735,6 @@
        "plot": "A troupe of beautiful young dancers find themselves stranded in a sinister, spooky old castle, not knowing that it is home to a group of vampires.",
        "page": "https://archive.org/details/the-vampire-and-the-ballerina-1960-full-movie-english-dub-1080p-hd-blu-ray",
        "id": "the-vampire-and-the-ballerina-1960-full-movie-english-dub-1080p-hd-blu-ray",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Mill Of The Stone Women 1960",
-       "logo": "https://archive.org/services/img/mill-of-the-stone-women-1960_202406",
-       "url": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
-       "date": "1960-01-01",
-       "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
-       "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
-       "id": "mill-of-the-stone-women-1960_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -6074,17 +6074,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Fiend Without a Face",
-       "logo": "https://archive.org/services/img/FriendWithoutAFace104",
-       "url": "https://archive.org/details/FriendWithoutAFace104",
-       "date": "1958-01-01",
-       "plot": "Title: Fiend Without a Face Summary: Invisible atomic monsters attack a U.S. Armed Forces base and the local residents. Directed by: Arthur Crabtree Actors: Marshall Thompson, Terry Kilburn, Kynaston Reeves Production Company: Producers Associates Release Date: December 1958 (UK) Aspect Ratio: 1.66 : 1 A Scientist, experimenting with telekinetic powers enhanced by a nearby nuclear power plant succeeds in creating a new form of life. This new creature grows in intelligence until it finally escapes his laboratory. Once outside the lab, and closer to its nuclear power source it multiplies. The cr",
-       "page": "https://archive.org/details/FriendWithoutAFace104",
-       "id": "FriendWithoutAFace104",
-       "duration": "1:13:47",
-       "resolve": "archive"
-      },
-      {
        "name": "Monster On Campus",
        "logo": "https://archive.org/services/img/monster-on-campus",
        "url": "https://archive.org/details/monster-on-campus",
@@ -6093,6 +6082,17 @@
        "page": "https://archive.org/details/monster-on-campus",
        "id": "monster-on-campus",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Fiend Without a Face",
+       "logo": "https://archive.org/services/img/FriendWithoutAFace104",
+       "url": "https://archive.org/details/FriendWithoutAFace104",
+       "date": "1958-01-01",
+       "plot": "Title: Fiend Without a Face Summary: Invisible atomic monsters attack a U.S. Armed Forces base and the local residents. Directed by: Arthur Crabtree Actors: Marshall Thompson, Terry Kilburn, Kynaston Reeves Production Company: Producers Associates Release Date: December 1958 (UK) Aspect Ratio: 1.66 : 1 A Scientist, experimenting with telekinetic powers enhanced by a nearby nuclear power plant succeeds in creating a new form of life. This new creature grows in intelligence until it finally escapes his laboratory. Once outside the lab, and closer to its nuclear power source it multiplies. The cr",
+       "page": "https://archive.org/details/FriendWithoutAFace104",
+       "id": "FriendWithoutAFace104",
+       "duration": "1:13:47",
        "resolve": "archive"
       },
       {
@@ -6437,17 +6437,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Mesa Of Lost Women",
-       "logo": "https://archive.org/services/img/MesaOfLostWomenMPEG2",
-       "url": "https://archive.org/details/MesaOfLostWomenMPEG2",
-       "date": "1953-01-01",
-       "plot": "Two people are found wandering across the Muerto Desert telling a tale of a mad scientist conducting horrible experiments involving humans and spiders. You can find out more about this film on its IMDB page A DivX copy of this movie can be found on the Archive here",
-       "page": "https://archive.org/details/MesaOfLostWomenMPEG2",
-       "id": "MesaOfLostWomenMPEG2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Phantom from Space (1953)",
        "logo": "https://archive.org/services/img/phantom.-from.-space.-1953",
        "url": "https://archive.org/details/phantom.-from.-space.-1953",
@@ -6455,6 +6444,17 @@
        "plot": "Phantom from Space (1953) is a science fiction film that revolves around a mysterious alien entity. The story begins when a UFO crashes near a remote location in the Californian desert. The police investigate the crash site and discover an unconscious alien, who, upon waking, escapes, becoming invisible and camouflaged to blend in with its surroundings. As the alien wanders through the area, it creates havoc by attempting to communicate with humans but is unable to convey its peaceful intentions. Local authorities, scientists, and a group of characters, including a newspaper reporter and a pol",
        "page": "https://archive.org/details/phantom.-from.-space.-1953",
        "id": "phantom.-from.-space.-1953",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Mesa Of Lost Women",
+       "logo": "https://archive.org/services/img/MesaOfLostWomenMPEG2",
+       "url": "https://archive.org/details/MesaOfLostWomenMPEG2",
+       "date": "1953-01-01",
+       "plot": "Two people are found wandering across the Muerto Desert telling a tale of a mad scientist conducting horrible experiments involving humans and spiders. You can find out more about this film on its IMDB page A DivX copy of this movie can be found on the Archive here",
+       "page": "https://archive.org/details/MesaOfLostWomenMPEG2",
+       "id": "MesaOfLostWomenMPEG2",
        "duration": null,
        "resolve": "archive"
       },
@@ -9932,17 +9932,6 @@
        "resolve": "archive"
       },
       {
-       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - RING OF TERROR & TRAUMA",
-       "logo": "https://archive.org/services/img/RINGTERRORTRAUMAMAIN",
-       "url": "https://archive.org/details/RINGTERRORTRAUMAMAIN",
-       "date": null,
-       "plot": "A COMPLETE DVD. Custom menu with poster art and audio. SIMPLE BURN INSTRUCTIONS: Download the zipped folder, open it, extract the VIDEO_TS FOLDER, and burn. This disc contains the movie RING OF TERROR & TRAUMA, along with preview and intermission reels, laid out to play like an old drive-in show.",
-       "page": "https://archive.org/details/RINGTERRORTRAUMAMAIN",
-       "id": "RINGTERRORTRAUMAMAIN",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - JESSE JAMES MEETS FRANKENSTEIN'S DAUGHTER & BILLY THE VID VS DRACULA",
        "logo": "https://archive.org/services/img/jjfrankbtkdrac",
        "url": "https://archive.org/details/jjfrankbtkdrac",
@@ -9950,6 +9939,17 @@
        "plot": "A COMPLETE DVD.Custom menu with poster art and sound. SIMPLE BURN INSTRUCTIONS: Download the zipped folder, open it, and extract the VIDEO_TS folder, and burn, that's the easiest way, But I've also uploaded the files outside .zip so they can be seen here on the site. This disc contains the movies JESSE JAMES MEETS FRANKENSTEIN'S DAUGHTER & BILLY THE KID VS DRACULA with John Carridine. These flicks actually did play together back in the day.",
        "page": "https://archive.org/details/jjfrankbtkdrac",
        "id": "jjfrankbtkdrac",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - RING OF TERROR & TRAUMA",
+       "logo": "https://archive.org/services/img/RINGTERRORTRAUMAMAIN",
+       "url": "https://archive.org/details/RINGTERRORTRAUMAMAIN",
+       "date": null,
+       "plot": "A COMPLETE DVD. Custom menu with poster art and audio. SIMPLE BURN INSTRUCTIONS: Download the zipped folder, open it, extract the VIDEO_TS FOLDER, and burn. This disc contains the movie RING OF TERROR & TRAUMA, along with preview and intermission reels, laid out to play like an old drive-in show.",
+       "page": "https://archive.org/details/RINGTERRORTRAUMAMAIN",
+       "id": "RINGTERRORTRAUMAMAIN",
        "duration": null,
        "resolve": "archive"
       },
@@ -9987,17 +9987,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 45: \"Slice and Dice\" Double Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
-       "date": null,
-       "plot": "Hello and welcome back to a cold and snowy Shocker Internet Drive In. We realize that most drive in are closed this time of year, but we are happy to present two psycho slashers to get your blood flowing and hearts pumping. First up, after a wonderful \"vulture\" cartoon and some bloody good coming attractions, we bring you \"Savage Weekend\"- a nifty little piece concerning a crazed killer taking care of business in a mask (sound familiar?) Second, after a brief intermission \"as nature intended\", we close out the evening with a tale about a poor misunderstood boy with a hook for a hand who happen",
-       "page": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
-       "id": "ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
-       "duration": "3:42:11",
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL",
        "logo": "https://archive.org/services/img/nighttidehorrorhotel_201904",
        "url": "https://archive.org/details/nighttidehorrorhotel_201904",
@@ -10006,6 +9995,17 @@
        "page": "https://archive.org/details/nighttidehorrorhotel_201904",
        "id": "nighttidehorrorhotel_201904",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 45: \"Slice and Dice\" Double Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
+       "date": null,
+       "plot": "Hello and welcome back to a cold and snowy Shocker Internet Drive In. We realize that most drive in are closed this time of year, but we are happy to present two psycho slashers to get your blood flowing and hearts pumping. First up, after a wonderful \"vulture\" cartoon and some bloody good coming attractions, we bring you \"Savage Weekend\"- a nifty little piece concerning a crazed killer taking care of business in a mask (sound familiar?) Second, after a brief intermission \"as nature intended\", we close out the evening with a tale about a poor misunderstood boy with a hook for a hand who happen",
+       "page": "https://archive.org/details/ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
+       "id": "ShockerInternetDriveIn-Week45sliceAndDiceDoubleFeature",
+       "duration": "3:42:11",
        "resolve": "archive"
       },
       {
@@ -10174,17 +10174,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Killer Shrews ( 1959) SCI FI HORROR",
-       "logo": "https://archive.org/services/img/thekillershrews1959scifihorror",
-       "url": "https://archive.org/details/thekillershrews1959scifihorror",
-       "date": null,
-       "plot": "On an isolated island, a well-meaning scientist has been working on a serum to reduce world hunger by shrinking humans to half their size. Unfortunately, his experiments have the opposite effect spawning mutant giant shrews, which have escaped, growing larger and more hungry day-by-day!",
-       "page": "https://archive.org/details/thekillershrews1959scifihorror",
-       "id": "thekillershrews1959scifihorror",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Horror_Express",
        "logo": "https://archive.org/services/img/horror_express_201508",
        "url": "https://archive.org/details/horror_express_201508",
@@ -10196,13 +10185,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Night Of The Devils 1972",
-       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
-       "url": "https://archive.org/details/night-of-the-devils-1972",
+       "name": "The Killer Shrews ( 1959) SCI FI HORROR",
+       "logo": "https://archive.org/services/img/thekillershrews1959scifihorror",
+       "url": "https://archive.org/details/thekillershrews1959scifihorror",
        "date": null,
-       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
-       "page": "https://archive.org/details/night-of-the-devils-1972",
-       "id": "night-of-the-devils-1972",
+       "plot": "On an isolated island, a well-meaning scientist has been working on a serum to reduce world hunger by shrinking humans to half their size. Unfortunately, his experiments have the opposite effect spawning mutant giant shrews, which have escaped, growing larger and more hungry day-by-day!",
+       "page": "https://archive.org/details/thekillershrews1959scifihorror",
+       "id": "thekillershrews1959scifihorror",
        "duration": null,
        "resolve": "archive"
       },
@@ -10214,6 +10203,17 @@
        "plot": "After a mysterious trunk arrives at a prestigious girls boarding school, its staff and students are targeted by a shadowy killer.",
        "page": "https://archive.org/details/naked-you-die-1968",
        "id": "naked-you-die-1968",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Night Of The Devils 1972",
+       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
+       "url": "https://archive.org/details/night-of-the-devils-1972",
+       "date": null,
+       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
+       "page": "https://archive.org/details/night-of-the-devils-1972",
+       "id": "night-of-the-devils-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -10284,17 +10284,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
-       "logo": "https://archive.org/services/img/Week99",
-       "url": "https://archive.org/details/Week99",
-       "date": null,
-       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
-       "page": "https://archive.org/details/Week99",
-       "id": "Week99",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Patrick (1978)",
        "logo": "https://archive.org/services/img/patrick-1978",
        "url": "https://archive.org/details/patrick-1978",
@@ -10302,6 +10291,17 @@
        "plot": "A man in a coma has a way of killing using telekinesis and manipulates the life of others",
        "page": "https://archive.org/details/patrick-1978",
        "id": "patrick-1978",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
+       "logo": "https://archive.org/services/img/Week99",
+       "url": "https://archive.org/details/Week99",
+       "date": null,
+       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
+       "page": "https://archive.org/details/Week99",
+       "id": "Week99",
        "duration": null,
        "resolve": "archive"
       },
@@ -10482,17 +10482,6 @@
        "resolve": "archive"
       },
       {
-       "name": "I Eat Your Skin horror movie",
-       "logo": "https://archive.org/services/img/i-eat-your-skin",
-       "url": "https://archive.org/details/i-eat-your-skin",
-       "date": null,
-       "plot": "A writer (William Joyce) meets a girl (Heather Hewitt) whose mad-doctor father turns Caribbean islanders into zombies.",
-       "page": "https://archive.org/details/i-eat-your-skin",
-       "id": "i-eat-your-skin",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "MILL OF THE STONE WOMEN",
        "logo": "https://archive.org/services/img/mill-of-the-stone-women",
        "url": "https://archive.org/details/mill-of-the-stone-women",
@@ -10500,6 +10489,17 @@
        "plot": "In 19th century Holland, a professor of fine arts and an unlicensed surgeon run a secret lab where the professor's ill daughter receives blood-transfusions from kidnapped female victims who posthumously become macabre art.",
        "page": "https://archive.org/details/mill-of-the-stone-women",
        "id": "mill-of-the-stone-women",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "I Eat Your Skin horror movie",
+       "logo": "https://archive.org/services/img/i-eat-your-skin",
+       "url": "https://archive.org/details/i-eat-your-skin",
+       "date": null,
+       "plot": "A writer (William Joyce) meets a girl (Heather Hewitt) whose mad-doctor father turns Caribbean islanders into zombies.",
+       "page": "https://archive.org/details/i-eat-your-skin",
+       "id": "i-eat-your-skin",
        "duration": null,
        "resolve": "archive"
       },
