@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-10 09:24",
+ "updated": "2026-12-11 03:14",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-09 14:05",
+   "updated": "2026-12-10 16:16",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,17 +16,17 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-09 14:05",
+   "updated": "2026-12-10 16:16",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
   {
    "name": "כאן 11 - המהדורה המרכזית",
    "file": "vod/kan11_news.json",
-   "episodes": 2299,
+   "episodes": 2300,
    "seasons": 1,
-   "updated": "2026-12-10 09:17",
-   "newest": "2026-12-09",
+   "updated": "2026-12-11 03:07",
+   "newest": "2026-12-10",
    "oldest": "2017-11-28"
   },
   {
@@ -1220,10 +1220,10 @@
   {
    "name": "כאן 11 - חדשות הלילה",
    "file": "vod/kan_11602.json",
-   "episodes": 2072,
+   "episodes": 2074,
    "seasons": 1,
-   "updated": "2026-12-09 17:24",
-   "newest": "2026-12-08",
+   "updated": "2026-12-11 03:04",
+   "newest": "2026-12-10",
    "oldest": "2017-12-10"
   },
   {
@@ -1265,10 +1265,10 @@
   {
    "name": "כאן 11 - דוקותיים",
    "file": "vod/kan_11685.json",
-   "episodes": 37,
+   "episodes": 38,
    "seasons": 2,
-   "updated": "2026-12-02 07:19",
-   "newest": "2026-12-01",
+   "updated": "2026-12-11 02:59",
+   "newest": "2026-12-10",
    "oldest": "2023-04-22"
   },
   {
@@ -1571,10 +1571,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1751,
+   "episodes": 1752,
    "seasons": 3,
-   "updated": "2026-12-09 17:27",
-   "newest": "2026-12-09",
+   "updated": "2026-12-11 03:08",
+   "newest": "2026-12-10",
    "oldest": "2019-02-17"
   },
   {
@@ -2291,10 +2291,10 @@
   {
    "name": "כאן 11 - משדרי חדשות",
    "file": "vod/kan_670610.json",
-   "episodes": 634,
+   "episodes": 636,
    "seasons": 1,
-   "updated": "2026-11-10 22:04",
-   "newest": "2026-11-10",
+   "updated": "2026-12-11 03:08",
+   "newest": "2026-12-10",
    "oldest": "2024-01-06"
   },
   {
@@ -4424,9 +4424,9 @@
   {
    "name": "Tucci in Italy | National Geographic",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
-   "episodes": 3,
+   "episodes": 4,
    "seasons": 1,
-   "updated": "2026-12-09 13:47",
+   "updated": "2026-12-10 16:02",
    "newest": "2026-05-03",
    "oldest": "2026-02-12"
   },
@@ -4435,7 +4435,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-09 14:05",
+   "updated": "2026-12-10 16:16",
    "newest": null,
    "oldest": null
   },
