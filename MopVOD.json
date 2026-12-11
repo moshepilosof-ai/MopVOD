@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-11 03:14",
+ "updated": "2026-12-11 20:22",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-10 16:16",
+   "updated": "2026-12-11 17:41",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-10 16:16",
+   "updated": "2026-12-11 17:41",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -1519,8 +1519,8 @@
    "file": "vod/kan_12373.json",
    "episodes": 51,
    "seasons": 1,
-   "updated": "2026-12-04 18:23",
-   "newest": "2026-12-04",
+   "updated": "2026-12-11 20:05",
+   "newest": "2026-12-11",
    "oldest": "2025-06-15"
   },
   {
@@ -1616,10 +1616,10 @@
   {
    "name": "כאן 11 - סוכן תרבות",
    "file": "vod/kan_12645.json",
-   "episodes": 136,
+   "episodes": 137,
    "seasons": 3,
-   "updated": "2026-12-04 18:35",
-   "newest": "2026-12-04",
+   "updated": "2026-12-11 20:18",
+   "newest": "2026-12-11",
    "oldest": "2024-01-19"
   },
   {
@@ -1742,10 +1742,10 @@
   {
    "name": "כאן 11 - ערב עם שי שטרן",
    "file": "vod/kan_13011.json",
-   "episodes": 185,
+   "episodes": 186,
    "seasons": 7,
-   "updated": "2026-11-28 00:00",
-   "newest": "2026-11-13",
+   "updated": "2026-12-11 20:18",
+   "newest": "2026-11-27",
    "oldest": "2023-04-23"
   },
   {
@@ -3704,10 +3704,10 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 170,
+   "episodes": 171,
    "seasons": 1,
-   "updated": "2026-12-09 17:19",
-   "newest": "2026-12-09",
+   "updated": "2026-12-11 20:07",
+   "newest": "2026-12-11",
    "oldest": "2024-11-09"
   },
   {
@@ -4145,10 +4145,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 761,
+   "episodes": 763,
    "seasons": 2,
-   "updated": "2026-12-10 09:19",
-   "newest": "2026-12-09",
+   "updated": "2026-12-11 20:18",
+   "newest": "2026-12-11",
    "oldest": "2024-09-18"
   },
   {
@@ -4426,7 +4426,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 4,
    "seasons": 1,
-   "updated": "2026-12-10 16:02",
+   "updated": "2026-12-11 17:13",
    "newest": "2026-05-03",
    "oldest": "2026-02-12"
   },
@@ -4435,7 +4435,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-10 16:16",
+   "updated": "2026-12-11 17:41",
    "newest": null,
    "oldest": null
   },

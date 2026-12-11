@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-12645/",
    "series_id": "12645",
-   "updated": "2026-12-04 18:35",
+   "updated": "2026-12-11 20:18",
    "sub_categories": [
     {
      "name": "עונה 4",
      "channels": [
+      {
+       "name": "סוכן תרבות | 11.12.26",
+       "logo": "https://www.kan.org.il/media/ilrlufmf/לאתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2269606/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-11",
+       "plot": "מגזין תרבות אישי עם קובי מידן. השבוע:\"רוקי\" חוגג 50 עם סרט סופר כיפי, המופע שעושה כבוד לאהובה עוזרי, הספר שחוזר לפינגווין, פרידה מהצלם האגדי מיכה בר-עם, והקוסם חזי דין מספר על הפדיחה הכי גדולה שלו.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-12645/s4/1123868/",
+       "id": "1123868",
+       "season": 4
+      },
       {
        "name": "סוכן תרבות | 04.12.26",
        "logo": "https://www.kan.org.il/media/enlbgcxl/תמונה-אתר.jpg",
