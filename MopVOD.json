@@ -1,6 +1,6 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-11 20:22",
+ "updated": "2026-12-12 11:04",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
@@ -1256,10 +1256,10 @@
   {
    "name": "כאן 11 - חדשות שישי",
    "file": "vod/kan_11668.json",
-   "episodes": 492,
+   "episodes": 493,
    "seasons": 1,
-   "updated": "2026-12-05 02:49",
-   "newest": "2026-12-04",
+   "updated": "2026-12-12 10:55",
+   "newest": "2026-12-11",
    "oldest": "2017-10-13"
   },
   {
@@ -4145,9 +4145,9 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 763,
+   "episodes": 764,
    "seasons": 2,
-   "updated": "2026-12-11 20:18",
+   "updated": "2026-12-12 11:00",
    "newest": "2026-12-11",
    "oldest": "2024-09-18"
   },
