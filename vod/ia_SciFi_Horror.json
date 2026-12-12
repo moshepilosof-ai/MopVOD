@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-11 17:41",
+   "updated": "2026-12-12 16:28",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -4837,17 +4837,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Gorgon (1964)",
-       "logo": "https://archive.org/services/img/the.-gorgon.-1964",
-       "url": "https://archive.org/details/the.-gorgon.-1964",
-       "date": "1964-01-01",
-       "plot": "The Gorgon is a renowned British horror film directed by Terence Fisher and released on October 18, 1964 . It features notable performances from Peter Cushing , Christopher Lee , and Barbara Shelley , and is part of the iconic Hammer Film Productions. Set in a small village in Germany in 1910 , the narrative revolves around a series of mysterious murders, with victims turned to stone. Central to the story is Megeara , a Gorgon, whose gaze can petrify those who look upon her. The local doctor, Dr. Namaroff (played by Cushing), is embroiled in the murders, prompting Paul Heitz (Richard Pasco) to",
-       "page": "https://archive.org/details/the.-gorgon.-1964",
-       "id": "the.-gorgon.-1964",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Last Man on Earth (1964)",
        "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
        "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
@@ -4859,13 +4848,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Nightmare",
-       "logo": "https://archive.org/services/img/nightmare_202107",
-       "url": "https://archive.org/details/nightmare_202107",
+       "name": "The Gorgon (1964)",
+       "logo": "https://archive.org/services/img/the.-gorgon.-1964",
+       "url": "https://archive.org/details/the.-gorgon.-1964",
        "date": "1964-01-01",
-       "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
-       "page": "https://archive.org/details/nightmare_202107",
-       "id": "nightmare_202107",
+       "plot": "The Gorgon is a renowned British horror film directed by Terence Fisher and released on October 18, 1964 . It features notable performances from Peter Cushing , Christopher Lee , and Barbara Shelley , and is part of the iconic Hammer Film Productions. Set in a small village in Germany in 1910 , the narrative revolves around a series of mysterious murders, with victims turned to stone. Central to the story is Megeara , a Gorgon, whose gaze can petrify those who look upon her. The local doctor, Dr. Namaroff (played by Cushing), is embroiled in the murders, prompting Paul Heitz (Richard Pasco) to",
+       "page": "https://archive.org/details/the.-gorgon.-1964",
+       "id": "the.-gorgon.-1964",
        "duration": null,
        "resolve": "archive"
       },
@@ -4877,6 +4866,17 @@
        "plot": "The Masque of the Red Death is a 1964 horror film directed by Roger Corman and starring Vincent Price. It follows Prince Prospero, a Satanist, isolates himself and his courtiers in a castle to escape a deadly plague known as the Red Death. As they indulge in a lavish masquerade ball, a mysterious figure representing the plague infiltrates their festivities, leading to a horrifying revelation and the eventual demise of the guests.",
        "page": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
        "id": "the.-masque.of.the.-red.-death.-1964",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Nightmare",
+       "logo": "https://archive.org/services/img/nightmare_202107",
+       "url": "https://archive.org/details/nightmare_202107",
+       "date": "1964-01-01",
+       "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
+       "page": "https://archive.org/details/nightmare_202107",
+       "id": "nightmare_202107",
        "duration": null,
        "resolve": "archive"
       },
@@ -5464,17 +5464,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Devils Messenger (1961)",
-       "logo": "https://archive.org/services/img/the.devils.messenger",
-       "url": "https://archive.org/details/the.devils.messenger",
-       "date": "1961-01-01",
-       "plot": "The Devil's Messenger is a 1961 anthology horror film directed by Herbert L. Strock. It combines three episodes from the 1959 Swedish television series 13 Demon Street, which was never aired in the USA. The film features new scenes with notable actor Lon Chaney Jr., who plays the role of Satan. The film features a series of stories, including: A 50,000-year-old woman found frozen in ice. A man's death foretold through dreams. Satan's plan to destroy Earth with atomic weapons.",
-       "page": "https://archive.org/details/the.devils.messenger",
-       "id": "the.devils.messenger",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Shadow Of The Cat 1961",
        "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
        "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
@@ -5482,6 +5471,17 @@
        "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
        "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
        "id": "the-shadow-of-the-cat-1961",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Devils Messenger (1961)",
+       "logo": "https://archive.org/services/img/the.devils.messenger",
+       "url": "https://archive.org/details/the.devils.messenger",
+       "date": "1961-01-01",
+       "plot": "The Devil's Messenger is a 1961 anthology horror film directed by Herbert L. Strock. It combines three episodes from the 1959 Swedish television series 13 Demon Street, which was never aired in the USA. The film features new scenes with notable actor Lon Chaney Jr., who plays the role of Satan. The film features a series of stories, including: A 50,000-year-old woman found frozen in ice. A man's death foretold through dreams. Satan's plan to destroy Earth with atomic weapons.",
+       "page": "https://archive.org/details/the.devils.messenger",
+       "id": "the.devils.messenger",
        "duration": null,
        "resolve": "archive"
       },
@@ -5662,17 +5662,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Mill Of The Stone Women 1960",
-       "logo": "https://archive.org/services/img/mill-of-the-stone-women-1960_202406",
-       "url": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
-       "date": "1960-01-01",
-       "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
-       "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
-       "id": "mill-of-the-stone-women-1960_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Black Sunday 1960",
        "logo": "https://archive.org/services/img/black-sunday-1960_202405",
        "url": "https://archive.org/details/black-sunday-1960_202405",
@@ -5680,6 +5669,17 @@
        "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
        "page": "https://archive.org/details/black-sunday-1960_202405",
        "id": "black-sunday-1960_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Mill Of The Stone Women 1960",
+       "logo": "https://archive.org/services/img/mill-of-the-stone-women-1960_202406",
+       "url": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
+       "date": "1960-01-01",
+       "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
+       "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
+       "id": "mill-of-the-stone-women-1960_202406",
        "duration": null,
        "resolve": "archive"
       },
