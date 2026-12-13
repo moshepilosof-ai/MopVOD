@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-12 16:28",
+   "updated": "2026-12-13 15:25",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3072,17 +3072,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Crypt of the Living Dead",
-       "logo": "https://archive.org/services/img/CryptOfTheLivingDead",
-       "url": "https://archive.org/details/CryptOfTheLivingDead",
-       "date": "1973-01-01",
-       "plot": "Title: Crypt of the Living Dead Summary: Two archaeologists on a scientific dig come across a vampire burial ground and discover that the creatures are about to awaken and attack a nearby village. Directed by: Julio Salvador, Ray Danton Actors: Production Company: Coast Industries Inc. Release Date: September 1973 (USA) Aspect Ratio: 1.85 : 1 Two archaeologists on a scientific dig come across a vampire burial ground and discover that the creatures are about to awaken and attack a nearby village.",
-       "page": "https://archive.org/details/CryptOfTheLivingDead",
-       "id": "CryptOfTheLivingDead",
-       "duration": "1:25:19",
-       "resolve": "archive"
-      },
-      {
        "name": "The Satanic Rites Of Dracula 1973",
        "logo": "https://archive.org/services/img/the-satanic-rites-of-dracula-1973",
        "url": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
@@ -3091,6 +3080,17 @@
        "page": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
        "id": "the-satanic-rites-of-dracula-1973",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Crypt of the Living Dead",
+       "logo": "https://archive.org/services/img/CryptOfTheLivingDead",
+       "url": "https://archive.org/details/CryptOfTheLivingDead",
+       "date": "1973-01-01",
+       "plot": "Title: Crypt of the Living Dead Summary: Two archaeologists on a scientific dig come across a vampire burial ground and discover that the creatures are about to awaken and attack a nearby village. Directed by: Julio Salvador, Ray Danton Actors: Production Company: Coast Industries Inc. Release Date: September 1973 (USA) Aspect Ratio: 1.85 : 1 Two archaeologists on a scientific dig come across a vampire burial ground and discover that the creatures are about to awaken and attack a nearby village.",
+       "page": "https://archive.org/details/CryptOfTheLivingDead",
+       "id": "CryptOfTheLivingDead",
+       "duration": "1:25:19",
        "resolve": "archive"
       },
       {
@@ -3435,17 +3435,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Asylum 1972",
-       "logo": "https://archive.org/services/img/asylum-1972_202405",
-       "url": "https://archive.org/details/asylum-1972_202405",
-       "date": "1972-01-01",
-       "plot": "A young psychiatrist interviews four patients inside a mental institution, each telling a tale of horror and madness about how they got to be within the walls of the asylum.",
-       "page": "https://archive.org/details/asylum-1972_202405",
-       "id": "asylum-1972_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Case Of The Bloody Iris 1972",
        "logo": "https://archive.org/services/img/the-case-of-the-bloody-iris-1972",
        "url": "https://archive.org/details/the-case-of-the-bloody-iris-1972",
@@ -3453,6 +3442,17 @@
        "plot": "After leaving the clutches of a sex cult behind her, a beautiful model is pursued by a serial killer in her new apartment building.",
        "page": "https://archive.org/details/the-case-of-the-bloody-iris-1972",
        "id": "the-case-of-the-bloody-iris-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Asylum 1972",
+       "logo": "https://archive.org/services/img/asylum-1972_202405",
+       "url": "https://archive.org/details/asylum-1972_202405",
+       "date": "1972-01-01",
+       "plot": "A young psychiatrist interviews four patients inside a mental institution, each telling a tale of horror and madness about how they got to be within the walls of the asylum.",
+       "page": "https://archive.org/details/asylum-1972_202405",
+       "id": "asylum-1972_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -5640,17 +5640,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Atom Age Vampire (1960)",
-       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
-       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "date": "1960-01-01",
-       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
-       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "id": "atom.-age.-vampire.-1960",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Two Faces Of Dr. Jeykll",
        "logo": "https://archive.org/services/img/the-two-faces-of-dr.-jeykll",
        "url": "https://archive.org/details/the-two-faces-of-dr.-jeykll",
@@ -5662,13 +5651,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "name": "Atom Age Vampire (1960)",
+       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
+       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
        "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
+       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
+       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "id": "atom.-age.-vampire.-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -5680,6 +5669,17 @@
        "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
        "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
        "id": "mill-of-the-stone-women-1960_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -7190,17 +7190,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Mummy's Hand (1940)",
-       "logo": "https://archive.org/services/img/the.-mummys.-hand.-1940",
-       "url": "https://archive.org/details/the.-mummys.-hand.-1940",
-       "date": "1940-01-01",
-       "plot": "The Mummy's Hand is a 1940 American horror film directed by Christy Cabanne and produced by Ben Pivar. It follows archaeologists Steve Banning and Babe Jenson as they search for the tomb of Princess Ananka in Egypt. They awaken the mummy Kharis, who is controlled by the High Priest Andoheb, leading to a series of deadly encounters as they uncover ancient secrets and face the mummy's wrath.",
-       "page": "https://archive.org/details/the.-mummys.-hand.-1940",
-       "id": "the.-mummys.-hand.-1940",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Before I Hang (1940)",
        "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
        "url": "https://archive.org/details/before.-i.-hang.-1940",
@@ -7208,6 +7197,17 @@
        "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
        "page": "https://archive.org/details/before.-i.-hang.-1940",
        "id": "before.-i.-hang.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Mummy's Hand (1940)",
+       "logo": "https://archive.org/services/img/the.-mummys.-hand.-1940",
+       "url": "https://archive.org/details/the.-mummys.-hand.-1940",
+       "date": "1940-01-01",
+       "plot": "The Mummy's Hand is a 1940 American horror film directed by Christy Cabanne and produced by Ben Pivar. It follows archaeologists Steve Banning and Babe Jenson as they search for the tomb of Princess Ananka in Egypt. They awaken the mummy Kharis, who is controlled by the High Priest Andoheb, leading to a series of deadly encounters as they uncover ancient secrets and face the mummy's wrath.",
+       "page": "https://archive.org/details/the.-mummys.-hand.-1940",
+       "id": "the.-mummys.-hand.-1940",
        "duration": null,
        "resolve": "archive"
       }
@@ -8392,17 +8392,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Amazing Transparent Man (1960)",
-       "logo": "https://archive.org/services/img/TheAmazingTransparentMan1960",
-       "url": "https://archive.org/details/TheAmazingTransparentMan1960",
-       "date": null,
-       "plot": "When expert safecracker, Joey Faust, escapes from prison he is aided by an ex-army Major. There is a price on the Major's help though. He needs Joey to steal some radium. Why? So he can build an invisible army. You can find out more about The Incredible Transparent Man at A Passion for Horror",
-       "page": "https://archive.org/details/TheAmazingTransparentMan1960",
-       "id": "TheAmazingTransparentMan1960",
-       "duration": "57:18",
-       "resolve": "archive"
-      },
-      {
        "name": "Curse of the Swamp Creature (1966)",
        "logo": "https://archive.org/services/img/CurseOfTheSwampCreature1966_742",
        "url": "https://archive.org/details/CurseOfTheSwampCreature1966_742",
@@ -8414,14 +8403,14 @@
        "resolve": "archive"
       },
       {
-       "name": "The Phantom Carriage",
-       "logo": "https://archive.org/services/img/ThePhantomCarriage",
-       "url": "https://archive.org/details/ThePhantomCarriage",
+       "name": "The Amazing Transparent Man (1960)",
+       "logo": "https://archive.org/services/img/TheAmazingTransparentMan1960",
+       "url": "https://archive.org/details/TheAmazingTransparentMan1960",
        "date": null,
-       "plot": "(From Wikipedia) The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. it was directed by and starred Victor SjÃ¶strÃ¶m, The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influence on Ingmar Bergman.",
-       "page": "https://archive.org/details/ThePhantomCarriage",
-       "id": "ThePhantomCarriage",
-       "duration": "1:46:29",
+       "plot": "When expert safecracker, Joey Faust, escapes from prison he is aided by an ex-army Major. There is a price on the Major's help though. He needs Joey to steal some radium. Why? So he can build an invisible army. You can find out more about The Incredible Transparent Man at A Passion for Horror",
+       "page": "https://archive.org/details/TheAmazingTransparentMan1960",
+       "id": "TheAmazingTransparentMan1960",
+       "duration": "57:18",
        "resolve": "archive"
       },
       {
@@ -8433,6 +8422,17 @@
        "page": "https://archive.org/details/HorrorHotel1960",
        "id": "HorrorHotel1960",
        "duration": "1:16:28",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Phantom Carriage",
+       "logo": "https://archive.org/services/img/ThePhantomCarriage",
+       "url": "https://archive.org/details/ThePhantomCarriage",
+       "date": null,
+       "plot": "(From Wikipedia) The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. it was directed by and starred Victor SjÃ¶strÃ¶m, The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influence on Ingmar Bergman.",
+       "page": "https://archive.org/details/ThePhantomCarriage",
+       "id": "ThePhantomCarriage",
+       "duration": "1:46:29",
        "resolve": "archive"
       },
       {
@@ -8535,17 +8535,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jesse James Meets Frankenstein's Daughter (1966)",
-       "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
-       "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
-       "date": null,
-       "plot": "Taken from the IMDB: Legendary outlaw of the Old West Jesse James, on the run from Marshal MacPhee, hides out in the castle of Baron Frankenstein's granddaughter Maria, who proceeds to transform Jesse's slow-witted pal Hank into a bald zombie, which she names Igor.",
-       "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
-       "id": "JesseJamesMeetsFrankensteinsDaughter1966",
-       "duration": "1:23:07",
-       "resolve": "archive"
-      },
-      {
        "name": "The Little Shop of Horrors (1960)",
        "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
        "url": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
@@ -8554,6 +8543,17 @@
        "page": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
        "id": "TheLittleShopOfHorrors1960_765",
        "duration": "1:11:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "Jesse James Meets Frankenstein's Daughter (1966)",
+       "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
+       "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
+       "date": null,
+       "plot": "Taken from the IMDB: Legendary outlaw of the Old West Jesse James, on the run from Marshal MacPhee, hides out in the castle of Baron Frankenstein's granddaughter Maria, who proceeds to transform Jesse's slow-witted pal Hank into a bald zombie, which she names Igor.",
+       "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
+       "id": "JesseJamesMeetsFrankensteinsDaughter1966",
+       "duration": "1:23:07",
        "resolve": "archive"
       },
       {
@@ -8700,17 +8700,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Beast from Haunted Cave",
-       "logo": "https://archive.org/services/img/BeastFromHauntedCave",
-       "url": "https://archive.org/details/BeastFromHauntedCave",
-       "date": null,
-       "plot": "Beast from Haunted Cave is a 1959 horror/gangster/heist film directed by Monte Hellman and starring Michael Forest, Frank Wolff, Richard Sinatra, and Sheila Carroll. Filmed in South Dakota, it tells the story of bank robbers fleeing in the snow who run afoul of a beast that feeds on humans.",
-       "page": "https://archive.org/details/BeastFromHauntedCave",
-       "id": "BeastFromHauntedCave",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Invisible Ghost (1941)",
        "logo": "https://archive.org/services/img/InvisibleGhost1941",
        "url": "https://archive.org/details/InvisibleGhost1941",
@@ -8719,6 +8708,17 @@
        "page": "https://archive.org/details/InvisibleGhost1941",
        "id": "InvisibleGhost1941",
        "duration": "1:05:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "Beast from Haunted Cave",
+       "logo": "https://archive.org/services/img/BeastFromHauntedCave",
+       "url": "https://archive.org/details/BeastFromHauntedCave",
+       "date": null,
+       "plot": "Beast from Haunted Cave is a 1959 horror/gangster/heist film directed by Monte Hellman and starring Michael Forest, Frank Wolff, Richard Sinatra, and Sheila Carroll. Filmed in South Dakota, it tells the story of bank robbers fleeing in the snow who run afoul of a beast that feeds on humans.",
+       "page": "https://archive.org/details/BeastFromHauntedCave",
+       "id": "BeastFromHauntedCave",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8766,17 +8766,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Ghosts of Hanley House",
-       "logo": "https://archive.org/services/img/GhostsOfHanleyHouse",
-       "url": "https://archive.org/details/GhostsOfHanleyHouse",
-       "date": null,
-       "plot": "Low-budget Haunted House Horror Movie about 5 people who spend the night at old house where two people were murdererd. Its a little amateurish, but is fairly creepy and even a little scary.",
-       "page": "https://archive.org/details/GhostsOfHanleyHouse",
-       "id": "GhostsOfHanleyHouse",
-       "duration": "1:25:53",
-       "resolve": "archive"
-      },
-      {
        "name": "Atom Age Vampire (1960)",
        "logo": "https://archive.org/services/img/AtomAgeVampire1960",
        "url": "https://archive.org/details/AtomAgeVampire1960",
@@ -8785,6 +8774,17 @@
        "page": "https://archive.org/details/AtomAgeVampire1960",
        "id": "AtomAgeVampire1960",
        "duration": "1:26:13",
+       "resolve": "archive"
+      },
+      {
+       "name": "Ghosts of Hanley House",
+       "logo": "https://archive.org/services/img/GhostsOfHanleyHouse",
+       "url": "https://archive.org/details/GhostsOfHanleyHouse",
+       "date": null,
+       "plot": "Low-budget Haunted House Horror Movie about 5 people who spend the night at old house where two people were murdererd. Its a little amateurish, but is fairly creepy and even a little scary.",
+       "page": "https://archive.org/details/GhostsOfHanleyHouse",
+       "id": "GhostsOfHanleyHouse",
+       "duration": "1:25:53",
        "resolve": "archive"
       },
       {
@@ -8887,17 +8887,6 @@
        "resolve": "archive"
       },
       {
-       "name": "\"NIGHTMARE CASTLE\" uncut",
-       "logo": "https://archive.org/services/img/NIGHTMARECASTLEUNCUT",
-       "url": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
-       "date": null,
-       "plot": "This is a complete version of “Nightmare Castle,” (“Amanti d'Oltretomba”) running 1:44; other versions in the Archive are the US edit, at 1:19. According to imdb.com, “Cut scenes are mainly plot to increase the tempo, as well as some scenes with violence.” This print is considerably sharper, and with better contrast, than the others, as well. Although the opening and closing credits are in Italian, all dialogue is in dubbed English. I’ve included an Italian movie poster, which misspells the star’s surname as “Steel,” just as in the movie’s credits.",
-       "page": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
-       "id": "NIGHTMARECASTLEUNCUT",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "A Bucket of Blood (1959)",
        "logo": "https://archive.org/services/img/ABucketOfBlood1959_931",
        "url": "https://archive.org/details/ABucketOfBlood1959_931",
@@ -8949,6 +8938,17 @@
        "plot": "a bunch of people who don't know each other are invited to a party in a haunted house.",
        "page": "https://archive.org/details/HouseOnHauntedHill_201605",
        "id": "HouseOnHauntedHill_201605",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "\"NIGHTMARE CASTLE\" uncut",
+       "logo": "https://archive.org/services/img/NIGHTMARECASTLEUNCUT",
+       "url": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
+       "date": null,
+       "plot": "This is a complete version of “Nightmare Castle,” (“Amanti d'Oltretomba”) running 1:44; other versions in the Archive are the US edit, at 1:19. According to imdb.com, “Cut scenes are mainly plot to increase the tempo, as well as some scenes with violence.” This print is considerably sharper, and with better contrast, than the others, as well. Although the opening and closing credits are in Italian, all dialogue is in dubbed English. I’ve included an Italian movie poster, which misspells the star’s surname as “Steel,” just as in the movie’s credits.",
+       "page": "https://archive.org/details/NIGHTMARECASTLEUNCUT",
+       "id": "NIGHTMARECASTLEUNCUT",
        "duration": null,
        "resolve": "archive"
       },
@@ -9140,17 +9140,6 @@
        "resolve": "archive"
       },
       {
-       "name": "House On Haunted Hill 720p",
-       "logo": "https://archive.org/services/img/HouseOnHauntedHill720p",
-       "url": "https://archive.org/details/HouseOnHauntedHill720p",
-       "date": null,
-       "plot": "(1959) Eccentric millionaire Fredrick Loren and his 4th wife, Annabelle, have invited 5 people to the house on Haunted Hill for a \"haunted house\" party. Whoever will stay in the house for one night will earn ten thousand dollars each. - IMDB This version is 720p.",
-       "page": "https://archive.org/details/HouseOnHauntedHill720p",
-       "id": "HouseOnHauntedHill720p",
-       "duration": "1:14:50",
-       "resolve": "archive"
-      },
-      {
        "name": "The White Gorilla (1945)",
        "logo": "https://archive.org/services/img/TheWhiteGorilla1945",
        "url": "https://archive.org/details/TheWhiteGorilla1945",
@@ -9159,6 +9148,17 @@
        "page": "https://archive.org/details/TheWhiteGorilla1945",
        "id": "TheWhiteGorilla1945",
        "duration": "1:01:57",
+       "resolve": "archive"
+      },
+      {
+       "name": "House On Haunted Hill 720p",
+       "logo": "https://archive.org/services/img/HouseOnHauntedHill720p",
+       "url": "https://archive.org/details/HouseOnHauntedHill720p",
+       "date": null,
+       "plot": "(1959) Eccentric millionaire Fredrick Loren and his 4th wife, Annabelle, have invited 5 people to the house on Haunted Hill for a \"haunted house\" party. Whoever will stay in the house for one night will earn ten thousand dollars each. - IMDB This version is 720p.",
+       "page": "https://archive.org/details/HouseOnHauntedHill720p",
+       "id": "HouseOnHauntedHill720p",
+       "duration": "1:14:50",
        "resolve": "archive"
       },
       {
