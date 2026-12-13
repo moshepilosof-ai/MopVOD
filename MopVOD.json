@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-12 11:04",
+ "updated": "2026-12-13 06:25",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-11 17:41",
+   "updated": "2026-12-12 16:28",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-11 17:41",
+   "updated": "2026-12-12 16:28",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -545,10 +545,10 @@
   {
    "name": "כאן 11 - תכנית מוזיקה ואירוח עם שמעון פרנס",
    "file": "vod/kan_1080443.json",
-   "episodes": 38,
+   "episodes": 39,
    "seasons": 2,
-   "updated": "2026-10-28 13:41",
-   "newest": "2026-09-24",
+   "updated": "2026-12-13 06:23",
+   "newest": "2026-12-10",
    "oldest": "2026-07-23"
   },
   {
@@ -806,10 +806,10 @@
   {
    "name": "כאן 11 - שבע",
    "file": "vod/kan_11039.json",
-   "episodes": 900,
+   "episodes": 901,
    "seasons": 1,
-   "updated": "2026-12-05 22:49",
-   "newest": "2026-12-05",
+   "updated": "2026-12-13 06:22",
+   "newest": "2026-12-12",
    "oldest": "2023-03-05"
   },
   {
@@ -1121,10 +1121,10 @@
   {
    "name": "כאן 11 - שרון ואורי",
    "file": "vod/kan_11288.json",
-   "episodes": 570,
+   "episodes": 571,
    "seasons": 1,
-   "updated": "2026-12-05 22:50",
-   "newest": "2026-12-05",
+   "updated": "2026-12-13 06:23",
+   "newest": "2026-12-12",
    "oldest": "2017-10-13"
   },
   {
@@ -1166,9 +1166,9 @@
   {
    "name": "כאן 11 - פגישה עם רוני קובן",
    "file": "vod/kan_11486.json",
-   "episodes": 197,
+   "episodes": 198,
    "seasons": 12,
-   "updated": "2026-12-05 22:48",
+   "updated": "2026-12-13 06:22",
    "newest": "2026-11-26",
    "oldest": "2023-04-22"
   },
@@ -1292,10 +1292,10 @@
   {
    "name": "כאן 11 - חדשות השבת עם איילה חסון",
    "file": "vod/kan_11736.json",
-   "episodes": 455,
+   "episodes": 456,
    "seasons": 1,
-   "updated": "2026-12-05 22:42",
-   "newest": "2026-12-05",
+   "updated": "2026-12-13 06:16",
+   "newest": "2026-12-12",
    "oldest": "2017-02-17"
   },
   {
@@ -4145,10 +4145,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 764,
+   "episodes": 769,
    "seasons": 2,
-   "updated": "2026-12-12 11:00",
-   "newest": "2026-12-11",
+   "updated": "2026-12-13 06:21",
+   "newest": "2026-12-12",
    "oldest": "2024-09-18"
   },
   {
@@ -4181,9 +4181,9 @@
   {
    "name": "כאן 11 - הייתי שם",
    "file": "vod/kan_965856.json",
-   "episodes": 7,
+   "episodes": 8,
    "seasons": 3,
-   "updated": "2026-11-28 22:24",
+   "updated": "2026-12-13 06:13",
    "newest": "2026-11-22",
    "oldest": "2025-11-02"
   },
@@ -4426,7 +4426,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 4,
    "seasons": 1,
-   "updated": "2026-12-11 17:13",
+   "updated": "2026-12-12 16:08",
    "newest": "2026-05-03",
    "oldest": "2026-02-12"
   },
@@ -4435,7 +4435,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-11 17:41",
+   "updated": "2026-12-12 16:28",
    "newest": null,
    "oldest": null
   },

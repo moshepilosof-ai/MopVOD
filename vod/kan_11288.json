@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-11288/",
    "series_id": "11288",
-   "updated": "2026-12-05 22:50",
+   "updated": "2026-12-13 06:23",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "שרון ואורי | 12.12.26",
+       "logo": "https://www.kan.org.il/media/m1afsvkr/שרון-ואורי.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274443/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-12",
+       "plot": "מגזין אקטואליה. אורי לוי ושרון וכסלר עם עדכוני חדשות, ראיונות עומק, אנשי השעה, והרגעים האנושיים שמרכיבים את המציאות הישראלית",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-11288/1129231/",
+       "id": "1129231"
+      },
       {
        "name": "שרון ואורי | 05.12.26",
        "logo": "https://www.kan.org.il/media/2yodlkgl/שרון-ואורי.jpg",
