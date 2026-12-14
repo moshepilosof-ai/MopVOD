@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-13 15:25",
+   "updated": "2026-12-14 16:40",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3072,17 +3072,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Satanic Rites Of Dracula 1973",
-       "logo": "https://archive.org/services/img/the-satanic-rites-of-dracula-1973",
-       "url": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
-       "date": "1973-01-01",
-       "plot": "When vampire researcher Professor Van Helsing is asked to investigates a series of murders on behalf of Scotland Yard, only to discover a plot by a satanic cult to commit global genocide.",
-       "page": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
-       "id": "the-satanic-rites-of-dracula-1973",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Crypt of the Living Dead",
        "logo": "https://archive.org/services/img/CryptOfTheLivingDead",
        "url": "https://archive.org/details/CryptOfTheLivingDead",
@@ -3091,6 +3080,17 @@
        "page": "https://archive.org/details/CryptOfTheLivingDead",
        "id": "CryptOfTheLivingDead",
        "duration": "1:25:19",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Satanic Rites Of Dracula 1973",
+       "logo": "https://archive.org/services/img/the-satanic-rites-of-dracula-1973",
+       "url": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
+       "date": "1973-01-01",
+       "plot": "When vampire researcher Professor Van Helsing is asked to investigates a series of murders on behalf of Scotland Yard, only to discover a plot by a satanic cult to commit global genocide.",
+       "page": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
+       "id": "the-satanic-rites-of-dracula-1973",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -4837,17 +4837,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Last Man on Earth (1964)",
-       "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
-       "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
-       "date": "1964-01-01",
-       "plot": "The Last Man on Earth is a 1964 post-apocalyptic science fiction horror film based on the 1954 novel I Am Legend by Richard Matheson. It follows Dr. Robert Morgan as the sole survivor of a plague that has turned humanity into vampiric creatures. He spends his days hunting these undead beings while grappling with loneliness and the memories of his deceased wife and daughter, ultimately facing a tragic confrontation with a group of infected survivors.",
-       "page": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
-       "id": "the-last-man-on-earth-1964_20251031",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Gorgon (1964)",
        "logo": "https://archive.org/services/img/the.-gorgon.-1964",
        "url": "https://archive.org/details/the.-gorgon.-1964",
@@ -4859,13 +4848,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Masque of the Red Death (1964)",
-       "logo": "https://archive.org/services/img/the.-masque.of.the.-red.-death.-1964",
-       "url": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
+       "name": "The Last Man on Earth (1964)",
+       "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
+       "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
        "date": "1964-01-01",
-       "plot": "The Masque of the Red Death is a 1964 horror film directed by Roger Corman and starring Vincent Price. It follows Prince Prospero, a Satanist, isolates himself and his courtiers in a castle to escape a deadly plague known as the Red Death. As they indulge in a lavish masquerade ball, a mysterious figure representing the plague infiltrates their festivities, leading to a horrifying revelation and the eventual demise of the guests.",
-       "page": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
-       "id": "the.-masque.of.the.-red.-death.-1964",
+       "plot": "The Last Man on Earth is a 1964 post-apocalyptic science fiction horror film based on the 1954 novel I Am Legend by Richard Matheson. It follows Dr. Robert Morgan as the sole survivor of a plague that has turned humanity into vampiric creatures. He spends his days hunting these undead beings while grappling with loneliness and the memories of his deceased wife and daughter, ultimately facing a tragic confrontation with a group of infected survivors.",
+       "page": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
+       "id": "the-last-man-on-earth-1964_20251031",
        "duration": null,
        "resolve": "archive"
       },
@@ -4877,6 +4866,17 @@
        "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
        "page": "https://archive.org/details/nightmare_202107",
        "id": "nightmare_202107",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Masque of the Red Death (1964)",
+       "logo": "https://archive.org/services/img/the.-masque.of.the.-red.-death.-1964",
+       "url": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
+       "date": "1964-01-01",
+       "plot": "The Masque of the Red Death is a 1964 horror film directed by Roger Corman and starring Vincent Price. It follows Prince Prospero, a Satanist, isolates himself and his courtiers in a castle to escape a deadly plague known as the Red Death. As they indulge in a lavish masquerade ball, a mysterious figure representing the plague infiltrates their festivities, leading to a horrifying revelation and the eventual demise of the guests.",
+       "page": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
+       "id": "the.-masque.of.the.-red.-death.-1964",
        "duration": null,
        "resolve": "archive"
       },
@@ -5464,17 +5464,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Shadow Of The Cat 1961",
-       "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
-       "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
-       "date": "1961-01-01",
-       "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
-       "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
-       "id": "the-shadow-of-the-cat-1961",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Devils Messenger (1961)",
        "logo": "https://archive.org/services/img/the.devils.messenger",
        "url": "https://archive.org/details/the.devils.messenger",
@@ -5482,6 +5471,17 @@
        "plot": "The Devil's Messenger is a 1961 anthology horror film directed by Herbert L. Strock. It combines three episodes from the 1959 Swedish television series 13 Demon Street, which was never aired in the USA. The film features new scenes with notable actor Lon Chaney Jr., who plays the role of Satan. The film features a series of stories, including: A 50,000-year-old woman found frozen in ice. A man's death foretold through dreams. Satan's plan to destroy Earth with atomic weapons.",
        "page": "https://archive.org/details/the.devils.messenger",
        "id": "the.devils.messenger",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Shadow Of The Cat 1961",
+       "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
+       "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
+       "date": "1961-01-01",
+       "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
+       "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
+       "id": "the-shadow-of-the-cat-1961",
        "duration": null,
        "resolve": "archive"
       },
@@ -7157,17 +7157,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dr. Cyclops",
-       "logo": "https://archive.org/services/img/dr.-cyclops",
-       "url": "https://archive.org/details/dr.-cyclops",
-       "date": "1940-01-01",
-       "plot": "A mad scientist working in the South American jungle miniaturizes his colleagues when he feels his megalomania is threatened.",
-       "page": "https://archive.org/details/dr.-cyclops",
-       "id": "dr.-cyclops",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Man with Nine Lives (1940)",
        "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
        "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
@@ -7175,6 +7164,17 @@
        "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
        "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
        "id": "the.-man.-with.-nine.-lives.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dr. Cyclops",
+       "logo": "https://archive.org/services/img/dr.-cyclops",
+       "url": "https://archive.org/details/dr.-cyclops",
+       "date": "1940-01-01",
+       "plot": "A mad scientist working in the South American jungle miniaturizes his colleagues when he feels his megalomania is threatened.",
+       "page": "https://archive.org/details/dr.-cyclops",
+       "id": "dr.-cyclops",
        "duration": null,
        "resolve": "archive"
       },
@@ -7190,17 +7190,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Before I Hang (1940)",
-       "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
-       "url": "https://archive.org/details/before.-i.-hang.-1940",
-       "date": "1940-01-01",
-       "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
-       "page": "https://archive.org/details/before.-i.-hang.-1940",
-       "id": "before.-i.-hang.-1940",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Mummy's Hand (1940)",
        "logo": "https://archive.org/services/img/the.-mummys.-hand.-1940",
        "url": "https://archive.org/details/the.-mummys.-hand.-1940",
@@ -7208,6 +7197,17 @@
        "plot": "The Mummy's Hand is a 1940 American horror film directed by Christy Cabanne and produced by Ben Pivar. It follows archaeologists Steve Banning and Babe Jenson as they search for the tomb of Princess Ananka in Egypt. They awaken the mummy Kharis, who is controlled by the High Priest Andoheb, leading to a series of deadly encounters as they uncover ancient secrets and face the mummy's wrath.",
        "page": "https://archive.org/details/the.-mummys.-hand.-1940",
        "id": "the.-mummys.-hand.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Before I Hang (1940)",
+       "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
+       "url": "https://archive.org/details/before.-i.-hang.-1940",
+       "date": "1940-01-01",
+       "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
+       "page": "https://archive.org/details/before.-i.-hang.-1940",
+       "id": "before.-i.-hang.-1940",
        "duration": null,
        "resolve": "archive"
       }
@@ -8535,17 +8535,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Little Shop of Horrors (1960)",
-       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
-       "url": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
-       "date": null,
-       "plot": "The Little Shop of Horrors (1960)",
-       "page": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
-       "id": "TheLittleShopOfHorrors1960_765",
-       "duration": "1:11:29",
-       "resolve": "archive"
-      },
-      {
        "name": "Jesse James Meets Frankenstein's Daughter (1966)",
        "logo": "https://archive.org/services/img/JesseJamesMeetsFrankensteinsDaughter1966",
        "url": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
@@ -8554,6 +8543,17 @@
        "page": "https://archive.org/details/JesseJamesMeetsFrankensteinsDaughter1966",
        "id": "JesseJamesMeetsFrankensteinsDaughter1966",
        "duration": "1:23:07",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Little Shop of Horrors (1960)",
+       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
+       "url": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
+       "date": null,
+       "plot": "The Little Shop of Horrors (1960)",
+       "page": "https://archive.org/details/TheLittleShopOfHorrors1960_765",
+       "id": "TheLittleShopOfHorrors1960_765",
+       "duration": "1:11:29",
        "resolve": "archive"
       },
       {

@@ -10,11 +10,22 @@
    "resolve": "ytdlp",
    "logo": "",
    "program_url": "https://www.youtube.com/channel/UCig6uBmo-4yWSJtUBGoLMAw/videos",
-   "updated": "2026-11-04 08:31",
+   "updated": "2026-12-14 16:42",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "הזמר במסכה 2026 פרק 20 אירוע הגמר 1080p",
+       "logo": "https://i.ytimg.com/vi/Te2kmxhlcbA/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=Te2kmxhlcbA",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=Te2kmxhlcbA",
+       "id": "Te2kmxhlcbA",
+       "duration": "1:33:26",
+       "resolve": "ytdlp"
+      },
       {
        "name": "המירוץ למיליון 2026 עונה 2 פרק 12 איכות 1080p",
        "logo": "https://i.ytimg.com/vi/IVdjLqKGMKI/hqdefault.jpg",
