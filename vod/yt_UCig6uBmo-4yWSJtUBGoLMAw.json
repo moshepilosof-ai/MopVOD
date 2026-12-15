@@ -10,11 +10,22 @@
    "resolve": "ytdlp",
    "logo": "",
    "program_url": "https://www.youtube.com/channel/UCig6uBmo-4yWSJtUBGoLMAw/videos",
-   "updated": "2026-12-14 16:42",
+   "updated": "2026-12-15 21:11",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "כוכב הבא 2026 פרק 11 סוגרים את הדלתות 1080p",
+       "logo": "https://i.ytimg.com/vi/EDD6wi_1qm8/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=EDD6wi_1qm8",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=EDD6wi_1qm8",
+       "id": "EDD6wi_1qm8",
+       "duration": "1:00:55",
+       "resolve": "ytdlp"
+      },
       {
        "name": "הזמר במסכה 2026 פרק 20 אירוע הגמר 1080p",
        "logo": "https://i.ytimg.com/vi/Te2kmxhlcbA/hqdefault.jpg",
@@ -35,28 +46,6 @@
        "page": "https://www.youtube.com/watch?v=IVdjLqKGMKI",
        "id": "IVdjLqKGMKI",
        "duration": "1:17:17",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "המירוץ למיליון עונה 2 פרק 12",
-       "logo": "https://i.ytimg.com/vi/ZdEWGgvUP-A/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=ZdEWGgvUP-A",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=ZdEWGgvUP-A",
-       "id": "ZdEWGgvUP-A",
-       "duration": "11:29",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "כוכבים בריבוע עונה 1 פרק 6",
-       "logo": "https://i.ytimg.com/vi/fbmmmnrBS28/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=fbmmmnrBS28",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=fbmmmnrBS28",
-       "id": "fbmmmnrBS28",
-       "duration": "11:30",
        "resolve": "ytdlp"
       }
      ]

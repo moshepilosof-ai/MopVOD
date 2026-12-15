@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-14 16:40",
+   "updated": "2026-12-15 21:10",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -346,17 +346,6 @@
        "plot": "Two of a Kind (1998–99) MaryKate + Ashley Olsen The life of a widower and his twin daughters. And their babysitter. Created by Howard Adler, Robert L. Boyett, Robert Griffard, Thomas L. Miller, Michael Warren. With Mary-Kate Olsen, Ashley Olsen, Christopher Sieber, Sally Wheeler. and Orlando Brown, David Valcin, Jesse Lee, Martin Spanjers, Ernie Grunwald A show about a single father who has his hands full raising twins. Production companies Griffard/Adler Productions Dualstar Productions Miller-Boyett-Warren Productions Warner Bros. Television Distributor Warner Bros. Domestic Pay-TV, Cable & ",
        "page": "https://archive.org/details/two-of-a-kind-1998",
        "id": "two-of-a-kind-1998",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Gasoleros (1998) [1080p]",
-       "logo": "https://archive.org/services/img/gasoleros-1998-1080p",
-       "url": "https://archive.org/details/gasoleros-1998-1080p",
-       "date": "1998-01-05",
-       "plot": "Gasoleros (1998) [1080p]",
-       "page": "https://archive.org/details/gasoleros-1998-1080p",
-       "id": "gasoleros-1998-1080p",
        "duration": null,
        "resolve": "archive"
       },
@@ -4055,17 +4044,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Sherlock Holmes in The Case of the Split Ticket",
-       "logo": "https://archive.org/services/img/Sherlock_Holmes_TCOT_Split_Ticket",
-       "url": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
-       "date": "1954-01-01",
-       "plot": "Part of the 1954 TV series. An Irishman partners with two other persons to purchase a lottery ticket, but then is unable to collect his winnings.",
-       "page": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
-       "id": "Sherlock_Holmes_TCOT_Split_Ticket",
-       "duration": "26:37",
-       "resolve": "archive"
-      },
-      {
        "name": "Groucho Marx in ''You Bet Your Life'' (''Chair'') (Comedy/Game Show)",
        "logo": "https://archive.org/services/img/GrouchoChair",
        "url": "https://archive.org/details/GrouchoChair",
@@ -4118,6 +4096,17 @@
        "page": "https://archive.org/details/TheSpaceAdventuresOfFlashGordon_981",
        "id": "TheSpaceAdventuresOfFlashGordon_981",
        "duration": "26:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "Sherlock Holmes in The Case of the Split Ticket",
+       "logo": "https://archive.org/services/img/Sherlock_Holmes_TCOT_Split_Ticket",
+       "url": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
+       "date": "1954-01-01",
+       "plot": "Part of the 1954 TV series. An Irishman partners with two other persons to purchase a lottery ticket, but then is unable to collect his winnings.",
+       "page": "https://archive.org/details/Sherlock_Holmes_TCOT_Split_Ticket",
+       "id": "Sherlock_Holmes_TCOT_Split_Ticket",
+       "duration": "26:37",
        "resolve": "archive"
       },
       {
@@ -5429,13 +5418,13 @@
        "resolve": "archive"
       },
       {
-       "name": "Kolchak: The Night Stalker",
-       "logo": "https://archive.org/services/img/KolchakTheNightStalker",
-       "url": "https://archive.org/details/KolchakTheNightStalker",
+       "name": "The Bob Newhart Show",
+       "logo": "https://archive.org/services/img/TheBobNewhartShow",
+       "url": "https://archive.org/details/TheBobNewhartShow",
        "date": null,
-       "plot": "Kolchak: The Night Stalker is an American television series that aired on ABC during the 1974–1975 season. It featured a fictional Chicago newspaper reporter—Carl Kolchak, played by Darren McGavin—who investigated mysterious crimes with unlikely causes, particularly those that law enforcement authorities would not follow up. These often involved the supernatural or science fiction, including fantastic creatures. Wiki",
-       "page": "https://archive.org/details/KolchakTheNightStalker",
-       "id": "KolchakTheNightStalker",
+       "plot": "The show centers on Robert Hartley, Ph.D. (Newhart), a Chicago psychologist. It divides most of its action between the character's work and his home life, with Hartley's supportive, although occasionally sarcastic, wife Emily (Suzanne Pleshette), and their friendly but inept neighbor, airline navigator Howard Borden (Bill Daily). At the medical office where Hartley had his psychology practice are Jerry Robinson, D.D.S. (Peter Bonerz), an orthodontist who also has a practice on the floor, and their receptionist, Carol Kester (Marcia Wallace), as well as a number of other doctors who appear occa",
+       "page": "https://archive.org/details/TheBobNewhartShow",
+       "id": "TheBobNewhartShow",
        "duration": null,
        "resolve": "archive"
       },
@@ -5462,6 +5451,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Kolchak: The Night Stalker",
+       "logo": "https://archive.org/services/img/KolchakTheNightStalker",
+       "url": "https://archive.org/details/KolchakTheNightStalker",
+       "date": null,
+       "plot": "Kolchak: The Night Stalker is an American television series that aired on ABC during the 1974–1975 season. It featured a fictional Chicago newspaper reporter—Carl Kolchak, played by Darren McGavin—who investigated mysterious crimes with unlikely causes, particularly those that law enforcement authorities would not follow up. These often involved the supernatural or science fiction, including fantastic creatures. Wiki",
+       "page": "https://archive.org/details/KolchakTheNightStalker",
+       "id": "KolchakTheNightStalker",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bonanza - The Savage",
        "logo": "https://archive.org/services/img/Bonanza_-_The_Savage",
        "url": "https://archive.org/details/Bonanza_-_The_Savage",
@@ -5470,17 +5470,6 @@
        "page": "https://archive.org/details/Bonanza_-_The_Savage",
        "id": "Bonanza_-_The_Savage",
        "duration": "49:23",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Bob Newhart Show",
-       "logo": "https://archive.org/services/img/TheBobNewhartShow",
-       "url": "https://archive.org/details/TheBobNewhartShow",
-       "date": null,
-       "plot": "The show centers on Robert Hartley, Ph.D. (Newhart), a Chicago psychologist. It divides most of its action between the character's work and his home life, with Hartley's supportive, although occasionally sarcastic, wife Emily (Suzanne Pleshette), and their friendly but inept neighbor, airline navigator Howard Borden (Bill Daily). At the medical office where Hartley had his psychology practice are Jerry Robinson, D.D.S. (Peter Bonerz), an orthodontist who also has a practice on the floor, and their receptionist, Carol Kester (Marcia Wallace), as well as a number of other doctors who appear occa",
-       "page": "https://archive.org/details/TheBobNewhartShow",
-       "id": "TheBobNewhartShow",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -6045,17 +6034,6 @@
        "resolve": "archive"
       },
       {
-       "name": "LIS",
-       "logo": "https://archive.org/services/img/L_I_S",
-       "url": "https://archive.org/details/L_I_S",
-       "date": null,
-       "plot": "LIS",
-       "page": "https://archive.org/details/L_I_S",
-       "id": "L_I_S",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Lucy And The French Movie Star",
        "logo": "https://archive.org/services/img/TLS_Lucy_And_The_French_Movie_Star",
        "url": "https://archive.org/details/TLS_Lucy_And_The_French_Movie_Star",
@@ -6063,6 +6041,17 @@
        "plot": "The Lucy Show Lucy And The French Movie Star",
        "page": "https://archive.org/details/TLS_Lucy_And_The_French_Movie_Star",
        "id": "TLS_Lucy_And_The_French_Movie_Star",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "LIS",
+       "logo": "https://archive.org/services/img/L_I_S",
+       "url": "https://archive.org/details/L_I_S",
+       "date": null,
+       "plot": "LIS",
+       "page": "https://archive.org/details/L_I_S",
+       "id": "L_I_S",
        "duration": null,
        "resolve": "archive"
       },
@@ -6639,6 +6628,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Twilight Zone – Complete Season 4 (18 episodes) (restored, colorized) (1963, TV series)",
+       "logo": "https://archive.org/services/img/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "url": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "date": null,
+       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
+       "page": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "id": "the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Clampetts Meet Mrs Drysdale",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep04_The_Clampetts_Meet_Mrs_Drysdale",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep04_The_Clampetts_Meet_Mrs_Drysdale",
@@ -6746,17 +6746,6 @@
        "page": "https://archive.org/details/HowdyDoodyShrinkingMachine1958",
        "id": "HowdyDoodyShrinkingMachine1958",
        "duration": "29:53",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Twilight Zone – Complete Season 4 (18 episodes) (restored, colorized) (1963, TV series)",
-       "logo": "https://archive.org/services/img/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "url": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "date": null,
-       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
-       "page": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "id": "the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -7013,6 +7002,28 @@
        "resolve": "archive"
       },
       {
+       "name": "Buck Rogers season 2",
+       "logo": "https://archive.org/services/img/buck-rogers-s-2-episode-06-the-golden-man-3",
+       "url": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
+       "date": null,
+       "plot": "Season 2 of buck Rogers .",
+       "page": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
+       "id": "buck-rogers-s-2-episode-06-the-golden-man-3",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Twilight Zone 1985 S01",
+       "logo": "https://archive.org/services/img/twilight-zone-1985-1x-01-shatterday",
+       "url": "https://archive.org/details/twilight-zone-1985-1x-01-shatterday",
+       "date": null,
+       "plot": "The Twilight Zone 1985 S01",
+       "page": "https://archive.org/details/twilight-zone-1985-1x-01-shatterday",
+       "id": "twilight-zone-1985-1x-01-shatterday",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Jenna Jameson (at 21) Strips For Howard Stern, 1995 E! Show Uncut",
        "logo": "https://archive.org/services/img/jenna-jameson-at-21-strips-for-howard-stern-1995-e-show-uncut",
        "url": "https://archive.org/details/jenna-jameson-at-21-strips-for-howard-stern-1995-e-show-uncut",
@@ -7053,17 +7064,6 @@
        "plot": "The Complete Season 4 of Ironside",
        "page": "https://archive.org/details/ironsideS04",
        "id": "ironsideS04",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Twilight Zone 1985 S01",
-       "logo": "https://archive.org/services/img/twilight-zone-1985-1x-01-shatterday",
-       "url": "https://archive.org/details/twilight-zone-1985-1x-01-shatterday",
-       "date": null,
-       "plot": "The Twilight Zone 1985 S01",
-       "page": "https://archive.org/details/twilight-zone-1985-1x-01-shatterday",
-       "id": "twilight-zone-1985-1x-01-shatterday",
        "duration": null,
        "resolve": "archive"
       },
@@ -7229,17 +7229,6 @@
        "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
        "page": "https://archive.org/details/NewhartSeries",
        "id": "NewhartSeries",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Buck Rogers season 2",
-       "logo": "https://archive.org/services/img/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "url": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "date": null,
-       "plot": "Season 2 of buck Rogers .",
-       "page": "https://archive.org/details/buck-rogers-s-2-episode-06-the-golden-man-3",
-       "id": "buck-rogers-s-2-episode-06-the-golden-man-3",
        "duration": null,
        "resolve": "archive"
       },
@@ -7717,17 +7706,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Electric Company - 1971-1977 TV Series (Incomplete)",
-       "logo": "https://archive.org/services/img/the-classic-electric-company-episode-166",
-       "url": "https://archive.org/details/the-classic-electric-company-episode-166",
-       "date": null,
-       "plot": "The Electric Company belongs to Sesame Workshop. This is a (work-in-progress) playlist of every episode of the classic Electric Company available for viewing. If you have any episodes you'd like to contribute, let me know in the reviews below! By the way, here are some episodes we have a little information on but don't have the whole thing yet. Do you have these, by any chance? Show 130 Features J, AR, OI/OY. Highlights include Silhouette Blends for J and the Wild Guess game show featuring \"far\". Show 161 Features double consonants. Highlights include the Very Short Book of Dick and Jane and a",
-       "page": "https://archive.org/details/the-classic-electric-company-episode-166",
-       "id": "the-classic-electric-company-episode-166",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Pygmalion And Elly",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep10_Pygmalion_And_Elly",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep10_Pygmalion_And_Elly",
@@ -7882,17 +7860,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Tales From The Darkside S01 (1983-1985) [EN]",
-       "logo": "https://archive.org/services/img/tales-from-the-darkside-s01-en",
-       "url": "https://archive.org/details/tales-from-the-darkside-s01-en",
-       "date": null,
-       "plot": "Tales from the Darkside - S01E00 - Trick or Treat (Pilot) [EN] Tales from the Darkside - S01E01 - The New Man [EN] Tales from the Darkside - S01E02 - I'll Give You a Million [EN] Tales from the Darkside - S01E03 - Pain Killer [EN] Tales from the Darkside - S01E04 - The Odds [EN] Tales from the Darkside - S01E05 - Mookie and Pookie [EN] Tales from the Darkside - S01E06 - Slippage [EN] Tales from the Darkside - S01E07 - Inside the Closet [EN] Tales from the Darkside - S01E08 - The Word Processor of the Gods [EN] Tales from the Darkside - S01E09 - A Case of the Stubborns [EN] Tales from the Darks",
-       "page": "https://archive.org/details/tales-from-the-darkside-s01-en",
-       "id": "tales-from-the-darkside-s01-en",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Car Commericals 1966-1970",
        "logo": "https://archive.org/services/img/Car_Commericals_1966-1970",
        "url": "https://archive.org/details/Car_Commericals_1966-1970",
@@ -7926,6 +7893,28 @@
        "resolve": "archive"
       },
       {
+       "name": "DC True Love Edition - Digital Version (4K",
+       "logo": "https://archive.org/services/img/dctl_4K",
+       "url": "https://archive.org/details/dctl_4K",
+       "date": null,
+       "plot": "NOTE: These files will not play back properly on most browsers. To play these files without downloading, twirl down the MPEG-4 option on the side bar, find the episode you want, then right click and choose \"copy link\". Then, open up VLC Media Player , go to File > Open Network Stream, paste the link and hit play. Version 3.0. Classic 90's Television Series presented with original music that had been previously lost to time. This version is in 4K UHD.",
+       "page": "https://archive.org/details/dctl_4K",
+       "id": "dctl_4K",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Tales From The Darkside S01 (1983-1985) [EN]",
+       "logo": "https://archive.org/services/img/tales-from-the-darkside-s01-en",
+       "url": "https://archive.org/details/tales-from-the-darkside-s01-en",
+       "date": null,
+       "plot": "Tales from the Darkside - S01E00 - Trick or Treat (Pilot) [EN] Tales from the Darkside - S01E01 - The New Man [EN] Tales from the Darkside - S01E02 - I'll Give You a Million [EN] Tales from the Darkside - S01E03 - Pain Killer [EN] Tales from the Darkside - S01E04 - The Odds [EN] Tales from the Darkside - S01E05 - Mookie and Pookie [EN] Tales from the Darkside - S01E06 - Slippage [EN] Tales from the Darkside - S01E07 - Inside the Closet [EN] Tales from the Darkside - S01E08 - The Word Processor of the Gods [EN] Tales from the Darkside - S01E09 - A Case of the Stubborns [EN] Tales from the Darks",
+       "page": "https://archive.org/details/tales-from-the-darkside-s01-en",
+       "id": "tales-from-the-darkside-s01-en",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Gang Busters! (1954/55) created by Phillips H. Lord",
        "logo": "https://archive.org/services/img/GangBusters195455CreatedByPhillipsH.Lord",
        "url": "https://archive.org/details/GangBusters195455CreatedByPhillipsH.Lord",
@@ -7944,17 +7933,6 @@
        "plot": "The Lucy Show ep Mooney The Monkey",
        "page": "https://archive.org/details/TLS_Mooney_The_Monkey",
        "id": "TLS_Mooney_The_Monkey",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "DC True Love Edition - Digital Version (4K",
-       "logo": "https://archive.org/services/img/dctl_4K",
-       "url": "https://archive.org/details/dctl_4K",
-       "date": null,
-       "plot": "NOTE: These files will not play back properly on most browsers. To play these files without downloading, twirl down the MPEG-4 option on the side bar, find the episode you want, then right click and choose \"copy link\". Then, open up VLC Media Player , go to File > Open Network Stream, paste the link and hit play. Version 3.0. Classic 90's Television Series presented with original music that had been previously lost to time. This version is in 4K UHD.",
-       "page": "https://archive.org/details/dctl_4K",
-       "id": "dctl_4K",
        "duration": null,
        "resolve": "archive"
       },
@@ -8058,17 +8036,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Wagon Train - Alias Bill Hawks",
-       "logo": "https://archive.org/services/img/WagonTrain-AliasBillHawks_806",
-       "url": "https://archive.org/details/WagonTrain-AliasBillHawks_806",
-       "date": null,
-       "plot": "Wagon Train - Alias Bill Hawks Season 6, Episode 34 When Bill Hawks goes to visit a native American friend, he finds that his friend is missing and the unfriendly local townspeople are drilling for water on his land. Bill begins to suspect foul play. www.westernmania.com This video is the full uncut version of the episode. The other version of this episode found on the archive is missing the first 1:30 and is almost 5 minutes shorter.",
-       "page": "https://archive.org/details/WagonTrain-AliasBillHawks_806",
-       "id": "WagonTrain-AliasBillHawks_806",
-       "duration": "49:57",
-       "resolve": "archive"
-      },
-      {
        "name": "The Super Dave Osborne Show",
        "logo": "https://archive.org/services/img/the-super-dave-osborne-show",
        "url": "https://archive.org/details/the-super-dave-osborne-show",
@@ -8077,6 +8044,17 @@
        "page": "https://archive.org/details/the-super-dave-osborne-show",
        "id": "the-super-dave-osborne-show",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Wagon Train - Alias Bill Hawks",
+       "logo": "https://archive.org/services/img/WagonTrain-AliasBillHawks_806",
+       "url": "https://archive.org/details/WagonTrain-AliasBillHawks_806",
+       "date": null,
+       "plot": "Wagon Train - Alias Bill Hawks Season 6, Episode 34 When Bill Hawks goes to visit a native American friend, he finds that his friend is missing and the unfriendly local townspeople are drilling for water on his land. Bill begins to suspect foul play. www.westernmania.com This video is the full uncut version of the episode. The other version of this episode found on the archive is missing the first 1:30 and is almost 5 minutes shorter.",
+       "page": "https://archive.org/details/WagonTrain-AliasBillHawks_806",
+       "id": "WagonTrain-AliasBillHawks_806",
+       "duration": "49:57",
        "resolve": "archive"
       },
       {
@@ -8245,17 +8223,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Galactica 1980",
-       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "date": null,
-       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
-       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "S1E01-Life_Of_Riley-10_04_49-Tonsils",
        "logo": "https://archive.org/services/img/S1E01-Life_Of_Riley-10_04_49-Tonsils_824",
        "url": "https://archive.org/details/S1E01-Life_Of_Riley-10_04_49-Tonsils_824",
@@ -8274,6 +8241,17 @@
        "plot": "Beverly Hillbillies Ep 29 The Clampetts And The Dodgers",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep29_The_Clampetts_And_The_Dodgers",
        "id": "Beverly_Hillbillies_Ep29_The_Clampetts_And_The_Dodgers",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Galactica 1980",
+       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "date": null,
+       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
+       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
        "duration": null,
        "resolve": "archive"
       },
@@ -8641,17 +8619,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
-       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "date": null,
-       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
-       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Clampetts Entertain",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep31_The_Clampetts_Entertain",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep31_The_Clampetts_Entertain",
@@ -8692,6 +8659,17 @@
        "plot": "The Adventures Of Robin Hood ep Goodbye Little John",
        "page": "https://archive.org/details/The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
        "id": "The_Adventures_Of_Robin_Hood_ep_Goodbye_Little_John",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
+       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "date": null,
+       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
+       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -9334,6 +9312,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Electric Company - 1971-1977 TV Series (Incomplete)",
+       "logo": "https://archive.org/services/img/the-classic-electric-company-episode-166",
+       "url": "https://archive.org/details/the-classic-electric-company-episode-166",
+       "date": null,
+       "plot": "The Electric Company belongs to Sesame Workshop. This is a (work-in-progress) playlist of every episode of the classic Electric Company available for viewing. If you have any episodes you'd like to contribute, let me know in the reviews below! By the way, here are some episodes we have a little information on but don't have the whole thing yet. Do you have these, by any chance? Show 130 Features J, AR, OI/OY. Highlights include Silhouette Blends for J and the Wild Guess game show featuring \"far\". Show 161 Features double consonants. Highlights include the Very Short Book of Dick and Jane and a",
+       "page": "https://archive.org/details/the-classic-electric-company-episode-166",
+       "id": "the-classic-electric-company-episode-166",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Dragnet: The Big Fraud",
        "logo": "https://archive.org/services/img/DragnetTheBigFraud",
        "url": "https://archive.org/details/DragnetTheBigFraud",
@@ -9554,6 +9543,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Amahl and the Night Visitors (Dec. 24, 1951)",
+       "logo": "https://archive.org/services/img/AmahlNightVisitors12241951",
+       "url": "https://archive.org/details/AmahlNightVisitors12241951",
+       "date": null,
+       "plot": "Christmas Eve will be marked appropriately on television with all regular programs making some provision, and a number of special programs also planned. Among the special ones are two on WNBW. The first of these (9:30 p. m.) is Gian Carlo Menotti's opera, \"Amahl and the Night Visitors,\" an hour-long production written especially for this television performance. This is the story of a lame boy who meets the Three Wise Men on their way to Bethlehem. Menotti wrote both libretto and score and will also stage the work. WNBW's second special production (11 p. m.) is an hour-long reading of Christmas",
+       "page": "https://archive.org/details/AmahlNightVisitors12241951",
+       "id": "AmahlNightVisitors12241951",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
        "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
        "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
@@ -9594,17 +9594,6 @@
        "plot": "Beverly Hillbillies Ep 35 Elly Becomes A Secretary",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
        "id": "Beverly_Hillbillies_Ep35_Elly_Becomes_A_Secretary",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Amahl and the Night Visitors (Dec. 24, 1951)",
-       "logo": "https://archive.org/services/img/AmahlNightVisitors12241951",
-       "url": "https://archive.org/details/AmahlNightVisitors12241951",
-       "date": null,
-       "plot": "Christmas Eve will be marked appropriately on television with all regular programs making some provision, and a number of special programs also planned. Among the special ones are two on WNBW. The first of these (9:30 p. m.) is Gian Carlo Menotti's opera, \"Amahl and the Night Visitors,\" an hour-long production written especially for this television performance. This is the story of a lame boy who meets the Three Wise Men on their way to Bethlehem. Menotti wrote both libretto and score and will also stage the work. WNBW's second special production (11 p. m.) is an hour-long reading of Christmas",
-       "page": "https://archive.org/details/AmahlNightVisitors12241951",
-       "id": "AmahlNightVisitors12241951",
        "duration": null,
        "resolve": "archive"
       },
@@ -9939,6 +9928,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Room 222 (1969) - Complete Season 1",
+       "logo": "https://archive.org/services/img/Room-222-Season-1",
+       "url": "https://archive.org/details/Room-222-Season-1",
+       "date": null,
+       "plot": "All 26 episodes of the 1969 TV show Room 222. This show ran for 5 seasons in total, through 1974.",
+       "page": "https://archive.org/details/Room-222-Season-1",
+       "id": "Room-222-Season-1",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Man With a Camera - Black Light",
        "logo": "https://archive.org/services/img/ManWithACamera-BlackLight",
        "url": "https://archive.org/details/ManWithACamera-BlackLight",
@@ -9957,17 +9957,6 @@
        "plot": "Victory At Sea ep 04 Midway Is East",
        "page": "https://archive.org/details/VAS_04_Midway_Is_East",
        "id": "VAS_04_Midway_Is_East",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Room 222 (1969) - Complete Season 1",
-       "logo": "https://archive.org/services/img/Room-222-Season-1",
-       "url": "https://archive.org/details/Room-222-Season-1",
-       "date": null,
-       "plot": "All 26 episodes of the 1969 TV show Room 222. This show ran for 5 seasons in total, through 1974.",
-       "page": "https://archive.org/details/Room-222-Season-1",
-       "id": "Room-222-Season-1",
        "duration": null,
        "resolve": "archive"
       },
@@ -10012,17 +10001,6 @@
        "plot": "Groundbreaking British police drama series following the exploits of the Special Branch of the Metropolitan Police: an elite group of officers tasked with protecting London from spies, terrorists, and subversives.",
        "page": "https://archive.org/details/special-branch-1969-73",
        "id": "special-branch-1969-73",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "2 Stupid Dogs - Complete Season 1",
-       "logo": "https://archive.org/services/img/2-stupid-dogs-season-1",
-       "url": "https://archive.org/details/2-stupid-dogs-season-1",
-       "date": null,
-       "plot": "All 13 episodes of 2 Stupid Dogs from 1993. This is a show that aired in short segments on Cartoon Network/Boomerang and featured the voice of Brad Garrett. I'm still searching for a complete season 2. So far I'm missing about half of the episodes.",
-       "page": "https://archive.org/details/2-stupid-dogs-season-1",
-       "id": "2-stupid-dogs-season-1",
        "duration": null,
        "resolve": "archive"
       },
@@ -10100,6 +10078,17 @@
        "plot": "Love That Bob Ep 4x36 Bob's Forgotten Fiancee",
        "page": "https://archive.org/details/Love_That_Bob_Ep4x36_Bobs_Forgotten_Fiancee",
        "id": "Love_That_Bob_Ep4x36_Bobs_Forgotten_Fiancee",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "2 Stupid Dogs - Complete Season 1",
+       "logo": "https://archive.org/services/img/2-stupid-dogs-season-1",
+       "url": "https://archive.org/details/2-stupid-dogs-season-1",
+       "date": null,
+       "plot": "All 13 episodes of 2 Stupid Dogs from 1993. This is a show that aired in short segments on Cartoon Network/Boomerang and featured the voice of Brad Garrett. I'm still searching for a complete season 2. So far I'm missing about half of the episodes.",
+       "page": "https://archive.org/details/2-stupid-dogs-season-1",
+       "id": "2-stupid-dogs-season-1",
        "duration": null,
        "resolve": "archive"
       },
@@ -10247,6 +10236,17 @@
        "resolve": "archive"
       },
       {
+       "name": "'The Adventures of Ellery Queen' - Death Spins a Wheel (1951)",
+       "logo": "https://archive.org/services/img/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
+       "url": "https://archive.org/details/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
+       "date": null,
+       "plot": "Episode \"Death spins a wheel\" of DuMont's \"The Adventures of Ellery Queen\", originally broadcast \"live\" on 5/10/1951. Featuring Lee Bowman as 'Ellery Queen' and Florenz Ames as 'Inspector Richard Queen'.",
+       "page": "https://archive.org/details/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
+       "id": "theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
+       "duration": "25:03",
+       "resolve": "archive"
+      },
+      {
        "name": "Bat Masterson - Stampede At Tent City",
        "logo": "https://archive.org/services/img/Bat_Masterson_-_Stampede_At_Tent_City",
        "url": "https://archive.org/details/Bat_Masterson_-_Stampede_At_Tent_City",
@@ -10277,17 +10277,6 @@
        "page": "https://archive.org/details/Dragnet_-_4x04_The_Big_Pair",
        "id": "Dragnet_-_4x04_The_Big_Pair",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "'The Adventures of Ellery Queen' - Death Spins a Wheel (1951)",
-       "logo": "https://archive.org/services/img/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
-       "url": "https://archive.org/details/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
-       "date": null,
-       "plot": "Episode \"Death spins a wheel\" of DuMont's \"The Adventures of Ellery Queen\", originally broadcast \"live\" on 5/10/1951. Featuring Lee Bowman as 'Ellery Queen' and Florenz Ames as 'Inspector Richard Queen'.",
-       "page": "https://archive.org/details/theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
-       "id": "theAdventuresOfElleryQueen-DeathSpinsAWheel1951",
-       "duration": "25:03",
        "resolve": "archive"
       },
       {
@@ -11057,6 +11046,17 @@
        "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 17 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_17",
        "id": "The_Mickey_Rooney_Show_Misc_ep_17",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Big Crime",
+       "logo": "https://archive.org/services/img/Dragnet_TheBigCrime",
+       "url": "https://archive.org/details/Dragnet_TheBigCrime",
+       "date": null,
+       "plot": "Dragnet The Big Crime",
+       "page": "https://archive.org/details/Dragnet_TheBigCrime",
+       "id": "Dragnet_TheBigCrime",
        "duration": null,
        "resolve": "archive"
       }

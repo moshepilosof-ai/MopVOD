@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-14 16:40",
+   "updated": "2026-12-15 21:10",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3061,6 +3061,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Satanic Rites Of Dracula 1973",
+       "logo": "https://archive.org/services/img/the-satanic-rites-of-dracula-1973",
+       "url": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
+       "date": "1973-01-01",
+       "plot": "When vampire researcher Professor Van Helsing is asked to investigates a series of murders on behalf of Scotland Yard, only to discover a plot by a satanic cult to commit global genocide.",
+       "page": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
+       "id": "the-satanic-rites-of-dracula-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Flower With The Deadly Sting, The, Il Fiore Dai Petali D' Acciaio 1973 Gianni Garko, Carrol Baker, Pila Velazquez, Paola Senatore, Ivano Staccioli, Umberto Raho, Eleonora Morana, Alba Maiolini,",
        "logo": "https://archive.org/services/img/flower-with-the-deadly-sting-the-il-fiore-dai-petali-d-acciaio-1973-gianni-garko",
        "url": "https://archive.org/details/flower-with-the-deadly-sting-the-il-fiore-dai-petali-d-acciaio-1973-gianni-garko",
@@ -3080,17 +3091,6 @@
        "page": "https://archive.org/details/CryptOfTheLivingDead",
        "id": "CryptOfTheLivingDead",
        "duration": "1:25:19",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Satanic Rites Of Dracula 1973",
-       "logo": "https://archive.org/services/img/the-satanic-rites-of-dracula-1973",
-       "url": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
-       "date": "1973-01-01",
-       "plot": "When vampire researcher Professor Van Helsing is asked to investigates a series of murders on behalf of Scotland Yard, only to discover a plot by a satanic cult to commit global genocide.",
-       "page": "https://archive.org/details/the-satanic-rites-of-dracula-1973",
-       "id": "the-satanic-rites-of-dracula-1973",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -5651,6 +5651,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Atom Age Vampire (1960)",
        "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
        "url": "https://archive.org/details/atom.-age.-vampire.-1960",
@@ -5669,17 +5680,6 @@
        "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
        "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
        "id": "mill-of-the-stone-women-1960_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
-       "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -6019,17 +6019,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Revenge of Frankenstein",
-       "logo": "https://archive.org/services/img/the-revenge-of-frankenstein",
-       "url": "https://archive.org/details/the-revenge-of-frankenstein",
-       "date": "1958-01-01",
-       "plot": "Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the effectiveness of the process and the secret of his identity soon begin to unravel.",
-       "page": "https://archive.org/details/the-revenge-of-frankenstein",
-       "id": "the-revenge-of-frankenstein",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Blob (1958)",
        "logo": "https://archive.org/services/img/the.-blob.-1958",
        "url": "https://archive.org/details/the.-blob.-1958",
@@ -6037,6 +6026,17 @@
        "plot": "The Blob is a 1958 American science fiction horror film directed by Irvin S. Yeaworth Jr. In thhe film, a gelatinous alien life form crashes to Earth in a meteorite and begins to consume everything in its path. Teenagers Steve and Jane discover the creature and try to warn their town, but no one believes them until it's almost too late, leading to a desperate attempt to stop the Blob using cold temperatures.",
        "page": "https://archive.org/details/the.-blob.-1958",
        "id": "the.-blob.-1958",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Revenge of Frankenstein",
+       "logo": "https://archive.org/services/img/the-revenge-of-frankenstein",
+       "url": "https://archive.org/details/the-revenge-of-frankenstein",
+       "date": "1958-01-01",
+       "plot": "Having escaped execution and assumed an alias, Baron Frankenstein transplants his deformed underling's brain into a perfect body, but the effectiveness of the process and the secret of his identity soon begin to unravel.",
+       "page": "https://archive.org/details/the-revenge-of-frankenstein",
+       "id": "the-revenge-of-frankenstein",
        "duration": null,
        "resolve": "archive"
       },
@@ -7157,17 +7157,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Man with Nine Lives (1940)",
-       "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
-       "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
-       "date": "1940-01-01",
-       "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
-       "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
-       "id": "the.-man.-with.-nine.-lives.-1940",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dr. Cyclops",
        "logo": "https://archive.org/services/img/dr.-cyclops",
        "url": "https://archive.org/details/dr.-cyclops",
@@ -7175,6 +7164,17 @@
        "plot": "A mad scientist working in the South American jungle miniaturizes his colleagues when he feels his megalomania is threatened.",
        "page": "https://archive.org/details/dr.-cyclops",
        "id": "dr.-cyclops",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Man with Nine Lives (1940)",
+       "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
+       "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
+       "date": "1940-01-01",
+       "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
+       "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
+       "id": "the.-man.-with.-nine.-lives.-1940",
        "duration": null,
        "resolve": "archive"
       },
