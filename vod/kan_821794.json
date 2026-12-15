@@ -6,7 +6,7 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-821794/",
    "series_id": "821794",
-   "updated": "2026-12-10 09:15",
+   "updated": "2026-12-15 15:17",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -46,6 +46,24 @@
        "plot": "הסיפורים הכי מעניינים בחדשות, הדיווחים והראיונות עם האנשים הכי רלוונטיים שנמצאים על סדר היום.",
        "page": "https://www.kan.org.il/content/kan/kan-actual/p-821794/1079322/",
        "id": "1079322"
+      },
+      {
+       "name": "כאן בשש | 14.12.2026",
+       "logo": "https://www.kan.org.il/media/je0hvlnx/כאן-בשש.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274901/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-14",
+       "plot": "מהדורת סיכום חדשות היום עם עדכונים שוטפים, כותרות וניתוחי עומק של האירועים האקטואליים המרכזיים בארץ ובעולם.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-821794/1130174/",
+       "id": "1130174"
+      },
+      {
+       "name": "כאן בשש | 13.12.26",
+       "logo": "https://www.kan.org.il/media/fxxbo42q/כאן-בשש-131226.png",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274606/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-13",
+       "plot": "מהדורת סיכום חדשות היום עם עדכונים שוטפים, כותרות וניתוחי עומק של האירועים האקטואליים המרכזיים בארץ ובעולם.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-821794/1129619/",
+       "id": "1129619"
       },
       {
        "name": "כאן בשש | 09.12.26",

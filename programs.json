@@ -1292,6 +1292,12 @@
       "section": "archive1/vod"
     },
     {
+      "id": "kan_1117749",
+      "title": "כאן 11 - דרעי",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-1117749/",
+      "section": "kan/kan-11"
+    },
+    {
       "id": "kan_849284",
       "title": "כאן 11 - האחו הקטן",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-849284/",
@@ -1475,12 +1481,6 @@
       "id": "kan_771860",
       "title": "כאן 11 - הייתי מתה",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-771860/",
-      "section": "kan/kan-11"
-    },
-    {
-      "id": "kan_965856",
-      "title": "כאן 11 - הייתי שם",
-      "url": "https://www.kan.org.il/content/kan/kan-11/p-965856/",
       "section": "kan/kan-11"
     },
     {
@@ -1688,12 +1688,6 @@
       "section": "kan/kan-11"
     },
     {
-      "id": "kan_967108",
-      "title": "כאן 11 - ואנונו",
-      "url": "https://www.kan.org.il/content/kan/kan-11/p-967108/",
-      "section": "kan/kan-11"
-    },
-    {
       "id": "kan_1029184",
       "title": "כאן 11 - ועוזריהם",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-1029184/",
@@ -1788,12 +1782,6 @@
       "title": "כאן 11 - חם לי קר לי",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-1083239/",
       "section": "kan/kan-11"
-    },
-    {
-      "id": "kan_1119307",
-      "title": "כאן 11 - חנוכה - סיפורים קטנים על אנשים גדולים",
-      "url": "https://www.kan.org.il/content/archive1/projects/p-1119307/",
-      "section": "archive1/projects"
     },
     {
       "id": "kan_13914",
@@ -2024,12 +2012,6 @@
       "section": "dig/digital"
     },
     {
-      "id": "kan_826642",
-      "title": "כאן 11 - לקט ניסים לכבוד החנוכה",
-      "url": "https://www.kan.org.il/content/archive1/projects/p-826642/",
-      "section": "archive1/projects"
-    },
-    {
       "id": "kan_1111324",
       "title": "כאן 11 - מאחורי הקלעים של מעצמת הענק סין",
       "url": "https://www.kan.org.il/content/archive1/vod/p-1111324/",
@@ -2040,6 +2022,12 @@
       "title": "כאן 11 - מאסטר בראנץ'",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-1018959/",
       "section": "kan/kan-11"
+    },
+    {
+      "id": "kan_12058",
+      "title": "כאן 11 - מגזימות",
+      "url": "https://www.kan.org.il/content/dig/digital/p-12058/",
+      "section": "dig/digital"
     },
     {
       "id": "kan_829567",
@@ -2270,15 +2258,15 @@
       "section": "archive1/remembering"
     },
     {
-      "id": "kan_1127363",
-      "title": "כאן 11 - נפרדים ממיכה בר-עם",
-      "url": "https://www.kan.org.il/content/archive1/remembering/p-1127363/",
+      "id": "kan_1129580",
+      "title": "כאן 11 - נפרדים מלירית בלבן",
+      "url": "https://www.kan.org.il/content/archive1/remembering/p-1129580/",
       "section": "archive1/remembering"
     },
     {
-      "id": "kan_1102458",
-      "title": "כאן 11 - נפרדים ממנשה רז",
-      "url": "https://www.kan.org.il/content/archive1/remembering/p-1102458/",
+      "id": "kan_1127363",
+      "title": "כאן 11 - נפרדים ממיכה בר-עם",
+      "url": "https://www.kan.org.il/content/archive1/remembering/p-1127363/",
       "section": "archive1/remembering"
     },
     {
@@ -2324,6 +2312,12 @@
       "section": "kan/kan-11"
     },
     {
+      "id": "kan_1119307",
+      "title": "כאן 11 - חנוכה - סיפורים קטנים על אנשים גדולים",
+      "url": "https://www.kan.org.il/content/archive1/projects/p-1119307/",
+      "section": "archive1/projects"
+    },
+    {
       "id": "kan_1090290",
       "title": "כאן 11 - סיפורם של אנשים שנקלעו למצב אבוד ויצאו ממנו",
       "url": "https://www.kan.org.il/content/archive1/vod/p-1090290/",
@@ -2342,15 +2336,15 @@
       "section": "dig/digital"
     },
     {
-      "id": "kan_1084615",
-      "title": "כאן 11 - עידן אלתרמן - מופע סטנדאפ",
-      "url": "https://www.kan.org.il/content/kan/kan-11/p-1084615/",
-      "section": "kan/kan-11"
-    },
-    {
       "id": "kan_12582",
       "title": "כאן 11 - עוד ניפגש",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-12582/",
+      "section": "kan/kan-11"
+    },
+    {
+      "id": "kan_1084615",
+      "title": "כאן 11 - עידן אלתרמן - מופע סטנדאפ",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-1084615/",
       "section": "kan/kan-11"
     },
     {
@@ -2498,6 +2492,12 @@
       "section": "kan/kan-11"
     },
     {
+      "id": "kan_11635",
+      "title": "כאן 11 - קרתגו",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-11635/",
+      "section": "kan/kan-11"
+    },
+    {
       "id": "kan_13652",
       "title": "כאן 11 - רבנו",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-13652/",
@@ -2591,6 +2591,12 @@
       "id": "kan_389355",
       "title": "כאן 11 - שישה אפסים",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-389355/",
+      "section": "kan/kan-11"
+    },
+    {
+      "id": "kan_12236",
+      "title": "כאן 11 - שישו ושמחו",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-12236/",
       "section": "kan/kan-11"
     },
     {
@@ -2720,6 +2726,30 @@
       "section": "kan/kan-11"
     },
     {
+      "id": "kan_965856",
+      "title": "כאן 11 - הייתי שם",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-965856/",
+      "section": "kan/kan-11"
+    },
+    {
+      "id": "kan_967108",
+      "title": "כאן 11 - ואנונו",
+      "url": "https://www.kan.org.il/content/kan/kan-11/p-967108/",
+      "section": "kan/kan-11"
+    },
+    {
+      "id": "kan_826642",
+      "title": "כאן 11 - לקט ניסים לכבוד החנוכה",
+      "url": "https://www.kan.org.il/content/archive1/projects/p-826642/",
+      "section": "archive1/projects"
+    },
+    {
+      "id": "kan_1102458",
+      "title": "כאן 11 - נפרדים ממנשה רז",
+      "url": "https://www.kan.org.il/content/archive1/remembering/p-1102458/",
+      "section": "archive1/remembering"
+    },
+    {
       "id": "kan_1094854",
       "title": "כאן 11 - נפרדים מעדה יונת",
       "url": "https://www.kan.org.il/content/archive1/remembering/p-1094854/",
@@ -2736,12 +2766,6 @@
       "title": "כאן 11 - סיפורן של קהילות יהודיות ברחבי העולם",
       "url": "https://www.kan.org.il/content/archive1/projects/p-739563/",
       "section": "archive1/projects"
-    },
-    {
-      "id": "kan_1117749",
-      "title": "כאן 11 - דרעי",
-      "url": "https://www.kan.org.il/content/kan/kan-11/p-1117749/",
-      "section": "kan/kan-11"
     },
     {
       "id": "kan_937965",
@@ -2789,12 +2813,6 @@
       "id": "kan_11247",
       "title": "כאן 11 - מלאך משחית",
       "url": "https://www.kan.org.il/content/kan/kan-11/p-11247/",
-      "section": "kan/kan-11"
-    },
-    {
-      "id": "kan_11635",
-      "title": "כאן 11 - קרתגו",
-      "url": "https://www.kan.org.il/content/kan/kan-11/p-11635/",
       "section": "kan/kan-11"
     },
     {

@@ -6,11 +6,29 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-1080424/",
    "series_id": "1080424",
-   "updated": "2026-12-10 09:15",
+   "updated": "2026-12-15 15:17",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "כאן חדשות+ | 14.12.2026",
+       "logo": "https://www.kan.org.il/media/cvnejjuu/כאן-חדשות-פלוס.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274905/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-14",
+       "plot": "הסיפורים המרכזיים מתוך פלטפורמות הדיגיטל של כאן, לצד הצצה ראשונה לסיפורים, הכותרות והתחקירים שצפויים במהדורה המרכזית.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-1080424/1130176/",
+       "id": "1130176"
+      },
+      {
+       "name": "כאן חדשות+ | 13.12.26",
+       "logo": "https://www.kan.org.il/media/ppglatic/plus_אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2274612/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-13",
+       "plot": "הסיפורים המרכזיים מתוך פלטפורמות הדיגיטל של כאן, לצד הצצה ראשונה לסיפורים, הכותרות והתחקירים שצפויים במהדורה המרכזית.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-1080424/1129625/",
+       "id": "1129625"
+      },
       {
        "name": "כאן חדשות+ | 09.12.26",
        "logo": "https://www.kan.org.il/media/vm5ndn5p/כאן-חדשות-פלוס.jpg",
