@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-15 21:10",
+   "updated": "2026-12-16 13:18",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -346,6 +346,17 @@
        "plot": "Two of a Kind (1998–99) MaryKate + Ashley Olsen The life of a widower and his twin daughters. And their babysitter. Created by Howard Adler, Robert L. Boyett, Robert Griffard, Thomas L. Miller, Michael Warren. With Mary-Kate Olsen, Ashley Olsen, Christopher Sieber, Sally Wheeler. and Orlando Brown, David Valcin, Jesse Lee, Martin Spanjers, Ernie Grunwald A show about a single father who has his hands full raising twins. Production companies Griffard/Adler Productions Dualstar Productions Miller-Boyett-Warren Productions Warner Bros. Television Distributor Warner Bros. Domestic Pay-TV, Cable & ",
        "page": "https://archive.org/details/two-of-a-kind-1998",
        "id": "two-of-a-kind-1998",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Gasoleros (1998) [1080p]",
+       "logo": "https://archive.org/services/img/gasoleros-1998-1080p",
+       "url": "https://archive.org/details/gasoleros-1998-1080p",
+       "date": "1998-01-05",
+       "plot": "Gasoleros (1998) [1080p]",
+       "page": "https://archive.org/details/gasoleros-1998-1080p",
+       "id": "gasoleros-1998-1080p",
        "duration": null,
        "resolve": "archive"
       },
@@ -1224,17 +1235,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Lovejoy",
-       "logo": "https://archive.org/services/img/Lovejoy",
-       "url": "https://archive.org/details/Lovejoy",
-       "date": "1986-01-01",
-       "plot": "The Complete Lovejoy UK TV Series UK Lovejoy TV Summary \"Lovejoy\" is a British television comedy-drama mystery series that aired from 1986 to 1994. It is based on the character Lovejoy, a roguish antiques dealer, created by British author John Grant (under the pen name Jonathan Gash). The series revolves around Lovejoy, portrayed by actor Ian McShane, who has a reputation for being an amiable but disreputable dealer. He's not just an antique dealer but also a \"divvie\" – someone who possesses an almost supernatural ability to recognize exceptional items as well as to discern genuine antiques fr",
-       "page": "https://archive.org/details/Lovejoy",
-       "id": "Lovejoy",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Hogan Family (1986) S01-S06",
        "logo": "https://archive.org/services/img/hogan-family-1986-s01-s06",
        "url": "https://archive.org/details/hogan-family-1986-s01-s06",
@@ -1242,6 +1242,17 @@
        "plot": "Hogan Family (1986) Season 1 to 6",
        "page": "https://archive.org/details/hogan-family-1986-s01-s06",
        "id": "hogan-family-1986-s01-s06",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Lovejoy",
+       "logo": "https://archive.org/services/img/Lovejoy",
+       "url": "https://archive.org/details/Lovejoy",
+       "date": "1986-01-01",
+       "plot": "The Complete Lovejoy UK TV Series UK Lovejoy TV Summary \"Lovejoy\" is a British television comedy-drama mystery series that aired from 1986 to 1994. It is based on the character Lovejoy, a roguish antiques dealer, created by British author John Grant (under the pen name Jonathan Gash). The series revolves around Lovejoy, portrayed by actor Ian McShane, who has a reputation for being an amiable but disreputable dealer. He's not just an antique dealer but also a \"divvie\" – someone who possesses an almost supernatural ability to recognize exceptional items as well as to discern genuine antiques fr",
+       "page": "https://archive.org/details/Lovejoy",
+       "id": "Lovejoy",
        "duration": null,
        "resolve": "archive"
       },
@@ -1962,6 +1973,17 @@
        "plot": "The Gemini Man Season 1 A secret agent has a watch that makes him invisible when pressed. However, he can only remain invisible for 15 minutes or else he will stay invisible forever",
        "page": "https://archive.org/details/geminiman_202203",
        "id": "geminiman_202203",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Baretta Season 3; Episodes 5-8",
+       "logo": "https://archive.org/services/img/BarettaS3",
+       "url": "https://archive.org/details/BarettaS3",
+       "date": "1976-01-01",
+       "plot": "Baretta is an American detective television series which ran on ABC from 1975 to 1978 (4 seasons) staring Robert Blake. Season 1 has been released on DVD Season 2 is accessible online Season 3 and 4 are Lost and have not had physical releases or been uploaded anywhere, some episodes are in the hands of collectors, but to my knowledge this is the only place to find Season 3 episodes of Baretta online. Huge thank you to Baretta Girl for sending me her copy of the following four episodes: Season 3 Episode 5 - \"They Don't Make 'Em Like They Used To\" Season 3 Episode 6 - \"Shoes\" (Featuring Spencer ",
+       "page": "https://archive.org/details/BarettaS3",
+       "id": "BarettaS3",
        "duration": null,
        "resolve": "archive"
       },
@@ -4770,17 +4792,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Studio One - Plan For Escape",
-       "logo": "https://archive.org/services/img/StudioOne_PlanForEscape",
-       "url": "https://archive.org/details/StudioOne_PlanForEscape",
-       "date": "1952-01-01",
-       "plot": "This is episode 8 of season 5 Original Air Date 17 Nov 1952 Based on a Story by Violet Wolfson CAST Peggy Ann Garner Frank Overton Jean Carson Robert Webber Victor Thorley Anne Seymour Bruce Gordon Peter Gumeny Charles McClelland Joseph Sweeney Contains original Westinghouse Ads with Betty Furness.",
-       "page": "https://archive.org/details/StudioOne_PlanForEscape",
-       "id": "StudioOne_PlanForEscape",
-       "duration": "52 mins",
-       "resolve": "archive"
-      },
-      {
        "name": "Howdy Doody - 1 November 1951",
        "logo": "https://archive.org/services/img/HowdyDoody1November1951_201809",
        "url": "https://archive.org/details/HowdyDoody1November1951_201809",
@@ -5473,6 +5484,17 @@
        "resolve": "archive"
       },
       {
+       "name": "MTV's Downtown Complete Season 1 (1999)",
+       "logo": "https://archive.org/services/img/mtvs-downtown_202209",
+       "url": "https://archive.org/details/mtvs-downtown_202209",
+       "date": null,
+       "plot": "Downtown is an American animated series and sitcom on MTV on urban life, based on interviews with real people. The show, created by Chris Prynoski, follows a diverse and multiracial cast who live in New York City, and presents their everyday lives. In 2000, Downtown was nominated for a Primetime Emmy Award for Outstanding Animated Program for the episode \"Before and After\". Downtown aired 13 episodes from August to November 1999. LOOK ON MY ACCOUNT FOR MORE CONTENT",
+       "page": "https://archive.org/details/mtvs-downtown_202209",
+       "id": "mtvs-downtown_202209",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bas les masques - Mon Corps En Vacances - 1994",
        "logo": "https://archive.org/services/img/1994-xx-xx-m-dumas-mon-corps-en-vacances",
        "url": "https://archive.org/details/1994-xx-xx-m-dumas-mon-corps-en-vacances",
@@ -5525,17 +5547,6 @@
        "page": "https://archive.org/details/Bonanza-BloodOnTheLand",
        "id": "Bonanza-BloodOnTheLand",
        "duration": "49:22",
-       "resolve": "archive"
-      },
-      {
-       "name": "MTV's Downtown Complete Season 1 (1999)",
-       "logo": "https://archive.org/services/img/mtvs-downtown_202209",
-       "url": "https://archive.org/details/mtvs-downtown_202209",
-       "date": null,
-       "plot": "Downtown is an American animated series and sitcom on MTV on urban life, based on interviews with real people. The show, created by Chris Prynoski, follows a diverse and multiracial cast who live in New York City, and presents their everyday lives. In 2000, Downtown was nominated for a Primetime Emmy Award for Outstanding Animated Program for the episode \"Before and After\". Downtown aired 13 episodes from August to November 1999. LOOK ON MY ACCOUNT FOR MORE CONTENT",
-       "page": "https://archive.org/details/mtvs-downtown_202209",
-       "id": "mtvs-downtown_202209",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -6628,17 +6639,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Twilight Zone – Complete Season 4 (18 episodes) (restored, colorized) (1963, TV series)",
-       "logo": "https://archive.org/services/img/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "url": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "date": null,
-       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
-       "page": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "id": "the-twilight-zone-s-4e-3-colorized-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Clampetts Meet Mrs Drysdale",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep04_The_Clampetts_Meet_Mrs_Drysdale",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep04_The_Clampetts_Meet_Mrs_Drysdale",
@@ -6746,6 +6746,17 @@
        "page": "https://archive.org/details/HowdyDoodyShrinkingMachine1958",
        "id": "HowdyDoodyShrinkingMachine1958",
        "duration": "29:53",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Twilight Zone – Complete Season 4 (18 episodes) (restored, colorized) (1963, TV series)",
+       "logo": "https://archive.org/services/img/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "url": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "date": null,
+       "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
+       "page": "https://archive.org/details/the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "id": "the-twilight-zone-s-4e-3-colorized-720p-hd",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -7233,6 +7244,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Hotel (1983-1988) complete series",
+       "logo": "https://archive.org/services/img/hotel_202312",
+       "url": "https://archive.org/details/hotel_202312",
+       "date": null,
+       "plot": ".",
+       "page": "https://archive.org/details/hotel_202312",
+       "id": "hotel_202312",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Ironside Season 5",
        "logo": "https://archive.org/services/img/ironside-S05",
        "url": "https://archive.org/details/ironside-S05",
@@ -7251,17 +7273,6 @@
        "plot": "A sexy action series about the activities of seven female detectives working in the detective agency 'Super Girl Seven', led by Yuko Hirose (played by Yoko Nogiwa), who quit her job as a police officer.",
        "page": "https://archive.org/details/47_20230622",
        "id": "47_20230622",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Hotel (1983-1988) complete series",
-       "logo": "https://archive.org/services/img/hotel_202312",
-       "url": "https://archive.org/details/hotel_202312",
-       "date": null,
-       "plot": ".",
-       "page": "https://archive.org/details/hotel_202312",
-       "id": "hotel_202312",
        "duration": null,
        "resolve": "archive"
       },
@@ -8718,6 +8729,17 @@
        "resolve": "archive"
       },
       {
+       "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
+       "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
+       "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
+       "date": null,
+       "plot": "Episode “The Double Switch\" of “The Gene Autry Show\", which aired on CBS on Aug. 27, 1950. With original \"Wrigley's\" commercials.",
+       "page": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
+       "id": "GeneAutryDoubleSwitch08271950",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Wonderbug - Full Series! (1976 -1977)",
        "logo": "https://archive.org/services/img/wonderbug-full-series",
        "url": "https://archive.org/details/wonderbug-full-series",
@@ -9550,17 +9572,6 @@
        "plot": "Christmas Eve will be marked appropriately on television with all regular programs making some provision, and a number of special programs also planned. Among the special ones are two on WNBW. The first of these (9:30 p. m.) is Gian Carlo Menotti's opera, \"Amahl and the Night Visitors,\" an hour-long production written especially for this television performance. This is the story of a lame boy who meets the Three Wise Men on their way to Bethlehem. Menotti wrote both libretto and score and will also stage the work. WNBW's second special production (11 p. m.) is an hour-long reading of Christmas",
        "page": "https://archive.org/details/AmahlNightVisitors12241951",
        "id": "AmahlNightVisitors12241951",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
-       "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
-       "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
-       "date": null,
-       "plot": "Episode “The Double Switch\" of “The Gene Autry Show\", which aired on CBS on Aug. 27, 1950. With original \"Wrigley's\" commercials.",
-       "page": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
-       "id": "GeneAutryDoubleSwitch08271950",
        "duration": null,
        "resolve": "archive"
       },
@@ -10423,6 +10434,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Frighteners - TV Show - AVI",
+       "logo": "https://archive.org/services/img/the-frighteners-tv-show-avi",
+       "url": "https://archive.org/details/the-frighteners-tv-show-avi",
+       "date": null,
+       "plot": "The Frighteners - TV Show - AVI Video Size: 624x480 -- A horror anthology series, with each episode featuring a different eerie tale. This show is \"Tales of the unexpected\" nastier brother. Much darker than anything seen in similar 30 min format TV shows. Some of the endings left me saying \"Holy Moly!\" When audiences in the USA in 1972 were watching stuff like Night Gallery and saying \"Gee, this is great\", audiences in the UK were treated to this anthology show that was original, and dark. Not sticking to too well worn TV tropes THE FRIGHTENERS showed what no holds barred TV was all about. Onl",
+       "page": "https://archive.org/details/the-frighteners-tv-show-avi",
+       "id": "the-frighteners-tv-show-avi",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bob Elliott Ray Goulding 1950's beer commercial",
        "logo": "https://archive.org/services/img/Bob_Ray_Beer",
        "url": "https://archive.org/details/Bob_Ray_Beer",
@@ -10441,17 +10463,6 @@
        "plot": "A recovering alcoholic returns to his family from an extended stay in rehabilitation. His sobriety is put to the test, as are his beliefs in the supernatural, when his son is trapped in a cave-in.",
        "page": "https://archive.org/details/S1E6Epilogue_201804",
        "id": "S1E6Epilogue_201804",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Frighteners - TV Show - AVI",
-       "logo": "https://archive.org/services/img/the-frighteners-tv-show-avi",
-       "url": "https://archive.org/details/the-frighteners-tv-show-avi",
-       "date": null,
-       "plot": "The Frighteners - TV Show - AVI Video Size: 624x480 -- A horror anthology series, with each episode featuring a different eerie tale. This show is \"Tales of the unexpected\" nastier brother. Much darker than anything seen in similar 30 min format TV shows. Some of the endings left me saying \"Holy Moly!\" When audiences in the USA in 1972 were watching stuff like Night Gallery and saying \"Gee, this is great\", audiences in the UK were treated to this anthology show that was original, and dark. Not sticking to too well worn TV tropes THE FRIGHTENERS showed what no holds barred TV was all about. Onl",
-       "page": "https://archive.org/details/the-frighteners-tv-show-avi",
-       "id": "the-frighteners-tv-show-avi",
        "duration": null,
        "resolve": "archive"
       },
@@ -10562,17 +10573,6 @@
        "plot": "Love That Bob Ep 5x09 Bob becomes A Stage Uncle",
        "page": "https://archive.org/details/Love_That_Bob-5x09_Bob_becomes_A_Stage_Uncle",
        "id": "Love_That_Bob-5x09_Bob_becomes_A_Stage_Uncle",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The New Addams Family (1998-1999) complete series",
-       "logo": "https://archive.org/services/img/newaddamsfamily",
-       "url": "https://archive.org/details/newaddamsfamily",
-       "date": null,
-       "plot": ".",
-       "page": "https://archive.org/details/newaddamsfamily",
-       "id": "newaddamsfamily",
        "duration": null,
        "resolve": "archive"
       },
@@ -10951,6 +10951,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Weird Anti Cable TV (Pay TV) PSA",
+       "logo": "https://archive.org/services/img/WeirdAntiCableTvPsa",
+       "url": "https://archive.org/details/WeirdAntiCableTvPsa",
+       "date": null,
+       "plot": "Classic 70's Public Service Announcement (PSA) that tells us of the horrors of Cable Television.",
+       "page": "https://archive.org/details/WeirdAntiCableTvPsa",
+       "id": "WeirdAntiCableTvPsa",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Classic Christmas TV: 'You Asked for It'",
        "logo": "https://archive.org/services/img/Christmas_1234567890",
        "url": "https://archive.org/details/Christmas_1234567890",
@@ -11046,17 +11057,6 @@
        "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 17 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_17",
        "id": "The_Mickey_Rooney_Show_Misc_ep_17",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Big Crime",
-       "logo": "https://archive.org/services/img/Dragnet_TheBigCrime",
-       "url": "https://archive.org/details/Dragnet_TheBigCrime",
-       "date": null,
-       "plot": "Dragnet The Big Crime",
-       "page": "https://archive.org/details/Dragnet_TheBigCrime",
-       "id": "Dragnet_TheBigCrime",
        "duration": null,
        "resolve": "archive"
       }

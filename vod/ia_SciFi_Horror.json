@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-15 21:10",
+   "updated": "2026-12-16 13:18",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3028,17 +3028,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Scream Bloody Murder",
-       "logo": "https://archive.org/services/img/ScreamBloodyMurder1975",
-       "url": "https://archive.org/details/ScreamBloodyMurder1975",
-       "date": "1973-01-01",
-       "plot": "MPEG2 Rip from Mill Creek's Gore and More 10 Movie set.",
-       "page": "https://archive.org/details/ScreamBloodyMurder1975",
-       "id": "ScreamBloodyMurder1975",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Vampire Ecstasy 1973",
        "logo": "https://archive.org/services/img/vampire-ecstasy-1973",
        "url": "https://archive.org/details/vampire-ecstasy-1973",
@@ -3046,6 +3035,17 @@
        "plot": "A lesbian vampire's soul is kept on in the bodies of her descendants.",
        "page": "https://archive.org/details/vampire-ecstasy-1973",
        "id": "vampire-ecstasy-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Scream Bloody Murder",
+       "logo": "https://archive.org/services/img/ScreamBloodyMurder1975",
+       "url": "https://archive.org/details/ScreamBloodyMurder1975",
+       "date": "1973-01-01",
+       "plot": "MPEG2 Rip from Mill Creek's Gore and More 10 Movie set.",
+       "page": "https://archive.org/details/ScreamBloodyMurder1975",
+       "id": "ScreamBloodyMurder1975",
        "duration": null,
        "resolve": "archive"
       },
@@ -5640,6 +5640,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Atom Age Vampire (1960)",
+       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
+       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "date": "1960-01-01",
+       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
+       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "id": "atom.-age.-vampire.-1960",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Two Faces Of Dr. Jeykll",
        "logo": "https://archive.org/services/img/the-two-faces-of-dr.-jeykll",
        "url": "https://archive.org/details/the-two-faces-of-dr.-jeykll",
@@ -5658,17 +5669,6 @@
        "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
        "page": "https://archive.org/details/black-sunday-1960_202405",
        "id": "black-sunday-1960_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Atom Age Vampire (1960)",
-       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
-       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "date": "1960-01-01",
-       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
-       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "id": "atom.-age.-vampire.-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -6041,17 +6041,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Space Master X-7",
-       "logo": "https://archive.org/services/img/SpacemasterX7_201602",
-       "url": "https://archive.org/details/SpacemasterX7_201602",
-       "date": "1958-01-01",
-       "plot": "Title: Space Master X-7 Summary: A fungus brought from space threatens to grow and spread, devouring everyone in its path. Directed by: Edward Bernds Actors: Bill Williams, Lyn Thomas, Robert Ellis Production Company: Regal Films Release Date: June 1958 (USA) Aspect Ratio: 2.35 : 1 A space probe returns to Earth covered with a strange fungus. The fungus is accidentally tinged with human blood and is transformed into an ever-growing pile of space rust, dubbed \"Blood Rust\". It is up to John Hand and Joe Rattigan to find the one woman who can stop the rust from spreading and taking over the world",
-       "page": "https://archive.org/details/SpacemasterX7_201602",
-       "id": "SpacemasterX7_201602",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Horror Of Dracula 1958",
        "logo": "https://archive.org/services/img/horror-of-dracula-1958_202406",
        "url": "https://archive.org/details/horror-of-dracula-1958_202406",
@@ -6059,6 +6048,17 @@
        "plot": "When his friend goes missing after accepting a job at a castle under false pretences, Dr. Van Helsing investigates the mysterious Count Dracula and discovers a parasitic reign of undead terror.",
        "page": "https://archive.org/details/horror-of-dracula-1958_202406",
        "id": "horror-of-dracula-1958_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Space Master X-7",
+       "logo": "https://archive.org/services/img/SpacemasterX7_201602",
+       "url": "https://archive.org/details/SpacemasterX7_201602",
+       "date": "1958-01-01",
+       "plot": "Title: Space Master X-7 Summary: A fungus brought from space threatens to grow and spread, devouring everyone in its path. Directed by: Edward Bernds Actors: Bill Williams, Lyn Thomas, Robert Ellis Production Company: Regal Films Release Date: June 1958 (USA) Aspect Ratio: 2.35 : 1 A space probe returns to Earth covered with a strange fungus. The fungus is accidentally tinged with human blood and is transformed into an ever-growing pile of space rust, dubbed \"Blood Rust\". It is up to John Hand and Joe Rattigan to find the one woman who can stop the rust from spreading and taking over the world",
+       "page": "https://archive.org/details/SpacemasterX7_201602",
+       "id": "SpacemasterX7_201602",
        "duration": null,
        "resolve": "archive"
       },
@@ -9591,17 +9591,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Little Shop Of Horrors - Weirdness Bad movie",
-       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "url": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "date": null,
-       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the 1960 Roger Corman cult classic \"The Little Shop of Horrors\"",
-       "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
-       "duration": "1:59:25",
-       "resolve": "archive"
-      },
-      {
        "name": "Rituals ( 1977) upgrade",
        "logo": "https://archive.org/services/img/Rituals1977",
        "url": "https://archive.org/details/Rituals1977",
@@ -9610,6 +9599,17 @@
        "page": "https://archive.org/details/Rituals1977",
        "id": "Rituals1977",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Little Shop Of Horrors - Weirdness Bad movie",
+       "logo": "https://archive.org/services/img/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "url": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "date": null,
+       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the 1960 Roger Corman cult classic \"The Little Shop of Horrors\"",
+       "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
+       "duration": "1:59:25",
        "resolve": "archive"
       },
       {
@@ -9910,6 +9910,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Pyx (1973)",
+       "logo": "https://archive.org/services/img/the-pyx-1973",
+       "url": "https://archive.org/details/the-pyx-1973",
+       "date": null,
+       "plot": "A cult is thought to be involved in the death of a drug addicted prostitute.",
+       "page": "https://archive.org/details/the-pyx-1973",
+       "id": "the-pyx-1973",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Attack Of The Giant Leeches (1959) Horror, Sci Fi",
        "logo": "https://archive.org/services/img/attack-of-the-giant-leeches-1959-horror-sci",
        "url": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
@@ -9929,17 +9940,6 @@
        "page": "https://archive.org/details/CountSchlockulasShockShowVolume4",
        "id": "CountSchlockulasShockShowVolume4",
        "duration": "1:41:48",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Pyx (1973)",
-       "logo": "https://archive.org/services/img/the-pyx-1973",
-       "url": "https://archive.org/details/the-pyx-1973",
-       "date": null,
-       "plot": "A cult is thought to be involved in the death of a drug addicted prostitute.",
-       "page": "https://archive.org/details/the-pyx-1973",
-       "id": "the-pyx-1973",
-       "duration": null,
        "resolve": "archive"
       },
       {
