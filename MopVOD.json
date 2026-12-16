@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-16 07:49",
+ "updated": "2026-12-16 20:00",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-15 21:10",
+   "updated": "2026-12-16 13:18",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-15 21:10",
+   "updated": "2026-12-16 13:18",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -32,10 +32,10 @@
   {
    "name": "כאן 11 - זמן אמת",
    "file": "vod/kan11_zman_emet.json",
-   "episodes": 182,
+   "episodes": 183,
    "seasons": 11,
-   "updated": "2026-12-10 09:13",
-   "newest": "2026-11-25",
+   "updated": "2026-12-16 19:49",
+   "newest": "2026-12-02",
    "oldest": "2023-04-22"
   },
   {
@@ -536,10 +536,10 @@
   {
    "name": "כאן 11 - כאן חדשות +",
    "file": "vod/kan_1080424.json",
-   "episodes": 64,
+   "episodes": 65,
    "seasons": 1,
-   "updated": "2026-12-16 07:41",
-   "newest": "2026-12-15",
+   "updated": "2026-12-16 19:51",
+   "newest": "2026-12-16",
    "oldest": "2026-07-26"
   },
   {
@@ -1292,10 +1292,10 @@
   {
    "name": "כאן 11 - העולם היום",
    "file": "vod/kan_11719.json",
-   "episodes": 1846,
+   "episodes": 1847,
    "seasons": 1,
-   "updated": "2026-12-16 07:38",
-   "newest": "2026-12-15",
+   "updated": "2026-12-16 19:48",
+   "newest": "2026-12-16",
    "oldest": "2017-12-31"
   },
   {
@@ -3731,18 +3731,18 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 174,
+   "episodes": 175,
    "seasons": 1,
-   "updated": "2026-12-16 07:35",
-   "newest": "2026-12-15",
+   "updated": "2026-12-16 19:44",
+   "newest": "2026-12-16",
    "oldest": "2024-11-09"
   },
   {
    "name": "כאן 11 - כאן בשש",
    "file": "vod/kan_821794.json",
-   "episodes": 457,
+   "episodes": 458,
    "seasons": 1,
-   "updated": "2026-12-16 07:41",
+   "updated": "2026-12-16 19:51",
    "newest": "2027-07-23",
    "oldest": "2024-11-10"
   },
@@ -4172,10 +4172,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 775,
+   "episodes": 777,
    "seasons": 2,
-   "updated": "2026-12-16 07:45",
-   "newest": "2026-12-15",
+   "updated": "2026-12-16 19:55",
+   "newest": "2026-12-16",
    "oldest": "2024-09-18"
   },
   {
@@ -4453,7 +4453,7 @@
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
    "episodes": 7,
    "seasons": 1,
-   "updated": "2026-12-15 20:55",
+   "updated": "2026-12-16 12:55",
    "newest": "2026-10-08",
    "oldest": "2023-06-29"
   },
@@ -4462,7 +4462,7 @@
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-15 21:10",
+   "updated": "2026-12-16 13:18",
    "newest": null,
    "oldest": null
   },

@@ -6,11 +6,21 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-12043/",
    "series_id": "12043",
-   "updated": "2026-12-10 09:13",
+   "updated": "2026-12-16 19:49",
    "sub_categories": [
     {
      "name": "עונה 10",
      "channels": [
+      {
+       "name": "זמן אמת עונה 10 | פרק 12 - לא כולל שירות",
+       "logo": "https://www.kan.org.il/media/ou1hwyvn/תמונה-להכין-את-הטאמב.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2270916/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-02",
+       "plot": "לא כולל שירות - תיעוד מיוחד מתוך הישיבות והכוללים בחברה החרדית: מה קרה כשתחקירן ״זמן אמת״ נכנס לישיבות שבהן לומדים תלמידים בגיל גיוס, ומה אמרו לו הרבנים הבכירים ביותר? מגישות: חן ליברמן ורוני זינגר",
+       "page": "https://www.kan.org.il/content/kan/kan-11/p-12043/s10/1125435/",
+       "id": "1125435",
+       "season": 10
+      },
       {
        "name": "זמן אמת עונה 10 | פרק 11 - משפטי הנוחבות",
        "logo": "https://www.kan.org.il/media/0aib5ffz/לאתר-מעודכן.jpg",

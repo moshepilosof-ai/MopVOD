@@ -6,11 +6,31 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan-news/newstv/p-963853/",
    "series_id": "963853",
-   "updated": "2026-12-16 07:45",
+   "updated": "2026-12-16 19:55",
    "sub_categories": [
     {
      "name": "עונה 2",
      "channels": [
+      {
+       "name": "אומנות מתוך האפר: הפסלים השרופים שמחזירים את החיים ליער ביריה",
+       "logo": "https://www.kan.org.il/media/umthyano/2_אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2275725/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-16",
+       "plot": "יער ביריה כבר ידע שריפות, מלחמות ושיקום אחרי שנפגע במלחמת לבנון השנייה. גם במלחמת חרבות ברזל, רבע משטחו עלה באש. אבל מתוך האדמה החרוכה צומח עכשיו משהו אחר: עשרים ושלושה אומנים שהגיעו ליער, לקחו את השרידים והפכו אותם ליצירות אומנות שמסייעות בשיקום הטבע ומחזירות את האנשים לטייל בו",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1131064/",
+       "id": "1131064",
+       "season": 2
+      },
+      {
+       "name": "חלאס עם ה-AI: הגעגוע למגע אנושי בעידן הבינה המלאכותית",
+       "logo": "https://www.kan.org.il/media/dypkyieo/1_אתר.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2275718/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-16",
+       "plot": "אם פעם חלמנו שמכונות יוכלו לעשות הכול בשבילנו, כיום נדמה שיש מי שמתחילים להתגעגע דווקא למה שהן לא יודעות לעשות. הבינה המלאכותית הפכה את היצירה למהירה, זולה ונגישה מאי פעם, אבל עם ההתקדמות שלה, עולה גם השאלה מה אנחנו מאבדים בדרך? מול ההצפה של תוכן מלאכותי, יותר ויותר מבקשים דווקא את הדבר שאי אפשר לייצר בלחיצת כפתור: מגע אנושי",
+       "page": "https://www.kan.org.il/content/kan-news/newstv/p-963853/s2/1131058/",
+       "id": "1131058",
+       "season": 2
+      },
       {
        "name": "51 שנה על המסך: איך סאטרדיי נייט לייב עדיין מכתיבה את השיח בארה\"ב?",
        "logo": "https://www.kan.org.il/media/q4gdauoa/כתבה-אתר-4.jpg",
