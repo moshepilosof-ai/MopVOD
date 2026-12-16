@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-15 15:26",
+ "updated": "2026-12-16 07:49",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-14 16:40",
+   "updated": "2026-12-15 21:10",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-14 16:40",
+   "updated": "2026-12-15 21:10",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -25,8 +25,8 @@
    "file": "vod/kan11_news.json",
    "episodes": 2302,
    "seasons": 1,
-   "updated": "2026-12-15 15:20",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:43",
+   "newest": "2026-12-15",
    "oldest": "2017-11-28"
   },
   {
@@ -475,8 +475,8 @@
    "file": "vod/kan_1075348.json",
    "episodes": 51,
    "seasons": 2,
-   "updated": "2026-12-15 15:14",
-   "newest": "2026-11-26",
+   "updated": "2026-12-16 07:38",
+   "newest": "2026-11-29",
    "oldest": "2026-07-23"
   },
   {
@@ -536,10 +536,10 @@
   {
    "name": "כאן 11 - כאן חדשות +",
    "file": "vod/kan_1080424.json",
-   "episodes": 63,
+   "episodes": 64,
    "seasons": 1,
-   "updated": "2026-12-15 15:17",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:41",
+   "newest": "2026-12-15",
    "oldest": "2026-07-26"
   },
   {
@@ -1229,10 +1229,10 @@
   {
    "name": "כאן 11 - חדשות הלילה",
    "file": "vod/kan_11602.json",
-   "episodes": 2076,
+   "episodes": 2077,
    "seasons": 1,
-   "updated": "2026-12-15 15:16",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:40",
+   "newest": "2026-12-15",
    "oldest": "2017-12-10"
   },
   {
@@ -1292,10 +1292,10 @@
   {
    "name": "כאן 11 - העולם היום",
    "file": "vod/kan_11719.json",
-   "episodes": 1845,
+   "episodes": 1846,
    "seasons": 1,
-   "updated": "2026-12-15 15:15",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:38",
+   "newest": "2026-12-15",
    "oldest": "2017-12-31"
   },
   {
@@ -1409,9 +1409,9 @@
   {
    "name": "כאן 11 - זהו זה!",
    "file": "vod/kan_12002.json",
-   "episodes": 201,
+   "episodes": 202,
    "seasons": 10,
-   "updated": "2026-12-08 21:44",
+   "updated": "2026-12-16 07:39",
    "newest": "2026-11-05",
    "oldest": "2023-04-23"
   },
@@ -1598,10 +1598,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1754,
+   "episodes": 1755,
    "seasons": 3,
-   "updated": "2026-12-15 15:20",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:43",
+   "newest": "2026-12-15",
    "oldest": "2019-02-17"
   },
   {
@@ -2057,9 +2057,9 @@
   {
    "name": "כאן 11 - מישהו לגור איתו",
    "file": "vod/kan_327417.json",
-   "episodes": 12,
+   "episodes": 13,
    "seasons": 2,
-   "updated": "2026-12-08 21:49",
+   "updated": "2026-12-16 07:44",
    "newest": "2026-12-07",
    "oldest": "2023-05-14"
   },
@@ -3731,18 +3731,18 @@
   {
    "name": "כאן 11 - גליק ותמר",
    "file": "vod/kan_821792.json",
-   "episodes": 173,
+   "episodes": 174,
    "seasons": 1,
-   "updated": "2026-12-15 15:12",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:35",
+   "newest": "2026-12-15",
    "oldest": "2024-11-09"
   },
   {
    "name": "כאן 11 - כאן בשש",
    "file": "vod/kan_821794.json",
-   "episodes": 456,
+   "episodes": 457,
    "seasons": 1,
-   "updated": "2026-12-15 15:17",
+   "updated": "2026-12-16 07:41",
    "newest": "2027-07-23",
    "oldest": "2024-11-10"
   },
@@ -4172,10 +4172,10 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 772,
+   "episodes": 775,
    "seasons": 2,
-   "updated": "2026-12-15 15:22",
-   "newest": "2026-12-14",
+   "updated": "2026-12-16 07:45",
+   "newest": "2026-12-15",
    "oldest": "2024-09-18"
   },
   {
@@ -4426,9 +4426,9 @@
    "file": "vod/kan_996166.json",
    "episodes": 49,
    "seasons": 1,
-   "updated": "2026-12-15 15:10",
-   "newest": "2026-12-13",
-   "oldest": "2026-08-19"
+   "updated": "2026-12-16 07:33",
+   "newest": "2026-12-15",
+   "oldest": "2026-08-20"
   },
   {
    "name": "כאן 11 - לוחמת",
@@ -4442,27 +4442,27 @@
   {
    "name": "כל הסרטונים",
    "file": "vod/yt_UCig6uBmo-4yWSJtUBGoLMAw.json",
-   "episodes": 4,
+   "episodes": 3,
    "seasons": 1,
-   "updated": "2026-12-14 16:42",
+   "updated": "2026-12-15 21:11",
    "newest": null,
    "oldest": null
   },
   {
-   "name": "Tucci in Italy | National Geographic",
+   "name": "Kingdom of the Mummies",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
-   "episodes": 4,
+   "episodes": 7,
    "seasons": 1,
-   "updated": "2026-12-14 16:27",
-   "newest": "2026-05-03",
-   "oldest": "2026-02-12"
+   "updated": "2026-12-15 20:55",
+   "newest": "2026-10-08",
+   "oldest": "2023-06-29"
   },
   {
    "name": "חדשות בעולם",
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-14 16:40",
+   "updated": "2026-12-15 21:10",
    "newest": null,
    "oldest": null
   },
