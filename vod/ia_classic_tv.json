@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-16 13:18",
+   "updated": "2026-12-17 08:09",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -379,6 +379,17 @@
        "plot": "Complete collection of the UK and international Robot Wars series produced between 1998 - 2004 and 2016 - 18, bringing robot combat to the mainstream. Includes the original (1998 - 2004) and revival (2016 - 18) UK series (including the two series of Robot Wars Extreme ) and the various international versions whih were filmed at the Robot Wars Arena in London; these are the US series Grand Champions (US cut of the UK Series 4, 2002), Extreme Warriors (2001 - 02) and Nickelodeon Robot Wars (2002), as well as Dutch Robot Wars (2001 - 03), and German Robot Wars (2002). At least one international e",
        "page": "https://archive.org/details/robot-wars-1998-2018",
        "id": "robot-wars-1998-2018",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Fantasy Island - Malcolm McDowell, Fyvush Finkel",
+       "logo": "https://archive.org/services/img/fantasy-island-1.07",
+       "url": "https://archive.org/details/fantasy-island-1.07",
+       "date": "1998-01-01",
+       "plot": "ABC broadcast",
+       "page": "https://archive.org/details/fantasy-island-1.07",
+       "id": "fantasy-island-1.07",
        "duration": null,
        "resolve": "archive"
       },
@@ -1103,17 +1114,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Murphy Brown 2-10 Candice Bergen",
-       "logo": "https://archive.org/services/img/20230323_20230323_1949",
-       "url": "https://archive.org/details/20230323_20230323_1949",
-       "date": "1988-11-14",
-       "plot": "Murphy Brown 2-10 Candice Bergen Murphy Brown is an American television sitcom created by Diane English that premiered on November 14, 1988, on CBS. The series stars Candice Bergen as the eponymous Murphy Brown, a famous investigative journalist and news anchor for FYI, a fictional CBS television newsmagazine, and later for Murphy in the Morning, a cable morning news show. The series originally ran until May 18, 1998, after airing a total of 247 episodes over ten seasons. Murphy Brown (Candice Bergen) is a recovering alcoholic who, in the show's first episode, returns to the fictional newsmaga",
-       "page": "https://archive.org/details/20230323_20230323_1949",
-       "id": "20230323_20230323_1949",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Murphy Brown - S01E01 - Respect",
        "logo": "https://archive.org/services/img/murphy-brown-s01E01-respect",
        "url": "https://archive.org/details/murphy-brown-s01E01-respect",
@@ -1319,6 +1319,17 @@
        "plot": "The Complete Series of Street Hawk Jesse Mach, a former motorcycle cop who was injured in the line of duty, is recruited for a top-secret government mission to ride Street Hawk -- a combat motorbike designed to fight crime.",
        "page": "https://archive.org/details/street-hawk-",
        "id": "street-hawk-",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The New Leave It to Beaver (Still the Beaver) [1984 - 1989] (All 101 Episodes)",
+       "logo": "https://archive.org/services/img/the-new-leave-it-to-beaver-still-the-beaver-1984-1989",
+       "url": "https://archive.org/details/the-new-leave-it-to-beaver-still-the-beaver-1984-1989",
+       "date": "1984-11-07",
+       "plot": "The Original 1957 Show: Leave It to Beaver Still the Beaver (1983 TV Movie) Beaver’s anxiety over the failure of his marriage to Kimberly, and termination from his father-in-law’s company, prompts him to return to his boyhood home. Determined to win custody of his sons, Corey and Oliver, he goes to work for Mr. Rutherford. When Kimberly gets accepted at a university in Italy, she relinquishes custody of the boys, but Beaver worries that he will prove inept at parenting. His frustration turns to panic when Corey and Oliver run away after a mild punishment. Mary Ellen and Wally learn that she is",
+       "page": "https://archive.org/details/the-new-leave-it-to-beaver-still-the-beaver-1984-1989",
+       "id": "the-new-leave-it-to-beaver-still-the-beaver-1984-1989",
        "duration": null,
        "resolve": "archive"
       },
@@ -2021,17 +2032,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Electra Woman and Dyna Girl - Return of the Sorcerer (1976)",
-       "logo": "https://archive.org/services/img/electrawomanandynagirl",
-       "url": "https://archive.org/details/electrawomanandynagirl",
-       "date": "1976-01-01",
-       "plot": "Electra Woman and Dyna Girl \"Return of the Sorcerer\" \"Return of the Sorcerer\"",
-       "page": "https://archive.org/details/electrawomanandynagirl",
-       "id": "electrawomanandynagirl",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Fawlty Towers - Complete Series 1975",
        "logo": "https://archive.org/services/img/fawlty-towers-complete-series-1975",
        "url": "https://archive.org/details/fawlty-towers-complete-series-1975",
@@ -2050,6 +2050,17 @@
        "plot": "Survivors is a British post-apocalyptic fiction drama television series created by Terry Nation and produced by Terence Dudley at the BBC , that broadcast from 1975 to 1977. It concerns the plight of a group of people who have survived an apocalyptic plague pandemic , which was accidentally released by a Chinese scientist and quickly spread across the world via air travel. Referred to as \"The Death\", the plague kills approximately 4,999 out of every 5,000 human beings on the planet within a matter of weeks of being released. The programme ran for three series and 38 episodes (series 1 and 2 co",
        "page": "https://archive.org/details/survivors-1975",
        "id": "survivors-1975",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Barbary Coast - Complete Series 1975",
+       "logo": "https://archive.org/services/img/barbary-coast-complete-series-1975",
+       "url": "https://archive.org/details/barbary-coast-complete-series-1975",
+       "date": "1975-04-04",
+       "plot": "Barbary Coast is an American television series that aired on ABC . The pilot film first aired on May 4, 1975, and the series itself premiered September 8, 1975; the last episode aired January 9, 1976. With an 1870s setting, Barbary Coast features the adventures of government agent Jeff Cable (played by William Shatner ), and his pal, conman and gambler Cash (\"Cash makes no enemies\") Conover ( Doug McClure ; played by Dennis Cole in the pilot) who is the owner of the Golden Gate Casino. The title was taken from the setting, \"a square-mile section of San Francisco called the Barbary Coast, a wid",
+       "page": "https://archive.org/details/barbary-coast-complete-series-1975",
+       "id": "barbary-coast-complete-series-1975",
        "duration": null,
        "resolve": "archive"
       },
@@ -2337,17 +2348,6 @@
        "page": "https://archive.org/details/jeannie-cartoon-series-e-01",
        "id": "jeannie-cartoon-series-e-01",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Classic Crap: 'Dusty's Trail' - Duel for Daphne",
-       "logo": "https://archive.org/services/img/Jeice_Murdered_My_Family",
-       "url": "https://archive.org/details/Jeice_Murdered_My_Family",
-       "date": "1973-01-01",
-       "plot": "Another craptastic episode of the \"Plan 9 from Outer Space\" of TV sitcoms. Well below the standards of it's time! This series ran from 1973 to 1974.",
-       "page": "https://archive.org/details/Jeice_Murdered_My_Family",
-       "id": "Jeice_Murdered_My_Family",
-       "duration": "Approx 23 Minutes",
        "resolve": "archive"
       },
       {
@@ -2642,17 +2642,6 @@
        "resolve": "archive"
       },
       {
-       "name": "1967 TV Soap: ''Love is a Many Splendored Thing'' - 1st of December 1967",
-       "logo": "https://archive.org/services/img/1967_PD_Soapie",
-       "url": "https://archive.org/details/1967_PD_Soapie",
-       "date": "1967-01-01",
-       "plot": "An episode of \"Love is a Many Splendored Thing\" from the 1st of December, 1967. This episode also features original commercials and Network IDs.",
-       "page": "https://archive.org/details/1967_PD_Soapie",
-       "id": "1967_PD_Soapie",
-       "duration": "28:37",
-       "resolve": "archive"
-      },
-      {
        "name": "Captain Scarlet : 1967 TV Series : All Episodes",
        "logo": "https://archive.org/services/img/captain-scarlet-tv-series",
        "url": "https://archive.org/details/captain-scarlet-tv-series",
@@ -2661,6 +2650,17 @@
        "page": "https://archive.org/details/captain-scarlet-tv-series",
        "id": "captain-scarlet-tv-series",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "1967 TV Soap: ''Love is a Many Splendored Thing'' - 1st of December 1967",
+       "logo": "https://archive.org/services/img/1967_PD_Soapie",
+       "url": "https://archive.org/details/1967_PD_Soapie",
+       "date": "1967-01-01",
+       "plot": "An episode of \"Love is a Many Splendored Thing\" from the 1st of December, 1967. This episode also features original commercials and Network IDs.",
+       "page": "https://archive.org/details/1967_PD_Soapie",
+       "id": "1967_PD_Soapie",
+       "duration": "28:37",
        "resolve": "archive"
       },
       {
@@ -2774,17 +2774,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jack Benny Hour (1965)",
-       "logo": "https://archive.org/services/img/JackBennyHour1965",
-       "url": "https://archive.org/details/JackBennyHour1965",
-       "date": "1965-01-01",
-       "plot": "NBC hour-long special, which was broadcast on November 13, 1965. Guests include Bob Hope, Elke Sommer, Walt Disney, and the Beach Boys. Cast: Jack Benny Bob Hope Elke Sommer Walt Disney Brian Wilson Beach Boys Dennis Wilson Beach Boys Carl Wilson Beach Boys Al Jardine Beach Boys Mike Love Beach Boys John Ireland Naomi Stevens Writers: George Balzer Hal Goldman Al Gordon Sam Perrin",
-       "page": "https://archive.org/details/JackBennyHour1965",
-       "id": "JackBennyHour1965",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Out Of The Unknown Series 1",
        "logo": "https://archive.org/services/img/come-buttercup-come-daisy",
        "url": "https://archive.org/details/come-buttercup-come-daisy",
@@ -2792,6 +2781,17 @@
        "plot": "Out of the Unknown is a British television science fiction anthology drama series , produced by the BBC and broadcast on BBC2 in four series between 1965 and 1971.",
        "page": "https://archive.org/details/come-buttercup-come-daisy",
        "id": "come-buttercup-come-daisy",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jack Benny Hour (1965)",
+       "logo": "https://archive.org/services/img/JackBennyHour1965",
+       "url": "https://archive.org/details/JackBennyHour1965",
+       "date": "1965-01-01",
+       "plot": "NBC hour-long special, which was broadcast on November 13, 1965. Guests include Bob Hope, Elke Sommer, Walt Disney, and the Beach Boys. Cast: Jack Benny Bob Hope Elke Sommer Walt Disney Brian Wilson Beach Boys Dennis Wilson Beach Boys Carl Wilson Beach Boys Al Jardine Beach Boys Mike Love Beach Boys John Ireland Naomi Stevens Writers: George Balzer Hal Goldman Al Gordon Sam Perrin",
+       "page": "https://archive.org/details/JackBennyHour1965",
+       "id": "JackBennyHour1965",
        "duration": null,
        "resolve": "archive"
       },
@@ -5418,17 +5418,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bonanza - Silent Thunder",
-       "logo": "https://archive.org/services/img/Bonanza_-_Silent_Thunder",
-       "url": "https://archive.org/details/Bonanza_-_Silent_Thunder",
-       "date": null,
-       "plot": "Set in Nevada in the 1860's, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and",
-       "page": "https://archive.org/details/Bonanza_-_Silent_Thunder",
-       "id": "Bonanza_-_Silent_Thunder",
-       "duration": "49:20",
-       "resolve": "archive"
-      },
-      {
        "name": "The Bob Newhart Show",
        "logo": "https://archive.org/services/img/TheBobNewhartShow",
        "url": "https://archive.org/details/TheBobNewhartShow",
@@ -5437,6 +5426,17 @@
        "page": "https://archive.org/details/TheBobNewhartShow",
        "id": "TheBobNewhartShow",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bonanza - Silent Thunder",
+       "logo": "https://archive.org/services/img/Bonanza_-_Silent_Thunder",
+       "url": "https://archive.org/details/Bonanza_-_Silent_Thunder",
+       "date": null,
+       "plot": "Set in Nevada in the 1860's, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and",
+       "page": "https://archive.org/details/Bonanza_-_Silent_Thunder",
+       "id": "Bonanza_-_Silent_Thunder",
+       "duration": "49:20",
        "resolve": "archive"
       },
       {
@@ -5737,17 +5737,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bonanza - Feet Of Clay",
-       "logo": "https://archive.org/services/img/Bonanza-FeetOfClay",
-       "url": "https://archive.org/details/Bonanza-FeetOfClay",
-       "date": null,
-       "plot": "Set in Nevada in the 1860s, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and ",
-       "page": "https://archive.org/details/Bonanza-FeetOfClay",
-       "id": "Bonanza-FeetOfClay",
-       "duration": "49:23",
-       "resolve": "archive"
-      },
-      {
        "name": "Doctor Who S04 (1966-1967)",
        "logo": "https://archive.org/services/img/doctorwho_s04",
        "url": "https://archive.org/details/doctorwho_s04",
@@ -5756,6 +5745,17 @@
        "page": "https://archive.org/details/doctorwho_s04",
        "id": "doctorwho_s04",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bonanza - Feet Of Clay",
+       "logo": "https://archive.org/services/img/Bonanza-FeetOfClay",
+       "url": "https://archive.org/details/Bonanza-FeetOfClay",
+       "date": null,
+       "plot": "Set in Nevada in the 1860s, Bonanza chronicled the adventures of the Cartwright family who owned a large ranch called The Ponderosa. Ben Cartwright and his three sons, Adam, Hoss, and Joe fought for what was just and decent in a time where lawlessness was common. The widowed patriarch Ben Cartwright had three sons, each by a different wife: the oldest was the urbane architect Adam Cartwright, who built the ranch house. The second was the warm and lovable giant Eric, better known by his nickname \"Hoss.\" And the youngest was the hotheaded and impetuous Joseph or \"Little Joe.\" They all lived and ",
+       "page": "https://archive.org/details/Bonanza-FeetOfClay",
+       "id": "Bonanza-FeetOfClay",
+       "duration": "49:23",
        "resolve": "archive"
       },
       {
@@ -6188,17 +6188,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Sharp Shootin' Annie",
-       "logo": "https://archive.org/services/img/Annie_Oakley_Sharp_Shootin_Annie",
-       "url": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
-       "date": null,
-       "plot": "Annie Oakley Ep. Sharp Shootin' Annie",
-       "page": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
-       "id": "Annie_Oakley_Sharp_Shootin_Annie",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Avengers - Complete Season 4 (24 Episodes) (restored, colorized) (1966, TV series)",
        "logo": "https://archive.org/services/img/the-avengers-s-4e-1",
        "url": "https://archive.org/details/the-avengers-s-4e-1",
@@ -6206,6 +6195,17 @@
        "plot": "The Avengers is a British espionage television series, created in 1961, that ran for 161 episodes until 1969. It initially focused on David Keel (Ian Hendry), aided by John Steed (Patrick Macnee). Hendry left after the first series; Steed then became the main character, partnered with a succession of assistants. His most famous assistants were intelligent, stylish, and assertive women: Cathy Gale (Honor Blackman), Emma Peel (Diana Rigg), and Tara King (Linda Thorson). Dresses and suits for the series were made by Pierre Cardin. The Avengers was shown in more than 90 countries. ITV produced a s",
        "page": "https://archive.org/details/the-avengers-s-4e-1",
        "id": "the-avengers-s-4e-1",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Sharp Shootin' Annie",
+       "logo": "https://archive.org/services/img/Annie_Oakley_Sharp_Shootin_Annie",
+       "url": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
+       "date": null,
+       "plot": "Annie Oakley Ep. Sharp Shootin' Annie",
+       "page": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie",
+       "id": "Annie_Oakley_Sharp_Shootin_Annie",
        "duration": null,
        "resolve": "archive"
       },
@@ -6914,6 +6914,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ALF (Complete Series)",
+       "logo": "https://archive.org/services/img/alf-complete",
+       "url": "https://archive.org/details/alf-complete",
+       "date": null,
+       "plot": "Every Episode of ALF (1986-1990)",
+       "page": "https://archive.org/details/alf-complete",
+       "id": "alf-complete",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "BATMAN S3 E1 \"Enter Batgirl, Exit Penguin\"",
        "logo": "https://archive.org/services/img/batman31",
        "url": "https://archive.org/details/batman31",
@@ -6932,17 +6943,6 @@
        "plot": "First episode of the 1958 British television series \"H.G. Wells' The Invisible Man\". Not really anything to do with the Novel, the series is a fantasy-espionage series - like Danger Man or the Avengers with the added invisibility gimick.",
        "page": "https://archive.org/details/InvisibleMan-SecretExperiment1958",
        "id": "InvisibleMan-SecretExperiment1958",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ALF (Complete Series)",
-       "logo": "https://archive.org/services/img/alf-complete",
-       "url": "https://archive.org/details/alf-complete",
-       "date": null,
-       "plot": "Every Episode of ALF (1986-1990)",
-       "page": "https://archive.org/details/alf-complete",
-       "id": "alf-complete",
        "duration": null,
        "resolve": "archive"
       },
@@ -7090,6 +7090,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Golden Palace",
+       "logo": "https://archive.org/services/img/the-golden-palace",
+       "url": "https://archive.org/details/the-golden-palace",
+       "date": null,
+       "plot": "The Golden Palace is an American sitcom television series produced as a sequel to The Golden Girls without Bea Arthur, that originally aired on CBS from September 1992 to May 1993. Not as popular as its predecessor, the series aired for a single 24-episode season and was cancelled by CBS. The Golden Palace begins where The Golden Girls had ended, in the quartet's now-sold Miami house. With Dorothy Zbornak having married and left in the previous series finale, the three remaining roommates (Sophia Petrillo, Rose Nylund, and Blanche Devereaux) decide to invest in a Miami hotel that is up for sal",
+       "page": "https://archive.org/details/the-golden-palace",
+       "id": "the-golden-palace",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Jed Buys Stock",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep05_Jed_Buys_Stock",
@@ -7112,6 +7123,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Green Hornet",
+       "logo": "https://archive.org/services/img/GreenHornetTV",
+       "url": "https://archive.org/details/GreenHornetTV",
+       "date": null,
+       "plot": "Episodes of the classic TV series \"Green Hornet\"",
+       "page": "https://archive.org/details/GreenHornetTV",
+       "id": "GreenHornetTV",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Vegas$ - Season 2 - TV Series - MP4",
        "logo": "https://archive.org/services/img/vegas-season-2-tv-series-mp4",
        "url": "https://archive.org/details/vegas-season-2-tv-series-mp4",
@@ -7130,17 +7152,6 @@
        "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 01 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_01",
        "id": "The_Mickey_Rooney_Show_Misc_ep_01",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Green Hornet",
-       "logo": "https://archive.org/services/img/GreenHornetTV",
-       "url": "https://archive.org/details/GreenHornetTV",
-       "date": null,
-       "plot": "Episodes of the classic TV series \"Green Hornet\"",
-       "page": "https://archive.org/details/GreenHornetTV",
-       "id": "GreenHornetTV",
        "duration": null,
        "resolve": "archive"
       },
@@ -7211,6 +7222,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Newhart Season 1",
+       "logo": "https://archive.org/services/img/NewhartSeries",
+       "url": "https://archive.org/details/NewhartSeries",
+       "date": null,
+       "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
+       "page": "https://archive.org/details/NewhartSeries",
+       "id": "NewhartSeries",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Big Grandma",
        "logo": "https://archive.org/services/img/Dragnet_The_BigGrandma",
        "url": "https://archive.org/details/Dragnet_The_BigGrandma",
@@ -7229,17 +7251,6 @@
        "plot": "The Twilight Zone is an American media franchise based on the anthology television series created by Rod Serling in which characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\". The episodes are in various genres, including fantasy, science fiction, absurdism, dystopian fiction, suspense, horror, supernatural drama, black comedy, and psychological thriller, frequently concluding with a macabre or unexpected twist, and usually with a moral. A popular and critical success, it introduced many Americans to common science ",
        "page": "https://archive.org/details/the-twilight-zone-s-3e-1-colorized-720p-hd",
        "id": "the-twilight-zone-s-3e-1-colorized-720p-hd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Newhart Season 1",
-       "logo": "https://archive.org/services/img/NewhartSeries",
-       "url": "https://archive.org/details/NewhartSeries",
-       "date": null,
-       "plot": "Newhart is an American television sitcom which aired on from October 25, 1982, to May 21, 1990. The series starred comedian Bob Newhart and actress Mary Frann as an author and wife who owned and operated an inn located in a small, rural Vermont town that was home to many eccentric characters. Premise: Bob Newhart plays Dick Loudon, an author of do-it-yourself books and travel books (including \"Many Moods Of Minnesota\" and \"Captivating Kansas\".) He and his wife Joanna move from New York City to a small, unnamed town in rural Vermont (most likely Norwich) to operate the 200-year-old Stratford In",
-       "page": "https://archive.org/details/NewhartSeries",
-       "id": "NewhartSeries",
        "duration": null,
        "resolve": "archive"
       },
@@ -7651,17 +7662,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Golden Palace",
-       "logo": "https://archive.org/services/img/the-golden-palace",
-       "url": "https://archive.org/details/the-golden-palace",
-       "date": null,
-       "plot": "The Golden Palace is an American sitcom television series produced as a sequel to The Golden Girls without Bea Arthur, that originally aired on CBS from September 1992 to May 1993. Not as popular as its predecessor, the series aired for a single 24-episode season and was cancelled by CBS. The Golden Palace begins where The Golden Girls had ended, in the quartet's now-sold Miami house. With Dorothy Zbornak having married and left in the previous series finale, the three remaining roommates (Sophia Petrillo, Rose Nylund, and Blanche Devereaux) decide to invest in a Miami hotel that is up for sal",
-       "page": "https://archive.org/details/the-golden-palace",
-       "id": "the-golden-palace",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Thriller (1960) - Complete Series",
        "logo": "https://archive.org/services/img/s-01-e-26-papa-benjamin",
        "url": "https://archive.org/details/s-01-e-26-papa-benjamin",
@@ -7750,6 +7750,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Avengers - Complete Season 5 (24 Episodes) (restored, in color) (1967, TV series)",
+       "logo": "https://archive.org/services/img/the-avengers-s-5e-1-restored-720p-hd",
+       "url": "https://archive.org/details/the-avengers-s-5e-1-restored-720p-hd",
+       "date": null,
+       "plot": "The Avengers is a British espionage television series, created in 1961, that ran for 161 episodes until 1969. It initially focused on David Keel (Ian Hendry), aided by John Steed (Patrick Macnee). Hendry left after the first series; Steed then became the main character, partnered with a succession of assistants. His most famous assistants were intelligent, stylish, and assertive women: Cathy Gale (Honor Blackman), Emma Peel (Diana Rigg), and Tara King (Linda Thorson). Dresses and suits for the series were made by Pierre Cardin. The Avengers was shown in more than 90 countries. ITV produced a s",
+       "page": "https://archive.org/details/the-avengers-s-5e-1-restored-720p-hd",
+       "id": "the-avengers-s-5e-1-restored-720p-hd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "1958 NFL Championship",
        "logo": "https://archive.org/services/img/1958NflChampionship",
        "url": "https://archive.org/details/1958NflChampionship",
@@ -7769,17 +7780,6 @@
        "page": "https://archive.org/details/DragnetTheBigMother",
        "id": "DragnetTheBigMother",
        "duration": "25:32",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Avengers - Complete Season 5 (24 Episodes) (restored, in color) (1967, TV series)",
-       "logo": "https://archive.org/services/img/the-avengers-s-5e-1-restored-720p-hd",
-       "url": "https://archive.org/details/the-avengers-s-5e-1-restored-720p-hd",
-       "date": null,
-       "plot": "The Avengers is a British espionage television series, created in 1961, that ran for 161 episodes until 1969. It initially focused on David Keel (Ian Hendry), aided by John Steed (Patrick Macnee). Hendry left after the first series; Steed then became the main character, partnered with a succession of assistants. His most famous assistants were intelligent, stylish, and assertive women: Cathy Gale (Honor Blackman), Emma Peel (Diana Rigg), and Tara King (Linda Thorson). Dresses and suits for the series were made by Pierre Cardin. The Avengers was shown in more than 90 countries. ITV produced a s",
-       "page": "https://archive.org/details/the-avengers-s-5e-1-restored-720p-hd",
-       "id": "the-avengers-s-5e-1-restored-720p-hd",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8212,6 +8212,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Galactica 1980",
+       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "date": null,
+       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
+       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Big Break",
        "logo": "https://archive.org/services/img/Dragnet_TheBigBreak",
        "url": "https://archive.org/details/Dragnet_TheBigBreak",
@@ -8252,17 +8263,6 @@
        "plot": "Beverly Hillbillies Ep 29 The Clampetts And The Dodgers",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep29_The_Clampetts_And_The_Dodgers",
        "id": "Beverly_Hillbillies_Ep29_The_Clampetts_And_The_Dodgers",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Galactica 1980",
-       "logo": "https://archive.org/services/img/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "url": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "date": null,
-       "plot": "Galactica 1980 is an American science fiction television series and a spin-off from the original Battlestar Galactica television series. It was first broadcast on ABC in the United States from January 27 to May 4, 1980, lasting for 10 episodes. Copyright Disclaimer Under Section 107 of the Copyright Act 1976, allowance is made for “fair use” for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing. Non-profit, educational or personal use tips the balance in favor of fair use",
-       "page": "https://archive.org/details/s-02-e-07-e-08-tha-night-the-cylons-landed",
-       "id": "s-02-e-07-e-08-tha-night-the-cylons-landed",
        "duration": null,
        "resolve": "archive"
       },
@@ -8949,6 +8949,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Outer Limits – Complete Season 2 (17 Episodes) (restored, colorized) (1964, TV Series)",
+       "logo": "https://archive.org/services/img/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "url": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "date": null,
+       "plot": "The Outer Limits is an American television series that was broadcast on ABC . It is often compared to The Twilight Zone , but with a greater emphasis on science fiction stories (rather than stories of fantasy or the supernatural ). It is an anthology of self-contained episodes, sometimes with plot twists at their ends. In 1997, the episode \" The Zanti Misfits \" was ranked #98 on TV Guide's 100 Greatest Episodes of All Time. It was revived in 1995 , until its cancellation in 2002. In April 2019, a new revival was stated to be in development at a premium cable network. (Source: Wikipedia)",
+       "page": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "id": "the-outer-limits-s-2e-3-1964-colorized-576p-sd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Alien Nation (1989) Complete Series",
        "logo": "https://archive.org/services/img/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
        "url": "https://archive.org/details/alien-nation-1989-s-01-e-01-alien-nation-the-tv-movie-ai-upscale-1440p-mister-cooper",
@@ -9169,17 +9180,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Outer Limits – Complete Season 2 (17 Episodes) (restored, colorized) (1964, TV Series)",
-       "logo": "https://archive.org/services/img/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "url": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "date": null,
-       "plot": "The Outer Limits is an American television series that was broadcast on ABC . It is often compared to The Twilight Zone , but with a greater emphasis on science fiction stories (rather than stories of fantasy or the supernatural ). It is an anthology of self-contained episodes, sometimes with plot twists at their ends. In 1997, the episode \" The Zanti Misfits \" was ranked #98 on TV Guide's 100 Greatest Episodes of All Time. It was revived in 1995 , until its cancellation in 2002. In April 2019, a new revival was stated to be in development at a premium cable network. (Source: Wikipedia)",
-       "page": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "id": "the-outer-limits-s-2e-3-1964-colorized-576p-sd",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dragnet: The Big Hate",
        "logo": "https://archive.org/services/img/DragnetTheBigHate",
        "url": "https://archive.org/details/DragnetTheBigHate",
@@ -9320,6 +9320,17 @@
        "page": "https://archive.org/details/VOICE_YBYL",
        "id": "VOICE_YBYL",
        "duration": "29:29",
+       "resolve": "archive"
+      },
+      {
+       "name": "A Prairie Home Companion with Garrison Keillor (April 26, 1986)",
+       "logo": "https://archive.org/services/img/APrairieHomeCompanionWithGarrisonKeillorApril261986Pt.1",
+       "url": "https://archive.org/details/APrairieHomeCompanionWithGarrisonKeillorApril261986Pt.1",
+       "date": null,
+       "plot": "Here is a classic episode of Prairie Home Companion from 1986, hosted by Garrison Keillor and featuring some hilarious local radio advertising, comedy, fiddling, and singing.",
+       "page": "https://archive.org/details/APrairieHomeCompanionWithGarrisonKeillorApril261986Pt.1",
+       "id": "APrairieHomeCompanionWithGarrisonKeillorApril261986Pt.1",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9587,6 +9598,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ONLY WHEN I LAUGH (1979-82) (Full Series)",
+       "logo": "https://archive.org/services/img/only-when-i-laugh-1979-82",
+       "url": "https://archive.org/details/only-when-i-laugh-1979-82",
+       "date": null,
+       "plot": "A rather naive, middle-class man is admitted to a hospital ward and finds that he is sharing it with a working-class layabout and an upper-class hypochondriac. All three of them cause headaches for the hospital staff.",
+       "page": "https://archive.org/details/only-when-i-laugh-1979-82",
+       "id": "only-when-i-laugh-1979-82",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Love That Bob : Bob Goes Bird Watching",
        "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
        "url": "https://archive.org/details/Love_That_Bob_Ep4x26_Bob_Goes_Bird_Watching",
@@ -9649,17 +9671,6 @@
        "plot": "Somewhat correct drama on last months of Stalins rule and life.",
        "page": "https://archive.org/details/Plathouse90-ThePlotToKillStalinPart1",
        "id": "Plathouse90-ThePlotToKillStalinPart1",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "ONLY WHEN I LAUGH (1979-82) (Full Series)",
-       "logo": "https://archive.org/services/img/only-when-i-laugh-1979-82",
-       "url": "https://archive.org/details/only-when-i-laugh-1979-82",
-       "date": null,
-       "plot": "A rather naive, middle-class man is admitted to a hospital ward and finds that he is sharing it with a working-class layabout and an upper-class hypochondriac. All three of them cause headaches for the hospital staff.",
-       "page": "https://archive.org/details/only-when-i-laugh-1979-82",
-       "id": "only-when-i-laugh-1979-82",
        "duration": null,
        "resolve": "archive"
       },
@@ -10500,6 +10511,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Moonlighting S01",
+       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
+       "url": "https://archive.org/details/moonlighting-season-1-e-01",
+       "date": null,
+       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
+       "page": "https://archive.org/details/moonlighting-season-1-e-01",
+       "id": "moonlighting-season-1-e-01",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "One Step Beyond S1 E3 EMERGENCY ONLY",
        "logo": "https://archive.org/services/img/S1E3EMERGENCYONLY",
        "url": "https://archive.org/details/S1E3EMERGENCYONLY",
@@ -10584,17 +10606,6 @@
        "plot": "E01: A detective, believed to have been killed, is given a new face and identity and is armed with an artificially intelligent super car. E02: Michael Knight seeks justice and revenge as he goes after the clever industrial saboteurs who murdered his partner.",
        "page": "https://archive.org/details/knight.-rider.-s-01-e-01-e-02.-blu-ray.-1080p.-ac-3.-h-265-d-3g",
        "id": "knight.-rider.-s-01-e-01-e-02.-blu-ray.-1080p.-ac-3.-h-265-d-3g",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Moonlighting S01",
-       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
-       "url": "https://archive.org/details/moonlighting-season-1-e-01",
-       "date": null,
-       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
-       "page": "https://archive.org/details/moonlighting-season-1-e-01",
-       "id": "moonlighting-season-1-e-01",
        "duration": null,
        "resolve": "archive"
       },
@@ -11046,17 +11057,6 @@
        "plot": "Captain N: The Game Master - Season 2 - MKV Captain N: The Game Master is an American–Canadian animated television series that aired on television from 1989 to 1991 as part of the Saturday morning cartoon lineup on NBC. The show was produced by DIC Animation City and incorporated elements from many of the most popular video games of the time from the Japanese company Nintendo. There was also a comic book version by Valiant Comics, despite only featuring characters from games produced by Nintendo. The show is also part of an hour-long block in Season 2 with The Adventures of Super Mario Bros. 3",
        "page": "https://archive.org/details/captain-n-the-game-master-season-2-mkv",
        "id": "captain-n-the-game-master-season-2-mkv",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Mickey Rooney Show Misc 17",
-       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_17",
-       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_17",
-       "date": null,
-       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 17 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
-       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_17",
-       "id": "The_Mickey_Rooney_Show_Misc_ep_17",
        "duration": null,
        "resolve": "archive"
       }
