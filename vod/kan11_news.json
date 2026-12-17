@@ -6,11 +6,20 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-actual/p-11544/",
    "series_id": "11544",
-   "updated": "2026-12-16 07:43",
+   "updated": "2026-12-17 01:49",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "מהדורת כאן חדשות | 16.12.2026",
+       "logo": "https://www.kan.org.il/media/usmlqhtl/whatsapp-image-2026-12-16-at-2030.jpg",
+       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2275737/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
+       "date": "2026-12-16",
+       "plot": "מהדורת החדשות המרכזית של כאן 11 עם נבחרת הכתבים והפרשנים של כאן חדשות. הפרסומים הראשונים, הכותרות החמות וכל הפרשנויות לצד כתבות מגזין ופינות קבועות.",
+       "page": "https://www.kan.org.il/content/kan/kan-actual/p-11544/1131087/",
+       "id": "1131087"
+      },
       {
        "name": "מהדורת כאן חדשות | 15.12.2026",
        "logo": "https://www.kan.org.il/media/upif4m4g/מהדורת-כאן-חדשות.jpg",

@@ -1,6 +1,6 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-16 20:00",
+ "updated": "2026-12-17 01:55",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
@@ -23,10 +23,10 @@
   {
    "name": "כאן 11 - המהדורה המרכזית",
    "file": "vod/kan11_news.json",
-   "episodes": 2302,
+   "episodes": 2303,
    "seasons": 1,
-   "updated": "2026-12-16 07:43",
-   "newest": "2026-12-15",
+   "updated": "2026-12-17 01:49",
+   "newest": "2026-12-16",
    "oldest": "2017-11-28"
   },
   {
@@ -1598,10 +1598,10 @@
   {
    "name": "כאן 11 - מהצד השני עם גיא זהר",
    "file": "vod/kan_12463.json",
-   "episodes": 1755,
+   "episodes": 1756,
    "seasons": 3,
-   "updated": "2026-12-16 07:43",
-   "newest": "2026-12-15",
+   "updated": "2026-12-17 01:49",
+   "newest": "2026-12-16",
    "oldest": "2019-02-17"
   },
   {
@@ -4172,9 +4172,9 @@
   {
    "name": "כאן 11 - סיפורי המהדורה",
    "file": "vod/kan_963853.json",
-   "episodes": 777,
+   "episodes": 778,
    "seasons": 2,
-   "updated": "2026-12-16 19:55",
+   "updated": "2026-12-17 01:51",
    "newest": "2026-12-16",
    "oldest": "2024-09-18"
   },
