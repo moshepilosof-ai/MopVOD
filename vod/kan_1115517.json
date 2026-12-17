@@ -6,78 +6,8 @@
    "source": "kan.org.il",
    "program_url": "https://www.kan.org.il/content/kan/kan-11/p-1115517/",
    "series_id": "1115517",
-   "updated": "2026-12-15 15:11",
-   "sub_categories": [
-    {
-     "name": "עונה 1",
-     "channels": [
-      {
-       "name": "ברקוני – המדריך לאנושות",
-       "logo": "https://www.kan.org.il/media/ncpfpjvb/barkuny-s01e05_clean_for_promo00_11_50_20still002.jpg",
-       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261557/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-03",
-       "plot": "כדי להבין למה בני האדם לא מפסיקים להילחם זה בזה – ברקוני מתגייס לצבא. בערד, נחשף סוד אפל ומביך מעברו של אלון הצלם",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/s1/1115523/",
-       "id": "1115523",
-       "season": 1
-      },
-      {
-       "name": "ברקוני - המדריך לאנושות | דו״ח 004 - זוגיות",
-       "logo": "https://www.kan.org.il/media/yranfwt1/s0533805_youtube00_19_14_09still003jpg.jpeg",
-       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261556/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-03",
-       "plot": "סדרה חדשה בכיכובו של החייזר האדום וגס הרוח. הפעם: ברקוני משתגע מהצורך המוזר של בני האדם לחיות יחד, ופותח קליניקה לפרידות. בינתיים, החברה החדשה של אביתר מעלה סימני שאלה אצל מחסובק ואלון",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/s1/1115522/",
-       "id": "1115522",
-       "season": 1
-      },
-      {
-       "name": "ברקוני - המדריך לאנושות | דו״ח 003 - גוף",
-       "logo": "https://www.kan.org.il/media/2siggqu5/artboard-1.jpg",
-       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261555/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-03",
-       "plot": "כדי להבין איך פועל הגוף האנושי הפרימיטיבי, ברקוני מחליף גוף עם אדם שרירותי לגמרי, אגם רודברג. כשאביתר שובר את היד, הצוות נאלץ לחפש במאי חדש",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/s1/1115521/",
-       "id": "1115521",
-       "season": 1
-      },
-      {
-       "name": "ברקוני - המדריך לאנושות | דו״ח 002 - אומנות",
-       "logo": "https://www.kan.org.il/media/iulhlges/לאתר.jpg",
-       "url": "https://kancdn.cdns.avcom-bezeq.tv/webcache/gorigin/hls/oil/kancdn/vod/2261554/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-03",
-       "plot": "ברקוני לא מבין את ההגיון ב''אמנות'' ומנסה לכתוב את השיר הכי טוב אי פעם. בינתיים, אביתר, מחסובק ואלון מארחים את מירי מסיקה ונתקלים בקשיים לא צפויים",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/s1/1115520/",
-       "id": "1115520",
-       "season": 1
-      },
-      {
-       "name": "ברקוני – המדריך לאנושות | פרק 1 - כסף",
-       "logo": "https://www.kan.org.il/media/ocljxolr/טאמבנייל-אתר.png",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2261553/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-03",
-       "plot": "ברקוני מנסה להבין מה פשר האובססיה של בני האנוש לכסף ואיך אפשר להרוויח ממנו כמה שיותר?",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/s1/1115518/",
-       "id": "1115518",
-       "season": 1
-      }
-     ]
-    },
-    {
-     "name": "כל הפרקים",
-     "channels": [
-      {
-       "name": "ברקוני | טריילר",
-       "logo": "https://www.kan.org.il/media/j1ah3bsm/1920x1080-with-logo_ברקוני.jpg",
-       "url": "https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2264089/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4",
-       "date": "2026-11-12",
-       "plot": "כאן נבוך להציג: חייזר אדום וגס רוח יראה לנו עד כמה עלובה האנושות",
-       "page": "https://www.kan.org.il/content/kan/kan-11/p-1115517/1118539/",
-       "id": "1118539"
-      }
-     ]
-    }
-   ]
+   "updated": "2026-12-17 19:58",
+   "sub_categories": []
   }
  ]
 }
