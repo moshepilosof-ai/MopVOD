@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-17 08:09",
+   "updated": "2026-12-18 07:43",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3479,17 +3479,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Vampire Circus 1972",
-       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
-       "url": "https://archive.org/details/vampire-circus-1972_202406",
-       "date": "1972-01-01",
-       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
-       "page": "https://archive.org/details/vampire-circus-1972_202406",
-       "id": "vampire-circus-1972_202406",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Season Of The Witch 1972",
        "logo": "https://archive.org/services/img/season-of-the-witch-1972",
        "url": "https://archive.org/details/season-of-the-witch-1972",
@@ -3596,6 +3585,17 @@
        "plot": "A cursed man searches for a cure to his monstrous condition by visiting the grandson of the infamous Dr. Jekyll.",
        "page": "https://archive.org/details/dr-jekyll-vs-the-werewolf-1972",
        "id": "dr-jekyll-vs-the-werewolf-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Vampire Circus 1972",
+       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
+       "url": "https://archive.org/details/vampire-circus-1972_202406",
+       "date": "1972-01-01",
+       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
+       "page": "https://archive.org/details/vampire-circus-1972_202406",
+       "id": "vampire-circus-1972_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -3809,17 +3809,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Night Evelyn Came Out Of The Grave 1971",
-       "logo": "https://archive.org/services/img/the-night-evelyn-came-out-of-the-grave-1971_202407",
-       "url": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
-       "date": "1971-01-01",
-       "plot": "A rich, mentally-unstable man - with a penchant for playing deadly S&M games with women who resemble his dead wife - sparks off a chain of bizarre events after getting remarried.",
-       "page": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
-       "id": "the-night-evelyn-came-out-of-the-grave-1971_202407",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Werewolf Vs The Vampire Woman 1971",
        "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
        "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
@@ -3827,6 +3816,17 @@
        "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
        "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
        "id": "the-werewolf-vs-the-vampire-woman_202407",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Night Evelyn Came Out Of The Grave 1971",
+       "logo": "https://archive.org/services/img/the-night-evelyn-came-out-of-the-grave-1971_202407",
+       "url": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
+       "date": "1971-01-01",
+       "plot": "A rich, mentally-unstable man - with a penchant for playing deadly S&M games with women who resemble his dead wife - sparks off a chain of bizarre events after getting remarried.",
+       "page": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
+       "id": "the-night-evelyn-came-out-of-the-grave-1971_202407",
        "duration": null,
        "resolve": "archive"
       },
@@ -4155,17 +4155,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Night Of The Living Dead ( 1968) English FULL HD",
-       "logo": "https://archive.org/services/img/night-of-the-living-dead-1968-english",
-       "url": "https://archive.org/details/night-of-the-living-dead-1968-english",
-       "date": "1968-01-01",
-       "plot": "",
-       "page": "https://archive.org/details/night-of-the-living-dead-1968-english",
-       "id": "night-of-the-living-dead-1968-english",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Night of the Living Dead",
        "logo": "https://archive.org/services/img/Night_of_the_Living_Dead_AVI",
        "url": "https://archive.org/details/Night_of_the_Living_Dead_AVI",
@@ -4174,6 +4163,17 @@
        "page": "https://archive.org/details/Night_of_the_Living_Dead_AVI",
        "id": "Night_of_the_Living_Dead_AVI",
        "duration": "1:36:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "Night Of The Living Dead ( 1968) English FULL HD",
+       "logo": "https://archive.org/services/img/night-of-the-living-dead-1968-english",
+       "url": "https://archive.org/details/night-of-the-living-dead-1968-english",
+       "date": "1968-01-01",
+       "plot": "",
+       "page": "https://archive.org/details/night-of-the-living-dead-1968-english",
+       "id": "night-of-the-living-dead-1968-english",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -4837,17 +4837,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Gorgon (1964)",
-       "logo": "https://archive.org/services/img/the.-gorgon.-1964",
-       "url": "https://archive.org/details/the.-gorgon.-1964",
-       "date": "1964-01-01",
-       "plot": "The Gorgon is a renowned British horror film directed by Terence Fisher and released on October 18, 1964 . It features notable performances from Peter Cushing , Christopher Lee , and Barbara Shelley , and is part of the iconic Hammer Film Productions. Set in a small village in Germany in 1910 , the narrative revolves around a series of mysterious murders, with victims turned to stone. Central to the story is Megeara , a Gorgon, whose gaze can petrify those who look upon her. The local doctor, Dr. Namaroff (played by Cushing), is embroiled in the murders, prompting Paul Heitz (Richard Pasco) to",
-       "page": "https://archive.org/details/the.-gorgon.-1964",
-       "id": "the.-gorgon.-1964",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Last Man on Earth (1964)",
        "logo": "https://archive.org/services/img/the-last-man-on-earth-1964_20251031",
        "url": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
@@ -4855,6 +4844,17 @@
        "plot": "The Last Man on Earth is a 1964 post-apocalyptic science fiction horror film based on the 1954 novel I Am Legend by Richard Matheson. It follows Dr. Robert Morgan as the sole survivor of a plague that has turned humanity into vampiric creatures. He spends his days hunting these undead beings while grappling with loneliness and the memories of his deceased wife and daughter, ultimately facing a tragic confrontation with a group of infected survivors.",
        "page": "https://archive.org/details/the-last-man-on-earth-1964_20251031",
        "id": "the-last-man-on-earth-1964_20251031",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Gorgon (1964)",
+       "logo": "https://archive.org/services/img/the.-gorgon.-1964",
+       "url": "https://archive.org/details/the.-gorgon.-1964",
+       "date": "1964-01-01",
+       "plot": "The Gorgon is a renowned British horror film directed by Terence Fisher and released on October 18, 1964 . It features notable performances from Peter Cushing , Christopher Lee , and Barbara Shelley , and is part of the iconic Hammer Film Productions. Set in a small village in Germany in 1910 , the narrative revolves around a series of mysterious murders, with victims turned to stone. Central to the story is Megeara , a Gorgon, whose gaze can petrify those who look upon her. The local doctor, Dr. Namaroff (played by Cushing), is embroiled in the murders, prompting Paul Heitz (Richard Pasco) to",
+       "page": "https://archive.org/details/the.-gorgon.-1964",
+       "id": "the.-gorgon.-1964",
        "duration": null,
        "resolve": "archive"
       },
@@ -6294,17 +6294,6 @@
        "resolve": "archive"
       },
       {
-       "name": "It Conquered the World",
-       "logo": "https://archive.org/services/img/HowItConqueredTheWorld",
-       "url": "https://archive.org/details/HowItConqueredTheWorld",
-       "date": "1956-01-01",
-       "plot": "Title: It Conquered the World Summary: A well meaning scientist guides an alien monster to Earth from Venus, so that he can rid mankind of feelings and emotions - but only death and sorrow results. Directed by: Roger Corman Actors: Peter Graves, Beverly Garland, Lee Van Cleef Production Company: Sunset Productions (III) Release Date: 15 July 1956 (USA) Aspect Ratio: 1.37 : 1 One of several remaining members of its race, an alien from Venus is guided to Earth by disgruntled scientist Tom Anderson, who tells it which humans it should attach mind control devices to. Among them is his old friend, ",
-       "page": "https://archive.org/details/HowItConqueredTheWorld",
-       "id": "HowItConqueredTheWorld",
-       "duration": "1:09:01",
-       "resolve": "archive"
-      },
-      {
        "name": "Invasion of the Body Snatchers (1956)",
        "logo": "https://archive.org/services/img/invasion-of-the-body-snatchers-1956_202511",
        "url": "https://archive.org/details/invasion-of-the-body-snatchers-1956_202511",
@@ -6313,6 +6302,17 @@
        "page": "https://archive.org/details/invasion-of-the-body-snatchers-1956_202511",
        "id": "invasion-of-the-body-snatchers-1956_202511",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "It Conquered the World",
+       "logo": "https://archive.org/services/img/HowItConqueredTheWorld",
+       "url": "https://archive.org/details/HowItConqueredTheWorld",
+       "date": "1956-01-01",
+       "plot": "Title: It Conquered the World Summary: A well meaning scientist guides an alien monster to Earth from Venus, so that he can rid mankind of feelings and emotions - but only death and sorrow results. Directed by: Roger Corman Actors: Peter Graves, Beverly Garland, Lee Van Cleef Production Company: Sunset Productions (III) Release Date: 15 July 1956 (USA) Aspect Ratio: 1.37 : 1 One of several remaining members of its race, an alien from Venus is guided to Earth by disgruntled scientist Tom Anderson, who tells it which humans it should attach mind control devices to. Among them is his old friend, ",
+       "page": "https://archive.org/details/HowItConqueredTheWorld",
+       "id": "HowItConqueredTheWorld",
+       "duration": "1:09:01",
        "resolve": "archive"
       },
       {
@@ -8623,17 +8623,6 @@
        "resolve": "archive"
       },
       {
-       "name": "I Bury The Living (1958)",
-       "logo": "https://archive.org/services/img/IBuryTheLiving1958",
-       "url": "https://archive.org/details/IBuryTheLiving1958",
-       "date": null,
-       "plot": "From IMDB: A newly appointed cemetary chairman discovers that, merely by inserting a black pin into a wall-sized map of the cemetary, he can cause the death of the plot's owner. Richard Boone stars.",
-       "page": "https://archive.org/details/IBuryTheLiving1958",
-       "id": "IBuryTheLiving1958",
-       "duration": "1:17:01",
-       "resolve": "archive"
-      },
-      {
        "name": "I Eat Your Skin (1970)",
        "logo": "https://archive.org/services/img/IEatYourSkin1970",
        "url": "https://archive.org/details/IEatYourSkin1970",
@@ -8642,6 +8631,17 @@
        "page": "https://archive.org/details/IEatYourSkin1970",
        "id": "IEatYourSkin1970",
        "duration": "1:20:49",
+       "resolve": "archive"
+      },
+      {
+       "name": "I Bury The Living (1958)",
+       "logo": "https://archive.org/services/img/IBuryTheLiving1958",
+       "url": "https://archive.org/details/IBuryTheLiving1958",
+       "date": null,
+       "plot": "From IMDB: A newly appointed cemetary chairman discovers that, merely by inserting a black pin into a wall-sized map of the cemetary, he can cause the death of the plot's owner. Richard Boone stars.",
+       "page": "https://archive.org/details/IBuryTheLiving1958",
+       "id": "IBuryTheLiving1958",
+       "duration": "1:17:01",
        "resolve": "archive"
       },
       {

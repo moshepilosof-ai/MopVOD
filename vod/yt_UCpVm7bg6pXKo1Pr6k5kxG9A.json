@@ -4,13 +4,128 @@
  "logo": "https://yt3.googleusercontent.com/mmhethRAVra1Q1n6wddG_X0mX-CyJIkP0yRL-9iXdkywchTApRba3X0wHDfI0t5bq4NC5bzbEg=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
  "categories": [
   {
+   "name": "Gordon Ramsay: Uncharted | National Geographic",
+   "type": "vod",
+   "source": "youtube",
+   "resolve": "ytdlp",
+   "logo": "https://i.ytimg.com/vi/4fVjsSiAYZ8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAlQg9U9DAU6RqnzwRqT7z1OAQulg",
+   "program_url": "https://www.youtube.com/playlist?list=PLVNHMtkU-LbQ",
+   "updated": "2026-12-18 07:24",
+   "sub_categories": [
+    {
+     "name": "כל הפרקים",
+     "channels": [
+      {
+       "name": "Gordon Ramsay: Uncharted | Peru's Sacred Valley (Full Episode)",
+       "logo": "https://i.ytimg.com/vi/4fVjsSiAYZ8/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=4fVjsSiAYZ8",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=4fVjsSiAYZ8",
+       "id": "4fVjsSiAYZ8",
+       "duration": "47:23",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay: Uncharted | Holy Mexico: Exploring Oaxaca's Famous Cuisine (Full Episode)",
+       "logo": "https://i.ytimg.com/vi/up8BUFWtRhM/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=up8BUFWtRhM",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=up8BUFWtRhM",
+       "id": "up8BUFWtRhM",
+       "duration": "44:25",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay Journeys to India: Spice Capital of the World (Full Episode) | Uncharted",
+       "logo": "https://i.ytimg.com/vi/Q7M0mn6ic4I/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=Q7M0mn6ic4I",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=Q7M0mn6ic4I",
+       "id": "Q7M0mn6ic4I",
+       "duration": "44:25",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay: Uncharted | S3 MEGA EPISODE | National Geographic",
+       "logo": "https://i.ytimg.com/vi/n44ZJGvm1aY/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=n44ZJGvm1aY",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=n44ZJGvm1aY",
+       "id": "n44ZJGvm1aY",
+       "duration": "4:24:27",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay: Uncharted MEGA Episode | Laos, Morocco, & New Zealand | National Geographic",
+       "logo": "https://i.ytimg.com/vi/rxgy5IL9S00/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=rxgy5IL9S00",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=rxgy5IL9S00",
+       "id": "rxgy5IL9S00",
+       "duration": "2:19:04",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay Eats Tasmanian Cuisine (Full Episode) | Gordon Ramsay: Uncharted | National Geographic",
+       "logo": "https://i.ytimg.com/vi/RV9n_eSz4G4/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=RV9n_eSz4G4",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=RV9n_eSz4G4",
+       "id": "RV9n_eSz4G4",
+       "duration": "44:25",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay's American Food Adventure | America 250 Special | Uncharted MEGA Episode | Nat Geo",
+       "logo": "https://i.ytimg.com/vi/ohqAnjY1_NM/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=ohqAnjY1_NM",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=ohqAnjY1_NM",
+       "id": "ohqAnjY1_NM",
+       "duration": "2:12:21",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "America 250 Special | Uncharted with Gordon Ramsay MEGA Episode | National Geographic",
+       "logo": "https://i.ytimg.com/vi/46rsWrO1ObU/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=46rsWrO1ObU",
+       "date": "2026-07-11",
+       "plot": "In this Uncharted MEGA Episode, celebrity chef, Gordon Ramsay, travels to different corners of the United States of America to unlock the secrets of regional and unique cuisines. His journey takes him to the Alaska Panhandle to learn how to cook seal with a native Tlingit elder, to Michigan's Upper Peninsula to spearfish in Lake Superior, and to Maine, 'the lobster capital of the world.' Featuring three, full episodes:\n\nAlaska's Panhandle - 00:00 \nChef Gordon Ramsay journeys to the rugged Alaskan Panhandle to unlock the secrets of Alaskan cuisine. On his adventure, he learns how to cook seal w",
+       "page": "https://www.youtube.com/watch?v=46rsWrO1ObU",
+       "id": "46rsWrO1ObU",
+       "duration": "2:14:35",
+       "resolve": "ytdlp"
+      },
+      {
+       "name": "Gordon Ramsay Visits Islands Around the US | Uncharted MEGA Episode | National Geographic",
+       "logo": "https://i.ytimg.com/vi/2el-stE5mGM/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=2el-stE5mGM",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=2el-stE5mGM",
+       "id": "2el-stE5mGM",
+       "duration": "2:14:42",
+       "resolve": "ytdlp"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Hurricane Katrina: Race Against Time | National Geographic",
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/ViHbAhKTtGM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAMSUWYwRx9Uczwi2ev2g8agUObmA",
    "program_url": "https://www.youtube.com/playlist?list=PLX83jJ6MarrE",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -57,9 +172,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLDJkQJKhd2Hs/16_9_.jpg?sqp=CJDwjdkG-oaymwEICIAKENAFSFqi85f_AwYI2LyG2QY=&rs=AOn4CLCbRxre4s-EBRi8i2ZH5v3NrB9Grg",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLDJkQJKhd2Hs/16_9_.jpg?sqp=CJCTk9kG-oaymwEICIAKENAFSFqi85f_AwYI2LyG2QY=&rs=AOn4CLC07TuYjs3YMvoeste8isZgz4tftg",
    "program_url": "https://www.youtube.com/playlist?list=PLDJkQJKhd2Hs",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -146,13 +261,13 @@
    ]
   },
   {
-   "name": "Secrets of the Bees | FULL SERIES ON YOUTUBE | National Geographic",
+   "name": "Secrets of the Bees | National Geographic",
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLKcL3k__NADY/16_9_.jpg?sqp=CNLjjdkG-oaymwEICIAKENAFSFqi85f_AwYIrJOF2QY=&rs=AOn4CLA1yv3NUqvnCn2vMp2p19XY4Oqa9g",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLKcL3k__NADY/16_9_.jpg?sqp=CNKGk9kG-oaymwEICIAKENAFSFqi85f_AwYIrJOF2QY=&rs=AOn4CLCxQ0038BJtHRzGCEjcbjexfLTs1A",
    "program_url": "https://www.youtube.com/playlist?list=PLKcL3k__NADY",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -169,7 +284,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Filmed One Bee’s Entire Life From Start to Finish (Part 2)",
+       "name": "We Filmed 30,000 Bees Find a New Home | Documentary (Part 2) | National Geographic",
        "logo": "https://i.ytimg.com/vi/gPcONI3FNIU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=gPcONI3FNIU",
        "date": null,
@@ -188,15 +303,15 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLLNmQbZgv1lA/16_9_.jpg?sqp=CO-MjtkG-oaymwEICIAKENAFSFqi85f_AwYIoIqF2QY=&rs=AOn4CLDqZQ7qCqyoL0lZYauq9SH_EhswRw",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLLNmQbZgv1lA/16_9_.jpg?sqp=CO-vk9kG-oaymwEICIAKENAFSFqi85f_AwYIoIqF2QY=&rs=AOn4CLDN3pqy9xvR1BwuKXUqUCN0qrPdXw",
    "program_url": "https://www.youtube.com/playlist?list=PLLNmQbZgv1lA",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
       {
-       "name": "The South Pole (Full Episode) | Pole to Pole with Will Smith | National Geographic",
+       "name": "Will Smith Survives Overnight in Antartica (-37 Degrees)",
        "logo": "https://i.ytimg.com/vi/tX4QOyRPUmU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=tX4QOyRPUmU",
        "date": "2026-01-14",
@@ -207,7 +322,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Will Smith vs. Deadly Spiders in The Amazon",
+       "name": "Can Will Smith Survive Deadly Spiders in The Amazon?",
        "logo": "https://i.ytimg.com/vi/d6iBF-t3P3o/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=d6iBF-t3P3o",
        "date": null,
@@ -229,14 +344,14 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "4pHL1gKEbjU",
+       "name": "Will Smith Gets Schooled by Desert Survival Experts | National Geographic",
        "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "date": null,
        "plot": "",
        "page": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "id": "4pHL1gKEbjU",
-       "duration": null,
+       "duration": "35:22",
        "resolve": "ytdlp"
       }
      ]
@@ -250,7 +365,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/3whPLPk433E/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDqN5y966mLU7DotM0W7pFZ3l-pbA",
    "program_url": "https://www.youtube.com/playlist?list=PLckym2y09SvA",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -308,9 +423,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLbYLdssz5NDI/16_9_.jpg?sqp=CKLwjdkG-oaymwEICIAKENAFSFqi85f_AwYIurfb2AY=&rs=AOn4CLAoo6a1mydlbdyR9VE87JYaIaOtLQ",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLbYLdssz5NDI/16_9_.jpg?sqp=CKKTk9kG-oaymwEICIAKENAFSFqi85f_AwYIurfb2AY=&rs=AOn4CLCuptqFAQOKNk-KNXw8TUHWtIj0Ew",
    "program_url": "https://www.youtube.com/playlist?list=PLbYLdssz5NDI",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -327,7 +442,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Swam With Blue Whales To Learn Why Their Songs Have Changed | Ocean Unknown | National Geographic",
+       "name": "We Recorded Blue Whales To Learn The Secret Of Their Songs | Ocean Unknown | National Geographic",
        "logo": "https://i.ytimg.com/vi/bVbdM9yjj2Q/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=bVbdM9yjj2Q",
        "date": null,
@@ -338,7 +453,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "If Patagonia’s Kelp Forests Are Full of Life, Where Are All the Fish? | Ocean Unknown | Nat Geo",
+       "name": "Scientists Found Fish Getting High At The Bottom of Antarctica | Ocean Unknown | National Geographic",
        "logo": "https://i.ytimg.com/vi/nupRKzorHsI/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=nupRKzorHsI",
        "date": null,
@@ -359,7 +474,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/6lJlgbh0AMM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDdTE1fyz8feYxCY6hLBmz59XqYkQ",
    "program_url": "https://www.youtube.com/playlist?list=PLPyjs-hUj6eg",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -376,7 +491,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "2+ Hours of Morgan Freeman Investigating God and Religious Mysteries",
+       "name": "Morgan Freeman Investigates Divine Mysteries Around The World",
        "logo": "https://i.ytimg.com/vi/3Np9d9GGT-Y/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=3Np9d9GGT-Y",
        "date": null,
@@ -397,7 +512,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/96TfDI0YH6s/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArnEiV3XRewToFvqiwxqy2xQxWhA",
    "program_url": "https://www.youtube.com/playlist?list=PLGYE46S83PqQ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -490,7 +605,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/paIlsaijH7I/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAZFSvYhMavBJw4d-Ml13hrSnG3FQ",
    "program_url": "https://www.youtube.com/playlist?list=PLO5mM3cDbRXk",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -540,7 +655,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Followed A Lion Cub Learning to Hunt in the Wild | Documentary",
+       "name": "We Filmed One Lion's Entire Life From Birth to Death | Ep. 1",
        "logo": "https://i.ytimg.com/vi/alMenZeGN1c/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=alMenZeGN1c",
        "date": null,
@@ -551,7 +666,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Chapter Two: A Band of Brothers (Full Episode) | Lion | Nat Geo Animals",
+       "name": "We Filmed One Lion's Entire Life From Birth to Death | Ep. 2",
        "logo": "https://i.ytimg.com/vi/g-LE2LbIgfQ/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=g-LE2LbIgfQ",
        "date": null,
@@ -573,7 +688,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Lake Clark: The \"Brown Bear\" National Park",
+       "name": "Inside Lake Clark (Full Episode) | America's National Parks | National Geographic",
        "logo": "https://i.ytimg.com/vi/wMCXeOGK_yk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=wMCXeOGK_yk",
        "date": null,
@@ -616,7 +731,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/pXhcmmWMFf4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDtY5b6XBFgm_XnNTMiOF5pQgjz2g",
    "program_url": "https://www.youtube.com/playlist?list=PLOabPJb9DN5c",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -709,7 +824,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/jTMcn2UaABU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDECjVS_Lelvrf9xzTftlnL0nTJ6A",
    "program_url": "https://www.youtube.com/playlist?list=PLZ3wIOFTBH-c",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -759,7 +874,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Meet the Real Life Carrie Mathison (Full Episode) | Inside the CIA: Secrets & Spies | Nat Geo",
+       "name": "The Secret Life of the Real CIA Spy Behind Carrie Mathison",
        "logo": "https://i.ytimg.com/vi/sHS2T63xJQk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=sHS2T63xJQk",
        "date": null,
@@ -802,7 +917,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/UpqRWlL5Hfc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDdoU6yvYkeyUZkLcYFl4PWCsfYnw",
    "program_url": "https://www.youtube.com/playlist?list=PLTaQNDrKSQcM",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -961,7 +1076,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/UbZKxli3nYA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJVeiH5Y6h7izx3_ohWq-uSilexg",
    "program_url": "https://www.youtube.com/playlist?list=PLA_yOWuGCwJA",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1010,7 +1125,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/tzBmrpFNcH4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDUDl0jhbDMfHjdCwarQVLW5Pzu3g",
    "program_url": "https://www.youtube.com/playlist?list=PLT4SoDEMP33Y",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1093,7 +1208,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Will Smith Finds the Largest Snake on Earth (Documentary) | Pole to Pole with Will Smith | Nat Geo",
+       "name": "Can Will Smith Survive 24 Hours In The Amazon Rainforest?",
        "logo": "https://i.ytimg.com/vi/0hUI4b1jw-s/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=0hUI4b1jw-s",
        "date": null,
@@ -1159,7 +1274,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Encountering Deadly Spiders in The Amazon (Full Episode) | Pole to Pole with Will Smith | Nat Geo",
+       "name": "Will Smith vs. Deadly Spiders in The Amazon",
        "logo": "https://i.ytimg.com/vi/d6iBF-t3P3o/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=d6iBF-t3P3o",
        "date": null,
@@ -1181,14 +1296,14 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "4pHL1gKEbjU",
+       "name": "Can Will Smith Survive 24 Hours In The Desert? | National Geographic",
        "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "date": null,
        "plot": "",
        "page": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "id": "4pHL1gKEbjU",
-       "duration": null,
+       "duration": "35:22",
        "resolve": "ytdlp"
       },
       {
@@ -1213,7 +1328,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/mFyBYn9udEA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBKQT7hNgBEgdrAhQH6GIoe6gnoiQ",
    "program_url": "https://www.youtube.com/playlist?list=PLO5vu3rPnp4Y",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1414,9 +1529,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRFR4P3ZL5rrTvIQBVtA7iQ/16_9_.jpg?sqp=CK7fjdkG-oaymwEICIAKENAFSFqi85f_AwYIm6KG2QY=&rs=AOn4CLDwMaulk4e2P1CJwobCcTxgceqLQw",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRFR4P3ZL5rrTvIQBVtA7iQ/16_9_.jpg?sqp=CK6Ck9kG-oaymwEICIAKENAFSFqi85f_AwYIm6KG2QY=&rs=AOn4CLAUWEr9tcnInRRDJdsf4NLQ_EL5QQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRFR4P3ZL5rrTvIQBVtA7iQ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1477,7 +1592,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "David Blaine vs. The Frozen Arctic (Full Episode) | Do Not Attempt | National Geographic",
+       "name": "Can David Blaine Survive The Freezing Waters of The Arctic? | Documentary",
        "logo": "https://i.ytimg.com/vi/RD3UARAQn-w/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=RD3UARAQn-w",
        "date": null,
@@ -1498,7 +1613,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/GIhrA6DLtLw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDLmZd8DpDWD4rZ0M29md6h-uIQpw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRu6-8xI7KnJkkroUa5ytlD",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1569,7 +1684,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/Al3Sre7yRKI/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4AbYIgAKAD4oCDAgAEAEYUiBYKGUwDw==&rs=AOn4CLCOgol8shzPYzg-kTn-tysD80izJQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQs71Afs2bJMCFq8skrG1j8",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1717,7 +1832,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/dQ5CAgCFEeE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAUeUTRSn-Ir5vxKjfP9sneIaGE2A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRLC2Xdo331XYyZlC2tuIDK",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -1918,9 +2033,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApTcEnDOXTH2yDaIIsCMk2DD/16_9_.jpg?sqp=CNn4jdkG-oaymwEICIAKENAFSFqi85f_AwYI3reG2QY=&rs=AOn4CLAFkjvLxBKOzLF8OBdDn668RA7agQ",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApTcEnDOXTH2yDaIIsCMk2DD/16_9_.jpg?sqp=CNmbk9kG-oaymwEICIAKENAFSFqi85f_AwYI3reG2QY=&rs=AOn4CLCyA47o0o-neA5vrc6jYZ7bMa2mjg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTcEnDOXTH2yDaIIsCMk2DD",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -2018,155 +2133,13 @@
    ]
   },
   {
-   "name": "Superskilled with Eva zu Beck: Season 1 | A National Geographic YouTube Original Series",
-   "type": "vod",
-   "source": "youtube",
-   "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/vi/mN-MPuhFivc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAu1G1I44znpLNsWZgMJ66zrW63zA",
-   "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTR1nQN57p2QTxPT7-EObxy",
-   "updated": "2026-12-17 07:50",
-   "sub_categories": [
-    {
-     "name": "כל הפרקים",
-     "channels": [
-      {
-       "name": "I Tried Being a Porter on Africa's Tallest Mountain | Superskilled with Eva zu Beck",
-       "logo": "https://i.ytimg.com/vi/mN-MPuhFivc/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=mN-MPuhFivc",
-       "date": "2025-01-02",
-       "plot": "Eva travels to Mount Kilimanjaro in Tanzania, where she joins a team of female high-altitude porters in an attempt to understand how they manage to carry heavy loads to the top of Africa’s tallest mountain. Although women have only recently joined the male porters in this line of work, they carry the same amount of weight (20 kilograms, or 44 pounds) as they supply tourist camps along the mountain routes. Eva takes on the challenge of replicating what the porters do, learning about their methods for altitude adaptation, strength training, and physical technique. This episode shows viewers that",
-       "page": "https://www.youtube.com/watch?v=mN-MPuhFivc",
-       "id": "mN-MPuhFivc",
-       "duration": "32:48",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Getting Lost in the Amazon with the Matis Tribe | Superskilled with Eva zu Beck",
-       "logo": "https://i.ytimg.com/vi/v8GRe1nXrDo/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=v8GRe1nXrDo",
-       "date": "2024-12-26",
-       "plot": "Eva travels deep into the Amazon rainforest to meet the Matis tribe and understand what it means to have exceptional navigation skills. Shadowing a member of the community, Eva explores how the Matis’ intimate awareness of their environment has shaped their survival over generations. She learns traditional way-finding techniques, culminating in a challenging test where she is dropped off in the rainforest and must find her way back to the community using only the skills she has acquired. During the experience, she learns about the importance of engaging in cognitive activities to keep our brai",
-       "page": "https://www.youtube.com/watch?v=v8GRe1nXrDo",
-       "id": "v8GRe1nXrDo",
-       "duration": "35:41",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "I Spend 5 Days With the Hadza Hunter-Gatherers | Superskilled with Eva zu Beck",
-       "logo": "https://i.ytimg.com/vi/hLIE7XVLhtw/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=hLIE7XVLhtw",
-       "date": "2024-12-19",
-       "plot": "Eva embarks on a journey to Tanzania to spend time with the Hadza, one of the last hunter-gatherer tribes on Earth. She learns the art of tracking and foraging, using these ancient skills to contribute to the community. Through this immersive experience, Eva discovers the profound connection the Hadza have with their environment, inspiring viewers to reconnect with nature and appreciate the benefits of spending time outdoors.\n\nIn this empowering four-part series, Eva zu Beck investigates how we can all tap into our innate human skills, from building strength to developing endurance and cultiva",
-       "page": "https://www.youtube.com/watch?v=hLIE7XVLhtw",
-       "id": "hLIE7XVLhtw",
-       "duration": "34:29",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "I Ran 27 Miles in Sandals with the World's Top Runners | Superskilled with Eva zu Beck",
-       "logo": "https://i.ytimg.com/vi/qrLqCunDKyA/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=qrLqCunDKyA",
-       "date": "2024-12-12",
-       "plot": "Eva zu Beck heads into the Copper Canyon in Mexico to meet the famous Rarámuri (Tarahumara) runners, known for their exceptional endurance and ability to run extremely long distances. Through her time with the community, Eva learns about their running techniques, the cultural significance of running, and the mental and physical endurance required. She takes on the challenge of running an ultramarathon distance, embracing the traditional lifestyle and equipment of the Rarámuri. This episode inspires viewers to push their physical limits and find joy and community in movement.\n\nIn this empowerin",
-       "page": "https://www.youtube.com/watch?v=qrLqCunDKyA",
-       "id": "qrLqCunDKyA",
-       "duration": "31:34",
-       "resolve": "ytdlp"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Superskilled with Eva zu Beck: Season 2 | A National Geographic YouTube Original Series",
-   "type": "vod",
-   "source": "youtube",
-   "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/vi/9PQhGOO3v4Q/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDi1Qjy9nbYdEP2IxTs6S-P9CkS8Q",
-   "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSJ3ZZfJK1Fqfnw9SDctQnV",
-   "updated": "2026-12-17 07:50",
-   "sub_categories": [
-    {
-     "name": "כל הפרקים",
-     "channels": [
-      {
-       "name": "They Climb in Skirts… I Tried to Keep Up | Superskilled with Eva zu Beck | National Geographic",
-       "logo": "https://i.ytimg.com/vi/9PQhGOO3v4Q/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=9PQhGOO3v4Q",
-       "date": "2025-12-30",
-       "plot": "Journey into the freezing Andes mountains of Bolivia with Eva zu Beck, and meet the Climbing Cholitas, a group of Indigenous women on a mission to reclaim their power. One climb at a time, they endure tough routes at extreme altitudes, all while wearing traditional pollera skirts as an act of resistance. Eva grabs an ice pick and crampon to join them on a challenging trek through the Condoriri Glacier with hopes to harness their confidence and overcome her fear of heights. Experience the ultimate display of female empowerment and cultural heritage as Eva learns how these mountain climbers defy",
-       "page": "https://www.youtube.com/watch?v=9PQhGOO3v4Q",
-       "id": "9PQhGOO3v4Q",
-       "duration": "34:44",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "I Trained Like a Mongolian Warrior for 5 Days | Superskilled with Eva zu Beck S2 E5 | Nat Geo",
-       "logo": "https://i.ytimg.com/vi/TyQnGPuMnA8/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=TyQnGPuMnA8",
-       "date": "2025-12-23",
-       "plot": "In the vast grassy plains of Mongolia, a country defined by epic landscapes and ancient horse culture, Eva zu Beck sets out on a mission to become a modern-day warrior, guided by a female horseback archery champion. Join Eva as she learns the fundamentals of archery and how to combine it with hands-free horseback riding. Along the way, she connects with local nomadic communities, witnesses the timeless traditions, and gains a deeper understanding of one of the world's best-preserved ancient cultures and what it takes to keep these traditions alive in the modern world.\n\nExplore the World with N",
-       "page": "https://www.youtube.com/watch?v=TyQnGPuMnA8",
-       "id": "TyQnGPuMnA8",
-       "duration": "32:36",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "I Trained Like a Muay Thai Fighter for 14 Days | Superskilled with Eva zu Beck S2 E4 | Nat Geo",
-       "logo": "https://i.ytimg.com/vi/N-YxyXrR_jA/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=N-YxyXrR_jA",
-       "date": "2025-12-16",
-       "plot": "Join Eva zu Beck in Thailand to train under one of the country's most decorated Muay Thai champions, Manasak Pinsinchai. Eva's journey begins in Bangkok where she meets young Thai fighters and learns about the culture, history, and discipline behind Muay Thai and how it is woven into everyday life. She then travels to Chiang Mai for a two-week intensive training bootcamp where she spends long days in sparring sessions, intense conditioning workouts, repetitive drills, and learning clinch and bag work. The challenge pushes her to her physical limits and a painful injury threatens to derail her ",
-       "page": "https://www.youtube.com/watch?v=N-YxyXrR_jA",
-       "id": "N-YxyXrR_jA",
-       "duration": "32:25",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "I Trained with Kenya's ELITE Runners | Superskilled with Eva zu Beck S2 E3 | National Geographic",
-       "logo": "https://i.ytimg.com/vi/2EOHosY4ASs/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=2EOHosY4ASs",
-       "date": "2025-12-09",
-       "plot": "Explorer Eva zu Beck travels to Iten, Kenya - the legendary \"Home of Champions\" known for producing the fastest long-distance runners in history - for an intense, one-week running training camp. Watch as she immerses herself in the Kenyan running culture to learn the secrets of elite marathon runners and world champion athletes in this high-altitude training mecca. With a Kenyan Olympian as a coach, Eva sets out on her mission to become a faster runner and significantly improve her marathon time through training techniques, a specialized running diet, daily schedule, and powerful mindset that ",
-       "page": "https://www.youtube.com/watch?v=2EOHosY4ASs",
-       "id": "2EOHosY4ASs",
-       "duration": "34:59",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "How to Survive Brutal Pain Ritual (Bullet Ant Challenge) | Superskilled with Eva zu Beck | Nat Geo",
-       "logo": "https://i.ytimg.com/vi/bO50vKcxHV0/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=bO50vKcxHV0",
-       "date": "2025-12-02",
-       "plot": "Discover the Amazon rainforest with Eva zu Beck as she undertakes one of the world's most intense indigenous pain rituals: the bullet ant ritual. Eva travels to Leticia, Colombia, to meet the Yukuna indigenous community. Her guide is Fermín, a respected shaman and expert in Yukuna culture and plant-based medicine. The Yukuna people practice ancient healing and protective rituals, often involving controlled pain to increase spiritual and physical strength. Eva commits to experiencing the ultimate test: being bitten by a handful of the Amazon's most notorious insect, the bullet ant. Watch as Eva",
-       "page": "https://www.youtube.com/watch?v=bO50vKcxHV0",
-       "id": "bO50vKcxHV0",
-       "duration": "35:14",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "How I Survived a Trek through the Desert ALONE | Superskilled with Eva zu Beck | National Geographic",
-       "logo": "https://i.ytimg.com/vi/EAX7pCTOxZo/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=EAX7pCTOxZo",
-       "date": "2025-11-25",
-       "plot": "In the stunning Wadi Rum desert of Jordan, travel vlogger and Nat Geo explorer Eva zu Beck visits a Bedouin family to learn about their nomadic lifestyle and culture to help prepare for an unforgettable desert adventure in the Middle East. Her navigation skills are put to the ultimate test when left alone in one of the most unforgiving terrains on the planet to complete an extreme survival challenge: find water....without a map or GPS. To complete this intense Superskilled challenge, Eva must quickly learn the native language and animal handling cues in order to befriend a camel for her desert",
-       "page": "https://www.youtube.com/watch?v=EAX7pCTOxZo",
-       "id": "EAX7pCTOxZo",
-       "duration": "35:03",
-       "resolve": "ytdlp"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "9/11: One Day in America | National Geographic",
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/yqAvSp9xC9c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB2AEfTT-rVTBeOUyrqjuPxrD8b3A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTm5OArdL3vml9PYBeb9ObM",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -2270,7 +2243,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/NeoJmDFwLf8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAvbmjQ9DIQve73pRzR7U78OaJ3pg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSMbHjiYfE40ndQXYP9D6fo",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -2330,7 +2303,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/A4ucnFSjDrU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA_Gt-tjhD-HIX_LgvVnDfd3A9veg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ-KbhlMBoVf-1zI3mglTvQ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -2358,7 +2331,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Filmed Archeologists Opening A Hidden Burial Chamber | Documentary",
+       "name": "We Found an Ancient Egyptian Funeral Home Full of Mummies",
        "logo": "https://i.ytimg.com/vi/tn7ybEP6fSU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=tn7ybEP6fSU",
        "date": "2026-10-18",
@@ -3182,7 +3155,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/YORSEToAK2Q/hqdefault.jpg?sqp=-oaymwExCOADEI4CSFryq4qpAyMIARUAAIhCGAHwAQH4AbYIgAKAD4oCDAgAEAEYfyBDKCcwDw==&rs=AOn4CLCXkitylgtvpcZOAvtBYQsti69hQA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQNXI5E567J4WA36fcjbivg",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -3273,9 +3246,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApQ0ZmwS8pIkvZfyRRyYO17C/studio_square_thumbnail.jpg?sqp=CJ-ajtkG-oaymwEICIAKENAFSFqi85f_AwYIp6rKwAY=&rs=AOn4CLBbOwnvAjWQnUzN6SAUfkOepcbuYQ",
+   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApQ0ZmwS8pIkvZfyRRyYO17C/studio_square_thumbnail.jpg?sqp=CJ-9k9kG-oaymwEICIAKENAFSFqi85f_AwYIp6rKwAY=&rs=AOn4CLAzsg8e2JSWixu7aa2V9VgGqHBV8A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ0ZmwS8pIkvZfyRRyYO17C",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -3412,7 +3385,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/xh0bWb5vi8I/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBuaUL2uW0ZinGu-oXjWxKfPswJSQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ3rhJtLCvOn3of4pnOOJBc",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -3494,7 +3467,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/-obKX-mqjXQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDDTJkSIpvWjjrIwS58-AsHHQZflQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRWqEeqMTQGCqjJ2AeFdVoc",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -3654,7 +3627,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Can These Archeologists Uncover REAL Evidence that Proves The Bible?",
+       "name": "Christmas Special! | Lost Treasures of the Bible MEGA Episode | National Geographic",
        "logo": "https://i.ytimg.com/vi/vaOxOOZ9jkg/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=vaOxOOZ9jkg",
        "date": "2025-12-25",
@@ -3775,7 +3748,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Inside Never Before Seen Pyramids | Mega Documentary",
+       "name": "No One Has EVER Been In These Pyramids... Until Now",
        "logo": "https://i.ytimg.com/vi/zW1Kmr8O7is/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=zW1Kmr8O7is",
        "date": null,
@@ -3796,7 +3769,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/rspC_2ujO24/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBpsAU3wUbb8xwsEWXgQ9_EIXgzoA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ_wKXnRVVrAMI442EnMnG3",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -3876,9 +3849,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApRsV5e-cSCGEIkKQOdYo3oq/studio_square_thumbnail.jpg?sqp=CK-ZjtkG-oaymwEICNYGEOADSFqi85f_AwYIy6vKwAY=&rs=AOn4CLCQoCxr4wI08cYnwPgY5KxAuTdDjg",
+   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApRsV5e-cSCGEIkKQOdYo3oq/studio_square_thumbnail.jpg?sqp=CK-8k9kG-oaymwEICNYGEOADSFqi85f_AwYIy6vKwAY=&rs=AOn4CLBq3FwlipqJ4fOsqWC5u5VuKJ9dzw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRsV5e-cSCGEIkKQOdYo3oq",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4026,7 +3999,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/QrdVfeHDYvA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLABK7a4aD_BdeF4i3Ox-5l3ydW2Ig",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSSjzqabbLVswjjxK-8vz7F",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4229,7 +4202,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/sWPKNPW5Aho/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBA6UVJ_TPGjPfmzEWFjE9fNnrxxA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRvB2teGI9Da5Vhk5aEPvhs",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4278,7 +4251,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/9HnUpN8iZ-4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAm80NxO1b69lk-iT8R0CpjawCuRQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRK8IRnEKgMfN-Rsd5Yfx1_",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4360,7 +4333,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/tKC7tzg7p2U/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDYL58iKBZ3tCQkun0975v2hG13Ww",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTHRxwYyyeu0V5rEW4cHHSg",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4420,7 +4393,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/qrLqCunDKyA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAUngdI8vouB0U3XvgcaNRRD8g9wA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSAcYzTGCkq5CFFDP3NbrnV",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4546,7 +4519,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/RcL7E_d4UBc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDCL0VLArewPRUZplIeA_QGKVxdfQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRCFAyHkaSh_1Y05PUIfCQM",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4628,7 +4601,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/4PwDFddpo4c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDgStjZuQUjBY8CjdJ7HIYEWZ-19A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApR1Hvwqwy8a_LgAAKA58VYE",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -4798,7 +4771,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/OkM7uwUfCrI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCbXgD0X7vEQuZ0CmkAcOWqJaKO_w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRaCR6pGFurQG0Y4o9Eti4y",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -5045,7 +5018,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/iacI6fOoqhY/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBkLsnJTjbzA1KDY9_G1_JHQEJU4A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSWqfi_7rCM6jugldLv9e17",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -5062,7 +5035,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Investigated The Bible's Greatest Mysteries | Mega Documentary",
+       "name": "Inside the Tomb of Jesus Christ | Documentary",
        "logo": "https://i.ytimg.com/vi/Ug5j2HRdo90/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=Ug5j2HRdo90",
        "date": null,
@@ -5073,7 +5046,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Morgan Freeman Investigates Divine Mysteries Around The World",
+       "name": "2+ Hours of Morgan Freeman Investigating God and Religious Mysteries",
        "logo": "https://i.ytimg.com/vi/3Np9d9GGT-Y/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=3Np9d9GGT-Y",
        "date": null,
@@ -5095,7 +5068,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Gordon Ramsay & Stanley Tucci Try Food Around The World",
+       "name": "2+ Hours of Eating Food Around The World (ft. Gordon Ramsay & Stanley Tucci)",
        "logo": "https://i.ytimg.com/vi/d9VWY2RlHqM/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=d9VWY2RlHqM",
        "date": null,
@@ -6414,7 +6387,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/tzBmrpFNcH4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDUDl0jhbDMfHjdCwarQVLW5Pzu3g",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSeHQiTZ0TToKpS8wINyyvz",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -6936,7 +6909,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/0q_BrgesfF4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBMMSymKkFsFfb6PZen1fA6cR2Vxw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTUap3E0Y299uwor688LjeF",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -6985,7 +6958,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/1d8wOb-A7_A/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAlyavI__z1pKndH_QOtV12Wk9AtA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRfz2eTH5VLQQ5CtdB5VeT9",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7089,7 +7062,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/OmH4FDs3yl0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLANlDw0RxSQKhbFZ1HaeJ_Wefeb7w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT5wzNLc05OZ7NBtX5u_Lgf",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7215,7 +7188,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/UX41GAy_tFc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAjcH3o_fRA22enZb5HlSGeLIyEzw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSfds97w8_Ktcltk8rGpoCO",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7385,7 +7358,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/TyB93jtYEZA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCUAK3WYMeRR9KYzAKG2MqgTMcNUw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApR7H8Taj8v8yiBYP4Su7roS",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7621,7 +7594,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/178R68TMOag/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC5i-J7npewLd_axSU6CJVmmwQkHg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT_bUnv_V5HcTWP4zU26YqO",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7725,7 +7698,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/I9EOyqe2cEo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCPJcFSZahDN3su0ndODVz0-bp9uA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQWl57ANmXcrd68OIRIPTMI",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -7807,7 +7780,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/LHMLvoUmxyE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBni160jfi6_7vchSK8aV7yXycupA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApR-W1OvfaaWTO3BZYG3k7pG",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -8032,7 +8005,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/vH98XFxys8M/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLALIfopZ74_sIuw8RbQTDCU-ziNgg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ8TKF9dziGcQcz4mqaxy1C",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -8123,9 +8096,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApQpHCvVSjHJ0rXoT4TJ0ZXh/16_9_.jpg?sqp=COuUjtkG-oaymwEICIAKENAFSFqi85f_AwYIl6aG2QY=&rs=AOn4CLDcnTNc4qQpLLnC8ofZK3AriyN3EQ",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApQpHCvVSjHJ0rXoT4TJ0ZXh/16_9_.jpg?sqp=COu3k9kG-oaymwEICIAKENAFSFqi85f_AwYIl6aG2QY=&rs=AOn4CLD5zV9jatVNin9P_uLRw_cjZ_FicQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQpHCvVSjHJ0rXoT4TJ0ZXh",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -8724,7 +8697,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/AySJH3oUMNA/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDDZBXlQ-UCMaKj3mWwyz6cpcSOMg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQTuoGb33_T-vlyF2FkHN6E",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -8806,7 +8779,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/aWYwQA-gS28/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCQvG5LZPap5gO5xf_Owl17FdWsAw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTKnYT1ygSZc4WtKMfl9hIb",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -8921,7 +8894,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/30r45P1JFys/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD2TYOUn_zbMWYB9FjUiurs3Sj2SA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRCA9ZaIn5ys7WLMpJqL5sG",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -9487,7 +9460,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/iVOcBwtF78o/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDjVhTX6odA3jrtcQ2SncfVX1eMIA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRzVUbmV08dKDctP7MyHh5v",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -9756,7 +9729,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/4HGNqFdaD34/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAYNv5gyoUp1HqAaMh_ytyTdDplsQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRQRMpnoVRnU986EgX2-I_r",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -10221,9 +10194,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRZ-C4ImncfGWnX6AYAxT7Q/16_9_.jpg?sqp=CLjZjdkG-oaymwEICIAKENAFSFqi85f_AwYIprqG2QY=&rs=AOn4CLC3edHNHjDxVUxqUDyAx9pKdHQx9g",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRZ-C4ImncfGWnX6AYAxT7Q/16_9_.jpg?sqp=CLj8ktkG-oaymwEICIAKENAFSFqi85f_AwYIprqG2QY=&rs=AOn4CLD9dfUQLzh6Zf4JCQWo4SFk1OlOUQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRZ-C4ImncfGWnX6AYAxT7Q",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -10358,9 +10331,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApS-UenzWATIjKUcFdnIFVxw/16_9_.jpg?sqp=CLGDjtkG-oaymwEICIAKENAFSFqi85f_AwYIgbuG2QY=&rs=AOn4CLDpsoQSBlL76YZg6pNV9RS_WEH__w",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApS-UenzWATIjKUcFdnIFVxw/16_9_.jpg?sqp=CLGmk9kG-oaymwEICIAKENAFSFqi85f_AwYIgbuG2QY=&rs=AOn4CLDt12442cIKMDvviP2Gtto4NW9PQA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApS-UenzWATIjKUcFdnIFVxw",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -10442,7 +10415,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/IRPSH1M_NAw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD6lthjqq5OxZgLlt1zCfMEI7GqZg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQQX1ySA9v7jGYThLDjeksm",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -10544,9 +10517,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRIQM0qFJ15uGH0a-Y0LR9s/16_9_.jpg?sqp=CP2KjtkG-oaymwEICIAKENAFSFqi85f_AwYIzrmG2QY=&rs=AOn4CLC3xCW6NOs7hR7KyBD_qzyQ4VwwAQ",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRIQM0qFJ15uGH0a-Y0LR9s/16_9_.jpg?sqp=CP2tk9kG-oaymwEICIAKENAFSFqi85f_AwYIzrmG2QY=&rs=AOn4CLDKcQw4kFACyszi_aBvEiVCyge72g",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRIQM0qFJ15uGH0a-Y0LR9s",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -10628,7 +10601,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/eWsmXtq2iAQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFKtRxcvVpp3DGTlQz2IQjIAZIxw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSnn0EMZAn6siiwBsvEBHBh",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -11326,7 +11299,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/uhEXYjvGEvo/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLApouBdmOUYRkaKssGjptF9XGnIrg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRu5Fwf0asJmA84M3C6dH-U",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -11386,7 +11359,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/udCj1M2C-1c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCF6DTGoKVUQ4MrbmnZ9Kc4a8NRWw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApS7s0PR7ge9_U2JNupnxsY8",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -11653,13 +11626,24 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/vi/A1xI2dPoXTs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-rrVtY7ze9AjItOwVYbRuzT6Ruw",
+   "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCUdTbvhmrJl03ey1Yu9e1vk6i0cA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSiD2mk9Ngp-5dZ9CDDn72O",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
+      {
+       "name": "Will Smith Finds Food For Survival In The Desert With just a Stick | National Geographic",
+       "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
+       "url": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
+       "date": null,
+       "plot": "",
+       "page": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
+       "id": "4pHL1gKEbjU",
+       "duration": "35:22",
+       "resolve": "ytdlp"
+      },
       {
        "name": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
        "logo": "https://i.ytimg.com/vi/A1xI2dPoXTs/hqdefault.jpg",
@@ -11672,7 +11656,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Followed One Specific Bee From Life to Death | Pt. 2",
+       "name": "We Filmed One Bee’s Entire Life From Start to Finish (Part 2)",
        "logo": "https://i.ytimg.com/vi/gPcONI3FNIU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=gPcONI3FNIU",
        "date": null,
@@ -11683,7 +11667,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Inside The Everest Avalanche That Killed 1000's | Documentary",
+       "name": "Firsthand Footage of Deadly Everest Avalanche (Full Episode) | Witness to Disaster | Nat Geo",
        "logo": "https://i.ytimg.com/vi/lG5kQlk9AuI/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=lG5kQlk9AuI",
        "date": null,
@@ -11716,7 +11700,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "David Blaine vs. The Frozen Arctic (Full Episode) | Do Not Attempt | National Geographic",
+       "name": "Can David Blaine Survive The Freezing Waters of The Arctic? | Documentary",
        "logo": "https://i.ytimg.com/vi/RD3UARAQn-w/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=RD3UARAQn-w",
        "date": null,
@@ -11749,7 +11733,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Lake Clark in 4k | National Park Documentary",
+       "name": "Lake Clark: The \"Brown Bear\" National Park",
        "logo": "https://i.ytimg.com/vi/wMCXeOGK_yk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=wMCXeOGK_yk",
        "date": null,
@@ -11914,7 +11898,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Found an Ancient Egyptian Funeral Home Full of Mummies",
+       "name": "We Filmed Archeologists Opening A Hidden Burial Chamber | Documentary",
        "logo": "https://i.ytimg.com/vi/tn7ybEP6fSU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=tn7ybEP6fSU",
        "date": "2026-10-18",
@@ -12002,7 +11986,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The Future of Africa (Full Episode) | Africa Earth’s Wild Home | National Geographic",
+       "name": "Africa Lost 76% of Its Wildlife — How Africans Are Saving What's Left | Full Documentary",
        "logo": "https://i.ytimg.com/vi/7IQvvawUDzw/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=7IQvvawUDzw",
        "date": null,
@@ -12211,7 +12195,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Followed A Lion Cub Learning to Hunt in the Wild | Documentary",
+       "name": "We Filmed One Lion's Entire Life From Birth to Death | Ep. 1",
        "logo": "https://i.ytimg.com/vi/alMenZeGN1c/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=alMenZeGN1c",
        "date": null,
@@ -12321,7 +12305,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "How Did The Ancient World Have Such Advanced Engineering Techniques?",
+       "name": "Uncovering Ancient Engineering (Full Episode) | Lost Cities with Albert Lin SPECIAL | Nat Geo",
        "logo": "https://i.ytimg.com/vi/Rw28JpjsjrQ/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=Rw28JpjsjrQ",
        "date": null,
@@ -12728,7 +12712,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The Secret Life of the Real CIA Spy Behind Carrie Mathison",
+       "name": "Carrie Mathison Was Based on a REAL CIA Spy, This is Her Story",
        "logo": "https://i.ytimg.com/vi/sHS2T63xJQk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=sHS2T63xJQk",
        "date": null,
@@ -12772,7 +12756,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Exploring Mysteries of Ancient Cities (Full Episode) | Lost Cities with Albert Lin | Nat Geo",
+       "name": "We Scanned an Ancient City Using Modern Technology...Here's What We Found",
        "logo": "https://i.ytimg.com/vi/Ofv9VNXiXx4/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=Ofv9VNXiXx4",
        "date": "2026-04-16",
@@ -12849,7 +12833,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Will Smith vs. Deadly Spiders in The Amazon",
+       "name": "Encountering Deadly Spiders in The Amazon (Full Episode) | Pole to Pole with Will Smith | Nat Geo",
        "logo": "https://i.ytimg.com/vi/d6iBF-t3P3o/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=d6iBF-t3P3o",
        "date": null,
@@ -13168,7 +13152,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The South Pole (Full Episode) | Pole to Pole with Will Smith | National Geographic",
+       "name": "Will Smith Survives Overnight in Antartica (-37 Degrees)",
        "logo": "https://i.ytimg.com/vi/tX4QOyRPUmU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=tX4QOyRPUmU",
        "date": "2026-01-14",
@@ -14807,7 +14791,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Old Testament: Genesis and Exodus (Full Episode) | Buried Secrets of the Bible with Albert Lin",
+       "name": "Investigating The Truth Behind The Bible's Most Famous Stories",
        "logo": "https://i.ytimg.com/vi/8EnVC_N6z00/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=8EnVC_N6z00",
        "date": null,
@@ -17172,7 +17156,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Malaysia Airlines (Full Episode) | Drain the Oceans",
+       "name": "MH730: The Greatest Unsolved Mystery of The Recent World | Documentary",
        "logo": "https://i.ytimg.com/vi/myBmq87fJeQ/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=myBmq87fJeQ",
        "date": null,
@@ -17271,7 +17255,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Christmas In a New Light | Christmas From Above | Full Episode | National Geographic",
+       "name": "We Found The Strangest Christmas Traditions From Around The World",
        "logo": "https://i.ytimg.com/vi/6GtADgKQ6xQ/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=6GtADgKQ6xQ",
        "date": null,
@@ -18723,17 +18707,6 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "4pHL1gKEbjU",
-       "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
-       "id": "4pHL1gKEbjU",
-       "duration": null,
-       "resolve": "ytdlp"
-      },
-      {
        "name": "89VT2fQhVIw",
        "logo": "https://i.ytimg.com/vi/89VT2fQhVIw/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=89VT2fQhVIw",
@@ -18766,7 +18739,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/ivWUZf2-M_U/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAJWi-NkxgedEqRJ7-QZh_M3yfhdA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT3hUwHaxPxoio9Uf3mPcoq",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -19277,7 +19250,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/zrXTPe3mlg4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC98XQKmBYQ0qiJD3-TCo35SjHqrg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTQY1jsqFxuJAK5nuggK_Kp",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -20492,7 +20465,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/5g_o1yXiojg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC4uOgYRx2v05SjW2R4XvW-0T4jDA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ0w07oPKli4Nbx0l_xbAQk",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -20607,7 +20580,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/IlW9fOAC8Ec/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDNLSZeWhyPbfIt-bTbxkHSOuHaEg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTd21ot7nIID-L-TQ9J6z5r",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -20742,9 +20715,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApSOhb8t9h3hlkyY5lyI07Zn/16_9_.jpg?sqp=CM7gjdkG-oaymwEICIAKENAFSFqi85f_AwYIs7iG2QY=&rs=AOn4CLCHy22tCjNHxGEsyF61tF79qFpCAg",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApSOhb8t9h3hlkyY5lyI07Zn/16_9_.jpg?sqp=CM6Dk9kG-oaymwEICIAKENAFSFqi85f_AwYIs7iG2QY=&rs=AOn4CLBd3FWBpkFU9McEOAHEXeeg0QiWtg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSOhb8t9h3hlkyY5lyI07Zn",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -20981,7 +20954,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "No One Has EVER Been In These Pyramids... Until Now",
+       "name": "Inside Never Before Seen Pyramids | Documentary",
        "logo": "https://i.ytimg.com/vi/zW1Kmr8O7is/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=zW1Kmr8O7is",
        "date": null,
@@ -21013,7 +20986,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/_Q673Utczgs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBORIsmv3jhxz_wg2fU8cqPteH9vA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQTljoVX3LzLORaXfc6uXgG",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21073,7 +21046,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/kOEDG3j1bjs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAfCE30qFuJT48I9YbyaMgu1AawXw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQaSi0vwaR08ehPrdbUclLR",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21188,7 +21161,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/RjCIhFNaPrs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC99BQ87QN9E2Y8vUW1vlO3mao8KQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSVFcVTGKixDp311j3cwx9v",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21259,7 +21232,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/6hY8X-qwyiU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD8mV4uq7qVI98yVJDlqH2kEsNLKg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApR0VZd1Gp4DFwxqQaEU9hck",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21418,7 +21391,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/3i70gR7lrp8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA4-IswaSw-y7vXXYeKkmRRYNmP3w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRdNFCXJ1yhv4_9oCS7d7j2",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21610,7 +21583,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/hcCVe5MamN4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBi9qEBQx0K3vETRWzDXCwCMOpAqQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSjg2uQDHFQIKR7_DsteGkH",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21758,7 +21731,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/XDZ39JJsSp0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCjhiqEsIrQkRB9CuErwCdbSlPN_w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSTjM0q2kjDQri1vUPynKQp",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -21818,7 +21791,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/DWja0NX7jNQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAqqrZgw9KjyYcmNQUG-fvZD8nKnw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQyG0JoWzAU8zvubLDWBq1u",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22118,9 +22091,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRQOc146PDL5CiRApCKdGeB/16_9_.jpg?sqp=CK-OjtkG-oaymwEICIAKENAFSFqi85f_AwYIh7iG2QY=&rs=AOn4CLBdFkvFPD_vzLuoL9TGTpUn_PlMkw",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApRQOc146PDL5CiRApCKdGeB/16_9_.jpg?sqp=CK-xk9kG-oaymwEICIAKENAFSFqi85f_AwYIh7iG2QY=&rs=AOn4CLDlzBRZ6X_6xQ-sj3j6ywQNZnOG2Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRQOc146PDL5CiRApCKdGeB",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22301,7 +22274,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/Ztjcf7iR5DE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAb_zY84eYIRSqLGDAnTKG--3XV8A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQVv9czd_5FLXiLIfKxm7cD",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22416,7 +22389,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/YoOD-2Wn7ik/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD_I0DmrBD_cxdCCpUwN5Fb2eCtGw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRs5fEjSjxF8u1Y1GR3CsxG",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22652,7 +22625,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/W4z5EqbbZjg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAWilAdf3I_fp-OyNTJiEeZsPOlyA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQT_gmEfjm-Q5xU5LKdfyGl",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22712,7 +22685,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/BF2TZq-ntRQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfmInkxSovNHsUZEJb9haodcKU3A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTVOZ-lonvTDq4W_rCC0gC3",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -22788,94 +22761,17 @@
    ]
   },
   {
-   "name": "Gordon Ramsay: Uncharted | National Geographic",
+   "name": "Gordon Ramsay: Uncharted BEST CLIPS | National Geographic",
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/vi/2el-stE5mGM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBTkI5kakuBrMt2uOtJxqB4VOfi-g",
+   "logo": "https://i.ytimg.com/vi/OASinHe4NF4/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCp3qzDlYigC9MSawXFQWFnDwyXhQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQZoevMSasPxhn53gbayuh_",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
-      {
-       "name": "Gordon Ramsay Visits Islands Around the US | Uncharted MEGA Episode | National Geographic",
-       "logo": "https://i.ytimg.com/vi/2el-stE5mGM/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=2el-stE5mGM",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=2el-stE5mGM",
-       "id": "2el-stE5mGM",
-       "duration": "2:14:42",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "America 250 Special | Uncharted with Gordon Ramsay MEGA Episode | National Geographic",
-       "logo": "https://i.ytimg.com/vi/46rsWrO1ObU/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=46rsWrO1ObU",
-       "date": "2026-07-11",
-       "plot": "In this Uncharted MEGA Episode, celebrity chef, Gordon Ramsay, travels to different corners of the United States of America to unlock the secrets of regional and unique cuisines. His journey takes him to the Alaska Panhandle to learn how to cook seal with a native Tlingit elder, to Michigan's Upper Peninsula to spearfish in Lake Superior, and to Maine, 'the lobster capital of the world.' Featuring three, full episodes:\n\nAlaska's Panhandle - 00:00 \nChef Gordon Ramsay journeys to the rugged Alaskan Panhandle to unlock the secrets of Alaskan cuisine. On his adventure, he learns how to cook seal w",
-       "page": "https://www.youtube.com/watch?v=46rsWrO1ObU",
-       "id": "46rsWrO1ObU",
-       "duration": "2:14:35",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay's American Food Adventure | America 250 Special | Uncharted MEGA Episode | Nat Geo",
-       "logo": "https://i.ytimg.com/vi/ohqAnjY1_NM/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=ohqAnjY1_NM",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=ohqAnjY1_NM",
-       "id": "ohqAnjY1_NM",
-       "duration": "2:12:21",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay Eats Tasmanian Cuisine (Full Episode) | Gordon Ramsay: Uncharted | National Geographic",
-       "logo": "https://i.ytimg.com/vi/RV9n_eSz4G4/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=RV9n_eSz4G4",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=RV9n_eSz4G4",
-       "id": "RV9n_eSz4G4",
-       "duration": "44:25",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay: Uncharted MEGA Episode | Laos, Morocco, & New Zealand | National Geographic",
-       "logo": "https://i.ytimg.com/vi/rxgy5IL9S00/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=rxgy5IL9S00",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=rxgy5IL9S00",
-       "id": "rxgy5IL9S00",
-       "duration": "2:19:04",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay: Uncharted | S3 MEGA EPISODE | National Geographic",
-       "logo": "https://i.ytimg.com/vi/n44ZJGvm1aY/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=n44ZJGvm1aY",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=n44ZJGvm1aY",
-       "id": "n44ZJGvm1aY",
-       "duration": "4:24:27",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay Journeys to India: Spice Capital of the World (Full Episode) | Uncharted",
-       "logo": "https://i.ytimg.com/vi/Q7M0mn6ic4I/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=Q7M0mn6ic4I",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=Q7M0mn6ic4I",
-       "id": "Q7M0mn6ic4I",
-       "duration": "44:25",
-       "resolve": "ytdlp"
-      },
       {
        "name": "Food Sustainability Around The World | Gordon Ramsay: Uncharted | National Geographic",
        "logo": "https://i.ytimg.com/vi/OASinHe4NF4/hqdefault.jpg",
@@ -22918,28 +22814,6 @@
        "page": "https://www.youtube.com/watch?v=95ORIhBg--k",
        "id": "95ORIhBg--k",
        "duration": "5:30",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay: Uncharted | Holy Mexico: Exploring Oaxaca's Famous Cuisine (Full Episode)",
-       "logo": "https://i.ytimg.com/vi/up8BUFWtRhM/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=up8BUFWtRhM",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=up8BUFWtRhM",
-       "id": "up8BUFWtRhM",
-       "duration": "44:25",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Gordon Ramsay: Uncharted | Peru's Sacred Valley (Full Episode)",
-       "logo": "https://i.ytimg.com/vi/4fVjsSiAYZ8/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=4fVjsSiAYZ8",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=4fVjsSiAYZ8",
-       "id": "4fVjsSiAYZ8",
-       "duration": "47:23",
        "resolve": "ytdlp"
       },
       {
@@ -23459,7 +23333,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/8pPVGJNxezk/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAu-RFaI-0Wbk_CaOMlGzB0GMUFTQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQjt4sNnabi7FWVU9-Bh_2t",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24410,7 +24284,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/EFO_bsg1sw8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAnMtQnJGYSxu9yC84EaA8hQg-Uuw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTHMisqbFv2SmJ7x0333mFz",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24600,9 +24474,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApQFo9_UymPkhZyT7gcdEMNr/16_9_.jpg?sqp=CJykjtkG-oaymwEICIAKENAFSFqi85f_AwYI-bmG2QY=&rs=AOn4CLD0IRqsqUFMMCr8PP_f9CRzYctWCQ",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApQFo9_UymPkhZyT7gcdEMNr/16_9_.jpg?sqp=COzyktkG-oaymwEICIAKENAFSFqi85f_AwYI-bmG2QY=&rs=AOn4CLBOMl6nXq6UE2fIZSblZS5si49HKA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQFo9_UymPkhZyT7gcdEMNr",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24750,7 +24624,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/l-kF4iSg0XM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBSqZA87F24kzNno4W-9-OcMCnOSA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSaRxgCM8VkpwuaWGMgYZ_N",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24843,7 +24717,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/Aoa32UYiuG8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA0JZH03VhikbpnDLL7due2V4Cx4Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRUIXWugMiBb3WztPuuvx9m",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24892,7 +24766,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/M3EvgW16unY/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLArzAe44yqGvWV99neVlWgj01n-tg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSEZkV8jV4Ni9qmL6DeHHt_",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -24996,7 +24870,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/ZjC_pIVqefE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD5WNqCuQ81GfZbxN5xwDiZrZpAtw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSh8zodXEPzYxmI7NXFtLwj",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25122,7 +24996,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/MTf-t81D0_E/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAlJa9uYu2x5A7ttZEyC98HyCSmYg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTJIa0eJqpCC0szLhEl5WXB",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25193,7 +25067,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/W3ApTMpzAho/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBAW133reEgDX_hv19cd5bbrMkRXg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTI-eMc1kmIsQG3NufWi8h6",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25264,7 +25138,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/2senzVSPHjg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfbzXJZAljjSsUE7AU7hEcwoIbAQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTzCMw8mYEZ5WIBaMQkx8wF",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25302,7 +25176,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/TC1973F86YY/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDLiIEmJkRranUwW6FBnmReyrSiNA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQUTD6pYeHPB7PH1SZyPMDC",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25404,9 +25278,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApRIbmwWJDxj6W6zMvSkBYeY/studio_square_thumbnail.jpg?sqp=CN-ijtkG-oaymwEICIAKENAFSFqi85f_AwYI9buG2QY=&rs=AOn4CLBCfuyRtI2RE1PVX6tanUYh3FXM2g",
+   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApRIbmwWJDxj6W6zMvSkBYeY/studio_square_thumbnail.jpg?sqp=CK_xktkG-oaymwEICIAKENAFSFqi85f_AwYI9buG2QY=&rs=AOn4CLBAoBLGkexh-TGDSN3Xsj6aSluQQA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRIbmwWJDxj6W6zMvSkBYeY",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -25554,7 +25428,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/676EWSQEGDQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCZtzyNCVN8zeSGOVIX2PKmdJ6BwA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRfrpHJMdcrhYjAEwa02AhY",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -26857,7 +26731,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/GOg5s5qUfWU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBxHSexXPTM3Wwah24a7GNOwq0AMA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTLjXrSnLbFx-Kcb_-C0--T",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -26928,7 +26802,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/Ca0zAAIVK3E/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDndNB9zTwmBI-ZAPwVsuPjawjB4Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSPM8_S83yKQVQtT2Fgwd1L",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -27593,7 +27467,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/V-Qv9TfG6dw/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDF8N1h3yolQLUvEY8O7ZSm159-mw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSJ9H5cwR_c8W9Mek3dJoFh",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -27895,7 +27769,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/sQGjiieee-A/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC076L1yqXYXHo8sdPAyAkRamvJcg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTD3g-2b8Qb-Q_8vD4VXPMV",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -28351,7 +28225,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/UYtkCjEOc_8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCFfz74UEu82AOI2Q7H5RKY1p2kkQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApToFaQ3a_Di_Ci9QeKHI2VQ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -28653,7 +28527,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/cXqa4_Rf3ck/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAQmQyitqtvkP1gRQuuULvBtZiQrw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQR6cp36c5I1Q4JDG4nySw7",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -29043,7 +28917,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/lwlDCHeOpKE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBegz63zWy1zLGX5eh83Cvlu4gY0g",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApS0Ca2hsGKeMJarh_ZKe4q9",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -29136,7 +29010,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/ce1ibNq73rE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCjhnslwOqDKIpC-UIFbEncNB8DuQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQXSE1L1-WE7KV-a2JOfS0D",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -29240,7 +29114,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/3A-j2LKiOcE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBTPcngHtcSTBBKjHUvNf5QdHt1HA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApR7M_NoSYKlg73UE2DFmmxd",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -29608,7 +29482,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/sPyAQQklc1s/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBhPuX6r8Nddzlrw9Qzg8GueCrJ_w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRq22sn082ZCC9893XtV8xc",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -30218,7 +30092,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/yVlK20ykh28/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBnXiWojy0x3D4_b64VyBJEvF7SYQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRPFIXkI57YIV388q_odYtZ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -30551,9 +30425,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/vi/nupRKzorHsI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAckBIQTqZ7p5B4JGbNaRgQjWpYEA",
+   "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCUdTbvhmrJl03ey1Yu9e1vk6i0cA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRiBHpsyXWG22G8RPNZ6jlb",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -30592,14 +30466,14 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "4pHL1gKEbjU",
+       "name": "Can Will Smith Survive 24 Hours In The Desert? | National Geographic",
        "logo": "https://i.ytimg.com/vi/4pHL1gKEbjU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "date": null,
        "plot": "",
        "page": "https://www.youtube.com/watch?v=4pHL1gKEbjU",
        "id": "4pHL1gKEbjU",
-       "duration": null,
+       "duration": "35:22",
        "resolve": "ytdlp"
       },
       {
@@ -30625,7 +30499,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Followed One Specific Bee From Life to Death | Pt. 2",
+       "name": "We Filmed 30,000 Bees Find a New Home | Documentary (Part 2) | National Geographic",
        "logo": "https://i.ytimg.com/vi/gPcONI3FNIU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=gPcONI3FNIU",
        "date": null,
@@ -30658,7 +30532,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The Mount Everest Avalanche That Killed Thousands",
+       "name": "Inside The Everest Avalanche That Killed 1000's | Documentary",
        "logo": "https://i.ytimg.com/vi/lG5kQlk9AuI/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=lG5kQlk9AuI",
        "date": null,
@@ -30669,7 +30543,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "What's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic",
+       "name": "We Swam With Blue Whales To Learn Why Their Songs Have Changed | Ocean Unknown | National Geographic",
        "logo": "https://i.ytimg.com/vi/bVbdM9yjj2Q/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=bVbdM9yjj2Q",
        "date": null,
@@ -30702,7 +30576,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Inside Divine Mysteries Around the Globe | Story of God with Morgan Freeman MEGA Episode | Nat Geo",
+       "name": "2+ Hours of Morgan Freeman Investigating God and Religious Mysteries",
        "logo": "https://i.ytimg.com/vi/3Np9d9GGT-Y/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=3Np9d9GGT-Y",
        "date": null,
@@ -30823,7 +30697,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Inside Never Before Seen Pyramids | Mega Documentary",
+       "name": "No One Has EVER Been In These Pyramids... Until Now",
        "logo": "https://i.ytimg.com/vi/zW1Kmr8O7is/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=zW1Kmr8O7is",
        "date": null,
@@ -31263,7 +31137,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The Future of Africa (Full Episode) | Africa Earth’s Wild Home | National Geographic",
+       "name": "Saving Africa's Endangered Species: Inside the Fight to Bring Wildlife Back | Documentary",
        "logo": "https://i.ytimg.com/vi/7IQvvawUDzw/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=7IQvvawUDzw",
        "date": null,
@@ -31703,7 +31577,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Inspiring Rescue Attempts After Hurricane Katrina | National Geographic",
+       "name": "A Desperate Place (Full Episode) | Hurricane Katrina: Race Against Time | National Geographic",
        "logo": "https://i.ytimg.com/vi/BG-gQs2opzA/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=BG-gQs2opzA",
        "date": null,
@@ -31769,7 +31643,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "We Followed A Lion Cub Learning to Hunt in the Wild | Documentary",
+       "name": "Lion: The Remarkable TRUE Story of a Royal Cub born in the Wild",
        "logo": "https://i.ytimg.com/vi/alMenZeGN1c/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=alMenZeGN1c",
        "date": null,
@@ -32253,7 +32127,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Will Smith Finds the Largest Snake on Earth (Documentary) | Pole to Pole with Will Smith | Nat Geo",
+       "name": "Will Smith vs. Worlds Largest Snake",
        "logo": "https://i.ytimg.com/vi/0hUI4b1jw-s/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=0hUI4b1jw-s",
        "date": null,
@@ -32792,7 +32666,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Meet the Real Life Carrie Mathison (Full Episode) | Inside the CIA: Secrets & Spies | Nat Geo",
+       "name": "The Secret Life of the Real CIA Spy Behind Carrie Mathison",
        "logo": "https://i.ytimg.com/vi/sHS2T63xJQk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=sHS2T63xJQk",
        "date": null,
@@ -32990,7 +32864,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Can Will Smith Survive Deadly Spiders in The Amazon?",
+       "name": "Will Smith vs. Deadly Spiders in The Amazon",
        "logo": "https://i.ytimg.com/vi/d6iBF-t3P3o/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=d6iBF-t3P3o",
        "date": null,
@@ -33595,7 +33469,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "The South Pole (Full Episode) | Pole to Pole with Will Smith | National Geographic",
+       "name": "Can Will Smith Survive 24 Hours In The Arctic?",
        "logo": "https://i.ytimg.com/vi/tX4QOyRPUmU/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=tX4QOyRPUmU",
        "date": "2026-01-14",
@@ -43814,7 +43688,7 @@
        "resolve": "ytdlp"
       },
       {
-       "name": "Malaysia Airlines (Full Episode) | Drain the Oceans",
+       "name": "MH730: The Tragic Truth Everyone REFUSES To Accept",
        "logo": "https://i.ytimg.com/vi/myBmq87fJeQ/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=myBmq87fJeQ",
        "date": null,
@@ -72611,7 +72485,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/q6jngZv6gcg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLADgJRRS4n2iR7v1mI03In70nHHzg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQxRnnVObSzt6ul65cElvz7",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -73001,7 +72875,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/5OdBlYUmvic/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLC5MwAdPE2ftyTv8Ymnaan3zgtLBA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT5VT7oiz7riKmPzkl2sAe0",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -79309,7 +79183,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/OiyNTeHI6GE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAHUz_-bp3AXfWXdqs2DFjy_4BjtQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApS90YoAu-T8VIj6awyflIym",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -85078,7 +84952,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/L1TJd2iasx0/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAURHLXbLTBLD3Rtj6JdRw6TFVdFQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTjurXykShuUqp7LQcj9s8s",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -93388,7 +93262,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/E6n1VS18S-Y/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCvOMAVZCQsv7nBgi_JGu64lBEjyg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSV6IhEzPW2w60mwFVtXgNR",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -97760,7 +97634,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/_2XVw0STQ2I/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAd4CcxTMrMlI_kIpCokzBj2hG9pw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApToQx3tYIte0BFuJpaXw_Q_",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -97875,7 +97749,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/1rMbKxDjCWI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCJ0yYLIaGXJ-U9_pY4BEIchObC5Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRqWH68o0HgyNpQzBxdL7ZG",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -97946,7 +97820,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/gTBbujrB9zM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAtJcfKh33LeOJGlQYZjXLAmHTrEQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApS_5XNzxO6RHmzlM4xrYrsY",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -98050,7 +97924,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/CVTIhETTFOM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAL1oZdceQ5ZRjALUJ3jTy1KmsTFA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT8eVekDAmQOrJEGetueR-N",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -98429,7 +98303,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/MHHZlCXV_HM/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBsgNevuRXF82-bKWJCGWEYD_HswQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSbBGeewWEz2xD_R3YrmXbW",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -98907,7 +98781,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/_r_nFT2m-Vg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBS57uprdQqiPjv_IDIU6pt4nAnOA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRpidjp1zjROOCKru-89Q1_",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -100221,13 +100095,13 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/wMCXeOGK_yk/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBzFRK5uLdJa6hqqlTCw-snygJSeA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSmU4hWAYQVGQXZN6KfpIXI",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
      "channels": [
       {
-       "name": "Lake Clark in 4k | National Park Documentary",
+       "name": "Lake Clark: The \"Brown Bear\" National Park",
        "logo": "https://i.ytimg.com/vi/wMCXeOGK_yk/hqdefault.jpg",
        "url": "https://www.youtube.com/watch?v=wMCXeOGK_yk",
        "date": null,
@@ -100820,7 +100694,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/6ScjlNV3i5E/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBj87O7FKl7f3g7mgFIPQHJ6TS3KA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSdbzgmWSexF3431900wSzb",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -101100,7 +100974,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/17zeTQU5U8Y/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB87ugcjXTLtlh7DBx2-0KGDoX13Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQgc1mjqyqWzhxQ1i074vea",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -101182,7 +101056,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/tZxtHzkAy-c/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDHtp9yfny124Rskv-zTM4DP-V_Rw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTqgL0ioO1EE7vi-4H0vota",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -101308,7 +101182,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/z5JjTls5kUI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBSVLqSgZJQLrlVyMl8yAmp8bCTwQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRnSNK_H90ufThcTOtKxXyM",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -101852,7 +101726,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/SiDXh92HebI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDZ1LpKsS2FFNuYYSvRzHP8LvpaEw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSd6PAOwYxM-MbfQehavtpu",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -101922,149 +101796,6 @@
        "id": "qDJB2QJuvU4",
        "duration": "44:25",
        "resolve": "ytdlp"
-      },
-      {
-       "name": "If It’s Broke, Fix It | Port Protection",
-       "logo": "https://i.ytimg.com/vi/jIEPWi8LYnU/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=jIEPWi8LYnU",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=jIEPWi8LYnU",
-       "id": "jIEPWi8LYnU",
-       "duration": "1:59",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Getting Ducks in a Row | Port Protection",
-       "logo": "https://i.ytimg.com/vi/VzGIt987kT0/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=VzGIt987kT0",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=VzGIt987kT0",
-       "id": "VzGIt987kT0",
-       "duration": "2:05",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "A Little Redneck Ingenuity | Port Protection",
-       "logo": "https://i.ytimg.com/vi/eqS-c3emmTw/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=eqS-c3emmTw",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=eqS-c3emmTw",
-       "id": "eqS-c3emmTw",
-       "duration": "2:49",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "It Takes a Village | Port Protection",
-       "logo": "https://i.ytimg.com/vi/DcYMHLgsYMY/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=DcYMHLgsYMY",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=DcYMHLgsYMY",
-       "id": "DcYMHLgsYMY",
-       "duration": "2:09",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Musings from Gary | Port Protection",
-       "logo": "https://i.ytimg.com/vi/ECRhGXr12Tg/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=ECRhGXr12Tg",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=ECRhGXr12Tg",
-       "id": "ECRhGXr12Tg",
-       "duration": "2:29",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "In the Same Boat | Port Protection",
-       "logo": "https://i.ytimg.com/vi/AwVYzA8M_-Q/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=AwVYzA8M_-Q",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=AwVYzA8M_-Q",
-       "id": "AwVYzA8M_-Q",
-       "duration": "2:50",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Digging the Scrap Heap | Port Protection",
-       "logo": "https://i.ytimg.com/vi/qs1WrbKOTcs/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=qs1WrbKOTcs",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=qs1WrbKOTcs",
-       "id": "qs1WrbKOTcs",
-       "duration": "1:59",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Bush Engineering | Port Protection",
-       "logo": "https://i.ytimg.com/vi/9H2JkrXpMKY/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=9H2JkrXpMKY",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=9H2JkrXpMKY",
-       "id": "9H2JkrXpMKY",
-       "duration": "2:08",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Come Prepared | Port Protection",
-       "logo": "https://i.ytimg.com/vi/xpR1Kecsg_A/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=xpR1Kecsg_A",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=xpR1Kecsg_A",
-       "id": "xpR1Kecsg_A",
-       "duration": "2:07",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Amanda Learns to Shoot a Gun | Port Protection",
-       "logo": "https://i.ytimg.com/vi/F_d03hA5y-8/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=F_d03hA5y-8",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=F_d03hA5y-8",
-       "id": "F_d03hA5y-8",
-       "duration": "2:47",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Life and Death in Port Protection | Port Protection",
-       "logo": "https://i.ytimg.com/vi/HFMkspHMKKk/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=HFMkspHMKKk",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=HFMkspHMKKk",
-       "id": "HFMkspHMKKk",
-       "duration": "2:27",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Mary Hunts Black Bear | Port Protection",
-       "logo": "https://i.ytimg.com/vi/mWEPIfyMgKw/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=mWEPIfyMgKw",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=mWEPIfyMgKw",
-       "id": "mWEPIfyMgKw",
-       "duration": "1:47",
-       "resolve": "ytdlp"
-      },
-      {
-       "name": "Busy Beaver Trapping | Port Protection",
-       "logo": "https://i.ytimg.com/vi/VCtHfF4-UGk/hqdefault.jpg",
-       "url": "https://www.youtube.com/watch?v=VCtHfF4-UGk",
-       "date": null,
-       "plot": "",
-       "page": "https://www.youtube.com/watch?v=VCtHfF4-UGk",
-       "id": "VCtHfF4-UGk",
-       "duration": "2:45",
-       "resolve": "ytdlp"
       }
      ]
     }
@@ -102077,7 +101808,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/Tt2Y-CIyG1w/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDFpL6nKHQSrM7ftsb5WRSXGnEKzg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTDlm7OufY6HAzNmFAqxWSo",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -106691,7 +106422,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/PG-LYi0m9yE/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCvQvpYTKZ78uHgpFrrgpe28_s9ZQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQ9Okg9_3G5fc65Sx9bwXrH",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -106927,7 +106658,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/ox3CSQDPYF8/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBjL7NnUZnZOgM1WMIpjYDqhdxdIA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQQAOvzvt_EQx3xxFoUNCma",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -107097,7 +106828,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/bnjubyUtOEc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDd2VgX_oOt00FN0SWbD4SPBj-uvg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRPbvEUGTe2438SaLmz9v5v",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -109038,7 +108769,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/IYxe5uoPaYg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB3tcC2L9o88fBaKCw4zL82Pf9FBA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRKnBhl_ku_eYiUcWrk_xoF",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -109252,7 +108983,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/pyw3KhqCjig/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDCQIhOcZuqV_0r0FnmCvP4Ctdh1w",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApQJxCzpWrvyme-XVzLDWcZ5",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -109400,7 +109131,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/BTayClMuWds/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD8YaIOGRDuCPDvRh1-rgWrifNElQ",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRXfl4KBkNHu6ir6pJFhcPR",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -109526,7 +109257,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/3iT6RUG8Eqs/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBrnHn6chc5unqmxrPsbts2YjoV0Q",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApSFRIP7_b6L-wcSBjJQjf7J",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -110246,7 +109977,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/qGdsVhYGMes/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBGV46pPaH8J3ZdoBMp9eZBIYdp6A",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTTlCgjANQf3fpx369B8pSZ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -110592,7 +110323,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/gbsVZMYFJAc/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD49VuQYVx9lUr3bfNtb2EgnwGsKw",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRlrwvkuMUq2D80vn14fTRZ",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -110982,7 +110713,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/6tVlMaBNkpg/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAwYco5upttjrD1uzDZG04rf43lkA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTVsgECHFJGfCEJ7AXI6icA",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -111229,7 +110960,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/R5LRpH62mss/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA0ilireSlfbJNLsXgQoh-DTib4RA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApRnUDGUDM7NH28qDz_gb6VD",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -111452,9 +111183,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApTKIjO3cxylyHOsSLHpx4Hs/studio_square_thumbnail.jpg?sqp=CMz9jdkG-oaymwEICIAKENAFSFqi85f_AwYIzruG2QY=&rs=AOn4CLCqbZJ4wZVuq7KxCoA_Sc0agjwa9g",
+   "logo": "https://i.ytimg.com/pl_c/PLivjPDlt6ApTKIjO3cxylyHOsSLHpx4Hs/studio_square_thumbnail.jpg?sqp=CMygk9kG-oaymwEICIAKENAFSFqi85f_AwYIzruG2QY=&rs=AOn4CLD4l0Agt4gcFIQDJoX4H60oqs22eA",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApTKIjO3cxylyHOsSLHpx4Hs",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -113470,9 +113201,9 @@
    "type": "vod",
    "source": "youtube",
    "resolve": "ytdlp",
-   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApT_2pW5HJl9GnMaNgJO6AgK/16_9_.jpg?sqp=CJWajtkG-oaymwEICIAKENAFSFqi85f_AwYI2KKG2QY=&rs=AOn4CLD8RVzYo-OucXRQdeelTdWoDmdeMg",
+   "logo": "https://i.ytimg.com/tvfilm_banner/PLivjPDlt6ApT_2pW5HJl9GnMaNgJO6AgK/16_9_.jpg?sqp=CJW9k9kG-oaymwEICIAKENAFSFqi85f_AwYI2KKG2QY=&rs=AOn4CLC7xRMxiDVvsBINnwbf2TC5kSfVzg",
    "program_url": "https://www.youtube.com/playlist?list=PLivjPDlt6ApT_2pW5HJl9GnMaNgJO6AgK",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -113697,7 +113428,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/OX8cTtOEEyI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAYdDLV-BifhD_OJGWOgPV4YLDQBQ",
    "program_url": "https://www.youtube.com/playlist?list=PLE2D663ECCE7D60B6",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -113823,7 +113554,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/_7sxrSSK7mI/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCPDagxtSLMHvQir3W7NAl-2FQnog",
    "program_url": "https://www.youtube.com/playlist?list=PLEFEC294987DAC0F4",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
@@ -114235,7 +113966,7 @@
    "resolve": "ytdlp",
    "logo": "https://i.ytimg.com/vi/nLnrqlHDfmQ/hqdefault.jpg?sqp=-oaymwEXCOADEI4CSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBUyNU27e_EbyfG_GHyK17bmmc6Bw",
    "program_url": "https://www.youtube.com/playlist?list=PL269684FB0239EC91",
-   "updated": "2026-12-17 07:50",
+   "updated": "2026-12-18 07:24",
    "sub_categories": [
     {
      "name": "כל הפרקים",
