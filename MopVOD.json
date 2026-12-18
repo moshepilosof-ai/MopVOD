@@ -1,13 +1,13 @@
 {
  "name": "MopVOD",
- "updated": "2026-12-17 20:06",
+ "updated": "2026-12-18 10:10",
  "sources": [
   {
    "name": "Sci-Fi / Horror",
    "file": "vod/ia_SciFi_Horror.json",
    "episodes": 949,
    "seasons": 13,
-   "updated": "2026-12-17 08:09",
+   "updated": "2026-12-18 07:43",
    "newest": "2015-10-06",
    "oldest": "1903-01-01"
   },
@@ -16,7 +16,7 @@
    "file": "vod/ia_classic_tv.json",
    "episodes": 1000,
    "seasons": 10,
-   "updated": "2026-12-17 08:09",
+   "updated": "2026-12-18 07:43",
    "newest": "2024-06-05",
    "oldest": "1945-01-01"
   },
@@ -4449,20 +4449,20 @@
    "oldest": null
   },
   {
-   "name": "Hurricane Katrina: Race Against Time | National Geographic",
+   "name": "Gordon Ramsay: Uncharted | National Geographic",
    "file": "vod/yt_UCpVm7bg6pXKo1Pr6k5kxG9A.json",
-   "episodes": 3,
+   "episodes": 9,
    "seasons": 1,
-   "updated": "2026-12-17 07:50",
-   "newest": "2025-07-28",
-   "oldest": "2025-07-28"
+   "updated": "2026-12-18 07:24",
+   "newest": "2026-07-11",
+   "oldest": "2026-07-11"
   },
   {
    "name": "חדשות בעולם",
    "file": "vod/yt_UCvQmPpU20hw1Trss_CVwaew.json",
    "episodes": 6,
    "seasons": 1,
-   "updated": "2026-12-17 08:09",
+   "updated": "2026-12-18 07:43",
    "newest": null,
    "oldest": null
   },
