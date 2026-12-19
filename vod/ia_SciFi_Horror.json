@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-18 07:43",
+   "updated": "2026-12-19 07:13",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3479,6 +3479,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Vampire Circus 1972",
+       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
+       "url": "https://archive.org/details/vampire-circus-1972_202406",
+       "date": "1972-01-01",
+       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
+       "page": "https://archive.org/details/vampire-circus-1972_202406",
+       "id": "vampire-circus-1972_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Season Of The Witch 1972",
        "logo": "https://archive.org/services/img/season-of-the-witch-1972",
        "url": "https://archive.org/details/season-of-the-witch-1972",
@@ -3585,17 +3596,6 @@
        "plot": "A cursed man searches for a cure to his monstrous condition by visiting the grandson of the infamous Dr. Jekyll.",
        "page": "https://archive.org/details/dr-jekyll-vs-the-werewolf-1972",
        "id": "dr-jekyll-vs-the-werewolf-1972",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Vampire Circus 1972",
-       "logo": "https://archive.org/services/img/vampire-circus-1972_202406",
-       "url": "https://archive.org/details/vampire-circus-1972_202406",
-       "date": "1972-01-01",
-       "plot": "As the plague sweeps the countryside, a quarantined village is visited by a mysterious traveling circus. Soon, young children begin to disappear, and the locals suspect the circus troupe might be hiding a horrifying secret.",
-       "page": "https://archive.org/details/vampire-circus-1972_202406",
-       "id": "vampire-circus-1972_202406",
        "duration": null,
        "resolve": "archive"
       },
@@ -4859,17 +4859,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Nightmare",
-       "logo": "https://archive.org/services/img/nightmare_202107",
-       "url": "https://archive.org/details/nightmare_202107",
-       "date": "1964-01-01",
-       "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
-       "page": "https://archive.org/details/nightmare_202107",
-       "id": "nightmare_202107",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Masque of the Red Death (1964)",
        "logo": "https://archive.org/services/img/the.-masque.of.the.-red.-death.-1964",
        "url": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
@@ -4877,6 +4866,17 @@
        "plot": "The Masque of the Red Death is a 1964 horror film directed by Roger Corman and starring Vincent Price. It follows Prince Prospero, a Satanist, isolates himself and his courtiers in a castle to escape a deadly plague known as the Red Death. As they indulge in a lavish masquerade ball, a mysterious figure representing the plague infiltrates their festivities, leading to a horrifying revelation and the eventual demise of the guests.",
        "page": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
        "id": "the.-masque.of.the.-red.-death.-1964",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Nightmare",
+       "logo": "https://archive.org/services/img/nightmare_202107",
+       "url": "https://archive.org/details/nightmare_202107",
+       "date": "1964-01-01",
+       "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
+       "page": "https://archive.org/details/nightmare_202107",
+       "id": "nightmare_202107",
        "duration": null,
        "resolve": "archive"
       },
@@ -5200,17 +5200,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hands Of A Stranger",
-       "logo": "https://archive.org/services/img/Hand_Of_A_Stranger.avi",
-       "url": "https://archive.org/details/Hand_Of_A_Stranger.avi",
-       "date": "1962-01-01",
-       "plot": "A concert pianist loses his hands in an accident and a surgeon replaces them with the hands of a corpse. Weird things begin to happen.",
-       "page": "https://archive.org/details/Hand_Of_A_Stranger.avi",
-       "id": "Hand_Of_A_Stranger.avi",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Werewolf in a Girls' Dormitory iPod version",
        "logo": "https://archive.org/services/img/werewolf_in_a_girls_dormitory_ipod",
        "url": "https://archive.org/details/werewolf_in_a_girls_dormitory_ipod",
@@ -5219,6 +5208,17 @@
        "page": "https://archive.org/details/werewolf_in_a_girls_dormitory_ipod",
        "id": "werewolf_in_a_girls_dormitory_ipod",
        "duration": "01:23'10",
+       "resolve": "archive"
+      },
+      {
+       "name": "Hands Of A Stranger",
+       "logo": "https://archive.org/services/img/Hand_Of_A_Stranger.avi",
+       "url": "https://archive.org/details/Hand_Of_A_Stranger.avi",
+       "date": "1962-01-01",
+       "plot": "A concert pianist loses his hands in an accident and a surgeon replaces them with the hands of a corpse. Weird things begin to happen.",
+       "page": "https://archive.org/details/Hand_Of_A_Stranger.avi",
+       "id": "Hand_Of_A_Stranger.avi",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8513,17 +8513,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Vampire Bat (1933)",
-       "logo": "https://archive.org/services/img/TheVampireBat1933",
-       "url": "https://archive.org/details/TheVampireBat1933",
-       "date": null,
-       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
-       "page": "https://archive.org/details/TheVampireBat1933",
-       "id": "TheVampireBat1933",
-       "duration": "59:45",
-       "resolve": "archive"
-      },
-      {
        "name": "Creature From The Haunted Sea (1961)",
        "logo": "https://archive.org/services/img/CreatureFromTheHauntedSea1961",
        "url": "https://archive.org/details/CreatureFromTheHauntedSea1961",
@@ -8532,6 +8521,17 @@
        "page": "https://archive.org/details/CreatureFromTheHauntedSea1961",
        "id": "CreatureFromTheHauntedSea1961",
        "duration": "1:14:25",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Vampire Bat (1933)",
+       "logo": "https://archive.org/services/img/TheVampireBat1933",
+       "url": "https://archive.org/details/TheVampireBat1933",
+       "date": null,
+       "plot": "The Vampire Bat takes a different route from most other vampire films of its day and there is as much science in the story as their is supertition. In this film though the science is no bad thing because where there is science there is usually a scientist and scientists often need an assitant. In this film the assistant, Ruth Bertin, is played by the lovely Fay Wray who is also the love interest of the local police chief, Karl Brettschneider and when Karl's hands are not full with his investigtion his arms are filled with Ruth. Busy man! You can find out more about The Vampire Bat at A Passion",
+       "page": "https://archive.org/details/TheVampireBat1933",
+       "id": "TheVampireBat1933",
+       "duration": "59:45",
        "resolve": "archive"
       },
       {
@@ -8557,17 +8557,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Sword And The Dragon (1960)",
-       "logo": "https://archive.org/services/img/SwordAndTheDragon",
-       "url": "https://archive.org/details/SwordAndTheDragon",
-       "date": null,
-       "plot": "\"The Sword and the Dragon\" (1960) is the Americanized version of the Russian film \"Ilya Murometz\" (1956) released by Valiant Pictures and presented by Joseph Harris and Sig Shore. The Russian original, was directed by famed fantasy film maker and animator, Aleksandr Ptushko, and was derived from Russian folklore. It was reportedly the first Russian film made in Cinemascope and 4-channel stereo sound. The Americanized version was released to television in a pan and scan, mono-only version which nonetheless is fondly remembered by American baby boomers who saw it oft-repeated on \"Million Dollar ",
-       "page": "https://archive.org/details/SwordAndTheDragon",
-       "id": "SwordAndTheDragon",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Beast Of Borneo 1934",
        "logo": "https://archive.org/services/img/BeastOfBorneo1934",
        "url": "https://archive.org/details/BeastOfBorneo1934",
@@ -8575,6 +8564,17 @@
        "plot": "Jungle thriller about a Russian scientist who believes he can create a youth formula from the glands of orangutans. Marginally a horror film.",
        "page": "https://archive.org/details/BeastOfBorneo1934",
        "id": "BeastOfBorneo1934",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Sword And The Dragon (1960)",
+       "logo": "https://archive.org/services/img/SwordAndTheDragon",
+       "url": "https://archive.org/details/SwordAndTheDragon",
+       "date": null,
+       "plot": "\"The Sword and the Dragon\" (1960) is the Americanized version of the Russian film \"Ilya Murometz\" (1956) released by Valiant Pictures and presented by Joseph Harris and Sig Shore. The Russian original, was directed by famed fantasy film maker and animator, Aleksandr Ptushko, and was derived from Russian folklore. It was reportedly the first Russian film made in Cinemascope and 4-channel stereo sound. The Americanized version was released to television in a pan and scan, mono-only version which nonetheless is fondly remembered by American baby boomers who saw it oft-repeated on \"Million Dollar ",
+       "page": "https://archive.org/details/SwordAndTheDragon",
+       "id": "SwordAndTheDragon",
        "duration": null,
        "resolve": "archive"
       },
@@ -8700,17 +8700,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Invisible Ghost (1941)",
-       "logo": "https://archive.org/services/img/InvisibleGhost1941",
-       "url": "https://archive.org/details/InvisibleGhost1941",
-       "date": null,
-       "plot": "Bela Lugosi stars as Charles Kessler, a man who has never really got to grips with the fact that his wife has left him. That is the least of his problems though, because there have been a lot of murders recently and they have all taken place on the Kessler estate. You can find out more about Invisible Ghost at A Passion For Horror .",
-       "page": "https://archive.org/details/InvisibleGhost1941",
-       "id": "InvisibleGhost1941",
-       "duration": "1:05:29",
-       "resolve": "archive"
-      },
-      {
        "name": "Beast from Haunted Cave",
        "logo": "https://archive.org/services/img/BeastFromHauntedCave",
        "url": "https://archive.org/details/BeastFromHauntedCave",
@@ -8719,6 +8708,17 @@
        "page": "https://archive.org/details/BeastFromHauntedCave",
        "id": "BeastFromHauntedCave",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Invisible Ghost (1941)",
+       "logo": "https://archive.org/services/img/InvisibleGhost1941",
+       "url": "https://archive.org/details/InvisibleGhost1941",
+       "date": null,
+       "plot": "Bela Lugosi stars as Charles Kessler, a man who has never really got to grips with the fact that his wife has left him. That is the least of his problems though, because there have been a lot of murders recently and they have all taken place on the Kessler estate. You can find out more about Invisible Ghost at A Passion For Horror .",
+       "page": "https://archive.org/details/InvisibleGhost1941",
+       "id": "InvisibleGhost1941",
+       "duration": "1:05:29",
        "resolve": "archive"
       },
       {
@@ -9074,17 +9074,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dungeon Of Harrow",
-       "logo": "https://archive.org/services/img/DungeonOfHarrow",
-       "url": "https://archive.org/details/DungeonOfHarrow",
-       "date": null,
-       "plot": "A man is shipwrecked on the island of a cruel count and taken prisoner. This film was written and directed by comic book artist Pat Boyette.",
-       "page": "https://archive.org/details/DungeonOfHarrow",
-       "id": "DungeonOfHarrow",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Brain That Wouldn't Die Upgrade",
        "logo": "https://archive.org/services/img/BrainThatWouldntDieUpgrade",
        "url": "https://archive.org/details/BrainThatWouldntDieUpgrade",
@@ -9092,6 +9081,17 @@
        "plot": "Yet another version of this sci-fi/horror \"classic.\" After being decapitated in a car crash, \"Jan in the Pan\" needs a new body, and deranged surgeon/fiancee Herb Evers begins stalking strippers with the hope of performing a full-body transplant and eventually getting the best of both worlds. Naturally, things do not go quite as planned. I believe this is a clearer/sharper transfer of \"Brain\" than many (most?) of the others available in the Archive. Run time is 82 minutes, so all of the shocking gore (dismemberment, neck chewing) is intact.",
        "page": "https://archive.org/details/BrainThatWouldntDieUpgrade",
        "id": "BrainThatWouldntDieUpgrade",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dungeon Of Harrow",
+       "logo": "https://archive.org/services/img/DungeonOfHarrow",
+       "url": "https://archive.org/details/DungeonOfHarrow",
+       "date": null,
+       "plot": "A man is shipwrecked on the island of a cruel count and taken prisoner. This film was written and directed by comic book artist Pat Boyette.",
+       "page": "https://archive.org/details/DungeonOfHarrow",
+       "id": "DungeonOfHarrow",
        "duration": null,
        "resolve": "archive"
       },
@@ -9338,17 +9338,6 @@
        "resolve": "archive"
       },
       {
-       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR",
-       "logo": "https://archive.org/services/img/MANOSBLOODYPITHORROR",
-       "url": "https://archive.org/details/MANOSBLOODYPITHORROR",
-       "date": null,
-       "plot": "A COMPLETE DVD. Features custom menu either poster art or still shot from one of the movies overlaid with an audio track. Burning process is beyond easy: Download zipped folder, open it, extract the VIDEO_TS folder and burn to disc, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This disc features MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR as well the preview and intermission reels. Enjoy the show! Made from stuff that's already here.",
-       "page": "https://archive.org/details/MANOSBLOODYPITHORROR",
-       "id": "MANOSBLOODYPITHORROR",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Bloody Pit Of Horror",
        "logo": "https://archive.org/services/img/BloodyPitOfHorror_201508",
        "url": "https://archive.org/details/BloodyPitOfHorror_201508",
@@ -9356,6 +9345,17 @@
        "plot": "This film has fallen into the Public Domain.",
        "page": "https://archive.org/details/BloodyPitOfHorror_201508",
        "id": "BloodyPitOfHorror_201508",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR",
+       "logo": "https://archive.org/services/img/MANOSBLOODYPITHORROR",
+       "url": "https://archive.org/details/MANOSBLOODYPITHORROR",
+       "date": null,
+       "plot": "A COMPLETE DVD. Features custom menu either poster art or still shot from one of the movies overlaid with an audio track. Burning process is beyond easy: Download zipped folder, open it, extract the VIDEO_TS folder and burn to disc, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This disc features MANOS THE HANDS OF FATE & BLOODY PIT OF HORROR as well the preview and intermission reels. Enjoy the show! Made from stuff that's already here.",
+       "page": "https://archive.org/details/MANOSBLOODYPITHORROR",
+       "id": "MANOSBLOODYPITHORROR",
        "duration": null,
        "resolve": "archive"
       },
@@ -9382,17 +9382,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Phantom Carraige",
-       "logo": "https://archive.org/services/img/PhantomCarraige",
-       "url": "https://archive.org/details/PhantomCarraige",
-       "date": null,
-       "plot": "The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. Released on New Year's Day, it was directed by and starred Victor SjÃ¶strÃ¶m, alongside Hilda BorgstrÃ¶m, Tore Svennberg and Astrid Holm.[1] It is based on the novel Thy Soul Shall Bear Witness! (KÃ¶rkarlen; 1912), by Nobel-prize winning Swedish author Selma LagerlÃ¶f. The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influ",
-       "page": "https://archive.org/details/PhantomCarraige",
-       "id": "PhantomCarraige",
-       "duration": "1:46:29",
-       "resolve": "archive"
-      },
-      {
        "name": "Curtis Harrington's \"NIGHT TIDE\" (1961) HQ 16/9 + movie trailer",
        "logo": "https://archive.org/services/img/CurtisHarringtonsnightTide1961Hq169",
        "url": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
@@ -9401,6 +9390,17 @@
        "page": "https://archive.org/details/CurtisHarringtonsnightTide1961Hq169",
        "id": "CurtisHarringtonsnightTide1961Hq169",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Phantom Carraige",
+       "logo": "https://archive.org/services/img/PhantomCarraige",
+       "url": "https://archive.org/details/PhantomCarraige",
+       "date": null,
+       "plot": "The Phantom Carriage (Swedish: KÃ¶rkarlen) is a 1921 Swedish romantic horror film, generally considered to be one of the central works in the history of Swedish cinema. Released on New Year's Day, it was directed by and starred Victor SjÃ¶strÃ¶m, alongside Hilda BorgstrÃ¶m, Tore Svennberg and Astrid Holm.[1] It is based on the novel Thy Soul Shall Bear Witness! (KÃ¶rkarlen; 1912), by Nobel-prize winning Swedish author Selma LagerlÃ¶f. The film is notable for its special effects, its advanced (for the time) narrative structure with flashbacks within flashbacks, and for having been a major influ",
+       "page": "https://archive.org/details/PhantomCarraige",
+       "id": "PhantomCarraige",
+       "duration": "1:46:29",
        "resolve": "archive"
       },
       {
@@ -9536,17 +9536,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Spooks Run Wild_Weirdness bad Movie",
-       "logo": "https://archive.org/services/img/SpooksRunWild_weirdnessBadMovie",
-       "url": "https://archive.org/details/SpooksRunWild_weirdnessBadMovie",
-       "date": null,
-       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the East Side Kids 1941 \"Spooks Run Wild\" with Bela Lugosi.",
-       "page": "https://archive.org/details/SpooksRunWild_weirdnessBadMovie",
-       "id": "SpooksRunWild_weirdnessBadMovie",
-       "duration": "1:38:09",
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: NIGHTMARE CASTLE and CEMETARY OF THE LIVING DEAD",
        "logo": "https://archive.org/services/img/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
        "url": "https://archive.org/details/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
@@ -9555,6 +9544,17 @@
        "page": "https://archive.org/details/DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
        "id": "DRIVEINSHOWNIGHTMARECASTLECEMETARYLIVINGDEAD_20170430",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Spooks Run Wild_Weirdness bad Movie",
+       "logo": "https://archive.org/services/img/SpooksRunWild_weirdnessBadMovie",
+       "url": "https://archive.org/details/SpooksRunWild_weirdnessBadMovie",
+       "date": null,
+       "plot": "Public Access TV show \"Weirdness Really Bad Movie\" hosts public domain movies and ads clean comedy sketches enjoyable for the whole family. Today's film is the East Side Kids 1941 \"Spooks Run Wild\" with Bela Lugosi.",
+       "page": "https://archive.org/details/SpooksRunWild_weirdnessBadMovie",
+       "id": "SpooksRunWild_weirdnessBadMovie",
+       "duration": "1:38:09",
        "resolve": "archive"
       },
       {
@@ -9591,6 +9591,17 @@
        "resolve": "archive"
       },
       {
+       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE BEAST FROM HAUNTED CAVE & A BUCKET OF BLOOD",
+       "logo": "https://archive.org/services/img/BEASTHAUNTEDCAVEBUCKETBLOOD",
+       "url": "https://archive.org/details/BEASTHAUNTEDCAVEBUCKETBLOOD",
+       "date": null,
+       "plot": "A COMPLETE DVD. Features custom menu with poster art or still photo overlayed with a drive-in style audio. Burning is real easy. Just download the zipped folder, open it and extract the VIDEO TS folder. Now you grab a blank disc and burn, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This one another Roger Corman double-bill (and there's gonna be more, just lettin' you know), this time it's THE BEAST FROM HAUNTED CAVE & A BUCKET OF BLOOD, with previews and intermission show as well.",
+       "page": "https://archive.org/details/BEASTHAUNTEDCAVEBUCKETBLOOD",
+       "id": "BEASTHAUNTEDCAVEBUCKETBLOOD",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Rituals ( 1977) upgrade",
        "logo": "https://archive.org/services/img/Rituals1977",
        "url": "https://archive.org/details/Rituals1977",
@@ -9610,17 +9621,6 @@
        "page": "https://archive.org/details/TheLittleShopOfHorrors-WeirdnessBadMovie",
        "id": "TheLittleShopOfHorrors-WeirdnessBadMovie",
        "duration": "1:59:25",
-       "resolve": "archive"
-      },
-      {
-       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT: THE BEAST FROM HAUNTED CAVE & A BUCKET OF BLOOD",
-       "logo": "https://archive.org/services/img/BEASTHAUNTEDCAVEBUCKETBLOOD",
-       "url": "https://archive.org/details/BEASTHAUNTEDCAVEBUCKETBLOOD",
-       "date": null,
-       "plot": "A COMPLETE DVD. Features custom menu with poster art or still photo overlayed with a drive-in style audio. Burning is real easy. Just download the zipped folder, open it and extract the VIDEO TS folder. Now you grab a blank disc and burn, that's the easiest way. I've also uploaded the files outside the .zip so they can be viewed here on this site. This one another Roger Corman double-bill (and there's gonna be more, just lettin' you know), this time it's THE BEAST FROM HAUNTED CAVE & A BUCKET OF BLOOD, with previews and intermission show as well.",
-       "page": "https://archive.org/details/BEASTHAUNTEDCAVEBUCKETBLOOD",
-       "id": "BEASTHAUNTEDCAVEBUCKETBLOOD",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9910,6 +9910,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Count Schlockula's Shock Show Volume 4",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume4",
+       "url": "https://archive.org/details/CountSchlockulasShockShowVolume4",
+       "date": null,
+       "plot": "The Count bids you welcome.....as he brings you the 1980 thriller ALIEN CONTAMINATION. Also, The next thrilling chapter of FLASH GORDON CONQUERS THE UNIVERSE. The Count wishes pleasant viewing.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowVolume4",
+       "id": "CountSchlockulasShockShowVolume4",
+       "duration": "1:41:48",
+       "resolve": "archive"
+      },
+      {
        "name": "The Pyx (1973)",
        "logo": "https://archive.org/services/img/the-pyx-1973",
        "url": "https://archive.org/details/the-pyx-1973",
@@ -9929,17 +9940,6 @@
        "page": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
        "id": "attack-of-the-giant-leeches-1959-horror-sci",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Count Schlockula's Shock Show Volume 4",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume4",
-       "url": "https://archive.org/details/CountSchlockulasShockShowVolume4",
-       "date": null,
-       "plot": "The Count bids you welcome.....as he brings you the 1980 thriller ALIEN CONTAMINATION. Also, The next thrilling chapter of FLASH GORDON CONQUERS THE UNIVERSE. The Count wishes pleasant viewing.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowVolume4",
-       "id": "CountSchlockulasShockShowVolume4",
-       "duration": "1:41:48",
        "resolve": "archive"
       },
       {
@@ -10086,17 +10086,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bloody. Pit.of. Horror/Il Boia Scarlatto",
-       "logo": "https://archive.org/services/img/bloody.-pit.of.-horror",
-       "url": "https://archive.org/details/bloody.-pit.of.-horror",
-       "date": null,
-       "plot": "This edition of \"Bloody Pit of Horror\" omits the message from the Marquis de Sade, and includes Italian-langage credits. All dialogue is dubbed English, and runtime is about 87 minutes. This is a straight print -- no superimposed images, no animated intros.",
-       "page": "https://archive.org/details/bloody.-pit.of.-horror",
-       "id": "bloody.-pit.of.-horror",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - THE BRAIN & WEREWOLF IN A GIRL'S DORMITORY",
        "logo": "https://archive.org/services/img/BRAINWEREWOLF",
        "url": "https://archive.org/details/BRAINWEREWOLF",
@@ -10104,6 +10093,17 @@
        "plot": "A COMPLETE DVD. Zipped folder contains the pre-programed dvd, with the custom menu w/ poster art and audio. Just down load the .zip, open it, extract the VIDEO_TS folder and burn, that's the quickest way. I've also upload the files outside the .zip so they can be viewed here on the site. This disc contains the movies THE BRAIN & WEREWOLF IN A GIRLS DORMITORY, as well as the preview and intermission reels, laid out to play like an old drive-in show.",
        "page": "https://archive.org/details/BRAINWEREWOLF",
        "id": "BRAINWEREWOLF",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bloody. Pit.of. Horror/Il Boia Scarlatto",
+       "logo": "https://archive.org/services/img/bloody.-pit.of.-horror",
+       "url": "https://archive.org/details/bloody.-pit.of.-horror",
+       "date": null,
+       "plot": "This edition of \"Bloody Pit of Horror\" omits the message from the Marquis de Sade, and includes Italian-langage credits. All dialogue is dubbed English, and runtime is about 87 minutes. This is a straight print -- no superimposed images, no animated intros.",
+       "page": "https://archive.org/details/bloody.-pit.of.-horror",
+       "id": "bloody.-pit.of.-horror",
        "duration": null,
        "resolve": "archive"
       },
