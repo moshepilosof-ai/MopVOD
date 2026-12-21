@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-20 07:28",
+   "updated": "2026-12-21 08:16",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3765,13 +3765,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Fifth Cord 1971",
-       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
-       "url": "https://archive.org/details/the-fifth-cord-1971",
+       "name": "The Devil's Nightmare 1971",
+       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
+       "url": "https://archive.org/details/the-devils-nightmare-1971",
        "date": "1971-01-01",
-       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
-       "page": "https://archive.org/details/the-fifth-cord-1971",
-       "id": "the-fifth-cord-1971",
+       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
+       "page": "https://archive.org/details/the-devils-nightmare-1971",
+       "id": "the-devils-nightmare-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3787,13 +3787,13 @@
        "resolve": "archive"
       },
       {
-       "name": "The Devil's Nightmare 1971",
-       "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
-       "url": "https://archive.org/details/the-devils-nightmare-1971",
+       "name": "The Fifth Cord 1971",
+       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
+       "url": "https://archive.org/details/the-fifth-cord-1971",
        "date": "1971-01-01",
-       "plot": "A group of tourists traveling on a bus take a detour to stay overnight in a castle owned by a family cursed with a history of Satanism and death.",
-       "page": "https://archive.org/details/the-devils-nightmare-1971",
-       "id": "the-devils-nightmare-1971",
+       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
+       "page": "https://archive.org/details/the-fifth-cord-1971",
+       "id": "the-fifth-cord-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3809,17 +3809,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Werewolf Vs The Vampire Woman 1971",
-       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
-       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
-       "date": "1971-01-01",
-       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
-       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
-       "id": "the-werewolf-vs-the-vampire-woman_202407",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Night Evelyn Came Out Of The Grave 1971",
        "logo": "https://archive.org/services/img/the-night-evelyn-came-out-of-the-grave-1971_202407",
        "url": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
@@ -3827,6 +3816,17 @@
        "plot": "A rich, mentally-unstable man - with a penchant for playing deadly S&M games with women who resemble his dead wife - sparks off a chain of bizarre events after getting remarried.",
        "page": "https://archive.org/details/the-night-evelyn-came-out-of-the-grave-1971_202407",
        "id": "the-night-evelyn-came-out-of-the-grave-1971_202407",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Werewolf Vs The Vampire Woman 1971",
+       "logo": "https://archive.org/services/img/the-werewolf-vs-the-vampire-woman_202407",
+       "url": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
+       "date": "1971-01-01",
+       "plot": "Two friends tour the French countryside as they try to uncover the secret of a lost vampire. They take shelter in the castle of a mysterious man who has a secret of his own.",
+       "page": "https://archive.org/details/the-werewolf-vs-the-vampire-woman_202407",
+       "id": "the-werewolf-vs-the-vampire-woman_202407",
        "duration": null,
        "resolve": "archive"
       },
@@ -4683,6 +4683,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Die! Die! My Darling 1965",
+       "logo": "https://archive.org/services/img/die-die-my-darling-1965",
+       "url": "https://archive.org/details/die-die-my-darling-1965",
+       "date": "1965-01-01",
+       "plot": "A young woman is held captive and terrorized by her deceased fiancés demented mother who blames her for her son's death.",
+       "page": "https://archive.org/details/die-die-my-darling-1965",
+       "id": "die-die-my-darling-1965",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The 10th Victim 1965",
        "logo": "https://archive.org/services/img/the-10th-victim-1965",
        "url": "https://archive.org/details/the-10th-victim-1965",
@@ -4712,17 +4723,6 @@
        "plot": "Aboard a British train, mysterious fortune teller Dr. Schreck uses tarot cards to read the futures of five fellow passengers.",
        "page": "https://archive.org/details/dr-terrors-house-of-horrors-1965",
        "id": "dr-terrors-house-of-horrors-1965",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Die! Die! My Darling 1965",
-       "logo": "https://archive.org/services/img/die-die-my-darling-1965",
-       "url": "https://archive.org/details/die-die-my-darling-1965",
-       "date": "1965-01-01",
-       "plot": "A young woman is held captive and terrorized by her deceased fiancés demented mother who blames her for her son's death.",
-       "page": "https://archive.org/details/die-die-my-darling-1965",
-       "id": "die-die-my-darling-1965",
        "duration": null,
        "resolve": "archive"
       },
@@ -5497,17 +5497,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hercules in the Haunted World (1961)",
-       "logo": "https://archive.org/services/img/hercules.-in.-the.-haunted.-world.-1961",
-       "url": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
-       "date": "1961-01-01",
-       "plot": "\"Hercules in the Haunted World\" is a 1961 Italian film directed by the renowned filmmaker Mario Bava . Known as \"Ercole al centro della Terra\" in Italian, this film blends the sword-and-sandal genre with elements of fantasy and horror, creating a unique viewing experience. In this adventure, Hercules, portrayed by Reg Park , embarks on a perilous journey to rescue his beloved Princess Deianira (played by Leonora Ruffo ), who has fallen into a catatonic state due to a curse. Deianira's uncle, King Lico (played by Christopher Lee ), usurps the throne, leading Hercules to consult the oracle Medea",
-       "page": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
-       "id": "hercules.-in.-the.-haunted.-world.-1961",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Pit And The Pendulum (1961)",
        "logo": "https://archive.org/services/img/pit-and-the-pendulum-1961_202510",
        "url": "https://archive.org/details/pit-and-the-pendulum-1961_202510",
@@ -5515,6 +5504,17 @@
        "plot": "The Pit and the Pendulum is a 1961 American horror film directed by Roger Corman, starring Vincent Price, Barbara Steele, John Kerr, and Luana Anders. The screenplay by Richard Matheson was loosely inspired by Edgar Allan Poe's 1842 short story of the same name. Set in sixteenth-century Spain, the story is about a young Englishman who visits a foreboding castle to investigate his sister's mysterious death. After a series of horrific revelations, apparently ghostly appearances and violent deaths, the young man becomes strapped to the titular torture device by his lunatic brother-in-law during t",
        "page": "https://archive.org/details/pit-and-the-pendulum-1961_202510",
        "id": "pit-and-the-pendulum-1961_202510",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hercules in the Haunted World (1961)",
+       "logo": "https://archive.org/services/img/hercules.-in.-the.-haunted.-world.-1961",
+       "url": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
+       "date": "1961-01-01",
+       "plot": "\"Hercules in the Haunted World\" is a 1961 Italian film directed by the renowned filmmaker Mario Bava . Known as \"Ercole al centro della Terra\" in Italian, this film blends the sword-and-sandal genre with elements of fantasy and horror, creating a unique viewing experience. In this adventure, Hercules, portrayed by Reg Park , embarks on a perilous journey to rescue his beloved Princess Deianira (played by Leonora Ruffo ), who has fallen into a catatonic state due to a curse. Deianira's uncle, King Lico (played by Christopher Lee ), usurps the throne, leading Hercules to consult the oracle Medea",
+       "page": "https://archive.org/details/hercules.-in.-the.-haunted.-world.-1961",
+       "id": "hercules.-in.-the.-haunted.-world.-1961",
        "duration": null,
        "resolve": "archive"
       },
@@ -5640,6 +5640,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Atom Age Vampire (1960)",
+       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
+       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "date": "1960-01-01",
+       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
+       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
+       "id": "atom.-age.-vampire.-1960",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Two Faces Of Dr. Jeykll",
        "logo": "https://archive.org/services/img/the-two-faces-of-dr.-jeykll",
        "url": "https://archive.org/details/the-two-faces-of-dr.-jeykll",
@@ -5658,17 +5669,6 @@
        "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
        "page": "https://archive.org/details/black-sunday-1960_202405",
        "id": "black-sunday-1960_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Atom Age Vampire (1960)",
-       "logo": "https://archive.org/services/img/atom.-age.-vampire.-1960",
-       "url": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "date": "1960-01-01",
-       "plot": "\"Atom Age Vampire\" is a 1960 Italian horror film directed by Anton Giulio Majano. It follows Jeanette Moreneau, a stripper who becomes disfigured in a car accident. A scientist, Dr. Alberto Levin, develops a serum to restore her beauty. However, as the treatment begins to fail, he resorts to unethical methods, including murder, to obtain the necessary ingredients for the serum. The film explores themes of obsession and the consequences of scientific experimentation.",
-       "page": "https://archive.org/details/atom.-age.-vampire.-1960",
-       "id": "atom.-age.-vampire.-1960",
        "duration": null,
        "resolve": "archive"
       },
@@ -7179,6 +7179,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Before I Hang (1940)",
+       "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
+       "url": "https://archive.org/details/before.-i.-hang.-1940",
+       "date": "1940-01-01",
+       "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
+       "page": "https://archive.org/details/before.-i.-hang.-1940",
+       "id": "before.-i.-hang.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Devil Bat",
        "logo": "https://archive.org/services/img/thedevilbat",
        "url": "https://archive.org/details/thedevilbat",
@@ -7197,17 +7208,6 @@
        "plot": "The Mummy's Hand is a 1940 American horror film directed by Christy Cabanne and produced by Ben Pivar. It follows archaeologists Steve Banning and Babe Jenson as they search for the tomb of Princess Ananka in Egypt. They awaken the mummy Kharis, who is controlled by the High Priest Andoheb, leading to a series of deadly encounters as they uncover ancient secrets and face the mummy's wrath.",
        "page": "https://archive.org/details/the.-mummys.-hand.-1940",
        "id": "the.-mummys.-hand.-1940",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Before I Hang (1940)",
-       "logo": "https://archive.org/services/img/before.-i.-hang.-1940",
-       "url": "https://archive.org/details/before.-i.-hang.-1940",
-       "date": "1940-01-01",
-       "plot": "Before I Hang is a 1940 American horror film starring Boris Karloff. It follows Dr. John Garth, played by Boris Karloff, is sentenced to death for performing a mercy killing. While on death row, he continues his research on a serum to reverse aging, but after testing it on himself, he becomes younger and develops violent tendencies, leading to a series of murders before ultimately confronting his fate.",
-       "page": "https://archive.org/details/before.-i.-hang.-1940",
-       "id": "before.-i.-hang.-1940",
        "duration": null,
        "resolve": "archive"
       }
@@ -7888,17 +7888,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Frankenstein ( 1931) Doblada Al Español FULL HD",
-       "logo": "https://archive.org/services/img/frankenstein-1931-doblada-al-espanol",
-       "url": "https://archive.org/details/frankenstein-1931-doblada-al-espanol",
-       "date": "1931-01-01",
-       "plot": "El doctor Henry Von Frankenstein acomete un experimento tenebroso: construir, a partir de fragmentos de cadáveres, un nuevo ser humano. Con la ayuda de su criado Fritz, se adentra durante la noche en los cementerios de la localidad para arrancar a los cadáveres las partes que necesita. Lo que ignora es que el cerebro que ha utilizado en su experimento había pertenecido a un criminal.",
-       "page": "https://archive.org/details/frankenstein-1931-doblada-al-espanol",
-       "id": "frankenstein-1931-doblada-al-espanol",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Frankenstein (1931)",
        "logo": "https://archive.org/services/img/frankenstein.-1931",
        "url": "https://archive.org/details/frankenstein.-1931",
@@ -7906,6 +7895,17 @@
        "plot": "Frankenstein is a 1931 American pre-Code science fiction gothic horror film directed by James Whale, produced by Carl Laemmle Jr. , and adapted from the 1927 play Frankenstein: An Adventure in the Macabre by Peggy Webling, which in turn was based on Mary Shelley's 1818 novel Frankenstein; or, The Modern Prometheus. It follows Dr. Henry Frankenstein, an obsessed scientist, assembles a creature from body parts of the deceased and brings it to life using electricity. However, the creature, portrayed by Boris Karloff, escapes and wreaks havoc, leading to tragic consequences as Frankenstein confron",
        "page": "https://archive.org/details/frankenstein.-1931",
        "id": "frankenstein.-1931",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Frankenstein ( 1931) Doblada Al Español FULL HD",
+       "logo": "https://archive.org/services/img/frankenstein-1931-doblada-al-espanol",
+       "url": "https://archive.org/details/frankenstein-1931-doblada-al-espanol",
+       "date": "1931-01-01",
+       "plot": "El doctor Henry Von Frankenstein acomete un experimento tenebroso: construir, a partir de fragmentos de cadáveres, un nuevo ser humano. Con la ayuda de su criado Fritz, se adentra durante la noche en los cementerios de la localidad para arrancar a los cadáveres las partes que necesita. Lo que ignora es que el cerebro que ha utilizado en su experimento había pertenecido a un criminal.",
+       "page": "https://archive.org/details/frankenstein-1931-doblada-al-espanol",
+       "id": "frankenstein-1931-doblada-al-espanol",
        "duration": null,
        "resolve": "archive"
       },
@@ -9173,17 +9173,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dr Jekyll and Mr Hyde (1913)",
-       "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
-       "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
-       "date": null,
-       "plot": "William King Baggot stars in this early dramatization of Robert Louis Stephensonâs classic horror story. Although the script maintains the essence of the original story there are a quite a few differences. In this version, for instance, Jekyll is romantically involved with a woman named Alice. Please note that this is a silent movie and no soundtrack has been added. You can learn more about the film at A Passion for Horror",
-       "page": "https://archive.org/details/DrJekyllAndMrHyde1913",
-       "id": "DrJekyllAndMrHyde1913",
-       "duration": "26:41",
-       "resolve": "archive"
-      },
-      {
        "name": "Carnival of Souls ( iPod Video Version )",
        "logo": "https://archive.org/services/img/carnival_of_souls",
        "url": "https://archive.org/details/carnival_of_souls",
@@ -9192,6 +9181,17 @@
        "page": "https://archive.org/details/carnival_of_souls",
        "id": "carnival_of_souls",
        "duration": "01:22:59",
+       "resolve": "archive"
+      },
+      {
+       "name": "Dr Jekyll and Mr Hyde (1913)",
+       "logo": "https://archive.org/services/img/DrJekyllAndMrHyde1913",
+       "url": "https://archive.org/details/DrJekyllAndMrHyde1913",
+       "date": null,
+       "plot": "William King Baggot stars in this early dramatization of Robert Louis Stephensonâs classic horror story. Although the script maintains the essence of the original story there are a quite a few differences. In this version, for instance, Jekyll is romantically involved with a woman named Alice. Please note that this is a silent movie and no soundtrack has been added. You can learn more about the film at A Passion for Horror",
+       "page": "https://archive.org/details/DrJekyllAndMrHyde1913",
+       "id": "DrJekyllAndMrHyde1913",
+       "duration": "26:41",
        "resolve": "archive"
       },
       {
@@ -9415,17 +9415,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
-       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "date": null,
-       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
-       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
-       "duration": "3:36:58",
-       "resolve": "archive"
-      },
-      {
        "name": "Creature from the Haunted Sea",
        "logo": "https://archive.org/services/img/creaturefromthehauntedsea_1961",
        "url": "https://archive.org/details/creaturefromthehauntedsea_1961",
@@ -9434,6 +9423,17 @@
        "page": "https://archive.org/details/creaturefromthehauntedsea_1961",
        "id": "creaturefromthehauntedsea_1961",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In Week 8 - Terror Triple Feature",
+       "logo": "https://archive.org/services/img/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "url": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "date": null,
+       "plot": "Welcome back to everyone's favorite drive-in where the hot dogs are hot, the popcorn popped, and the movies are usually bad. Regrettably, I am sad to say we do not have a cartoon this week ... but we had to make room for our first \"Terrible Terror Triple Feature\"! In answer to several requests, we are proud to present those two terrible turkeys - \"The Giant Gila Monster\" and \"The Killer Shrews\" - but as an extra bonus feature, we bring you \"Attack of The Giant Leeches\". Yes, my fellow followers of fun horrors, that is three films for the price of none! And though there is no cartoon, there are",
+       "page": "https://archive.org/details/ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "id": "ShockerInternetDriveInWeek8-TerrorTripleFeature",
+       "duration": "3:36:58",
        "resolve": "archive"
       },
       {
@@ -9910,6 +9910,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Attack Of The Giant Leeches (1959) Horror, Sci Fi",
+       "logo": "https://archive.org/services/img/attack-of-the-giant-leeches-1959-horror-sci",
+       "url": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
+       "date": null,
+       "plot": "A slimy chiller about a giant leech-infested swamp, where the leeches begin to prey on human flesh. A backwoods game warden and a local doctor discover that giant leeches are responsible for disappearances and deaths in a local swamp, but the local police don't believe them.",
+       "page": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
+       "id": "attack-of-the-giant-leeches-1959-horror-sci",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Count Schlockula's Shock Show Volume 4",
        "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume4",
        "url": "https://archive.org/details/CountSchlockulasShockShowVolume4",
@@ -9928,17 +9939,6 @@
        "plot": "A cult is thought to be involved in the death of a drug addicted prostitute.",
        "page": "https://archive.org/details/the-pyx-1973",
        "id": "the-pyx-1973",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Attack Of The Giant Leeches (1959) Horror, Sci Fi",
-       "logo": "https://archive.org/services/img/attack-of-the-giant-leeches-1959-horror-sci",
-       "url": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
-       "date": null,
-       "plot": "A slimy chiller about a giant leech-infested swamp, where the leeches begin to prey on human flesh. A backwoods game warden and a local doctor discover that giant leeches are responsible for disappearances and deaths in a local swamp, but the local police don't believe them.",
-       "page": "https://archive.org/details/attack-of-the-giant-leeches-1959-horror-sci",
-       "id": "attack-of-the-giant-leeches-1959-horror-sci",
        "duration": null,
        "resolve": "archive"
       },
@@ -10086,17 +10086,6 @@
        "resolve": "archive"
       },
       {
-       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - THE BRAIN & WEREWOLF IN A GIRL'S DORMITORY",
-       "logo": "https://archive.org/services/img/BRAINWEREWOLF",
-       "url": "https://archive.org/details/BRAINWEREWOLF",
-       "date": null,
-       "plot": "A COMPLETE DVD. Zipped folder contains the pre-programed dvd, with the custom menu w/ poster art and audio. Just down load the .zip, open it, extract the VIDEO_TS folder and burn, that's the quickest way. I've also upload the files outside the .zip so they can be viewed here on the site. This disc contains the movies THE BRAIN & WEREWOLF IN A GIRLS DORMITORY, as well as the preview and intermission reels, laid out to play like an old drive-in show.",
-       "page": "https://archive.org/details/BRAINWEREWOLF",
-       "id": "BRAINWEREWOLF",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Bloody. Pit.of. Horror/Il Boia Scarlatto",
        "logo": "https://archive.org/services/img/bloody.-pit.of.-horror",
        "url": "https://archive.org/details/bloody.-pit.of.-horror",
@@ -10104,6 +10093,17 @@
        "plot": "This edition of \"Bloody Pit of Horror\" omits the message from the Marquis de Sade, and includes Italian-langage credits. All dialogue is dubbed English, and runtime is about 87 minutes. This is a straight print -- no superimposed images, no animated intros.",
        "page": "https://archive.org/details/bloody.-pit.of.-horror",
        "id": "bloody.-pit.of.-horror",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - THE BRAIN & WEREWOLF IN A GIRL'S DORMITORY",
+       "logo": "https://archive.org/services/img/BRAINWEREWOLF",
+       "url": "https://archive.org/details/BRAINWEREWOLF",
+       "date": null,
+       "plot": "A COMPLETE DVD. Zipped folder contains the pre-programed dvd, with the custom menu w/ poster art and audio. Just down load the .zip, open it, extract the VIDEO_TS folder and burn, that's the quickest way. I've also upload the files outside the .zip so they can be viewed here on the site. This disc contains the movies THE BRAIN & WEREWOLF IN A GIRLS DORMITORY, as well as the preview and intermission reels, laid out to play like an old drive-in show.",
+       "page": "https://archive.org/details/BRAINWEREWOLF",
+       "id": "BRAINWEREWOLF",
        "duration": null,
        "resolve": "archive"
       },
@@ -10207,6 +10207,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Night Of The Devils 1972",
+       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
+       "url": "https://archive.org/details/night-of-the-devils-1972",
+       "date": null,
+       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
+       "page": "https://archive.org/details/night-of-the-devils-1972",
+       "id": "night-of-the-devils-1972",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Zombie ' 90 Extreme Pestilence (1991)",
        "logo": "https://archive.org/services/img/zombie-90-extreme-pestilence-1991",
        "url": "https://archive.org/details/zombie-90-extreme-pestilence-1991",
@@ -10225,17 +10236,6 @@
        "plot": "Hola and bienvenidos to your favorite squared-circle for Mexican wrestling mayhem and monsters por favor! And who better than to defend the honor of our cinema haunt than Mexico's own masked hero of the ring, Santo... or Samson as he was renamed north of the boarder. First up, after a few coming attractions and a calypso flavored Tom And Jerry cartoon, we start things out with \"Samson Vs. The Vampire Women\". This 1962 grapple fest features our hero battling a group of 200 year old blood suckers looking for some fresh blood. Then, after a brief intermission, we finish up with 1963's \"Samson In ",
        "page": "https://archive.org/details/week-133",
        "id": "week-133",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Night Of The Devils 1972",
-       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
-       "url": "https://archive.org/details/night-of-the-devils-1972",
-       "date": null,
-       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
-       "page": "https://archive.org/details/night-of-the-devils-1972",
-       "id": "night-of-the-devils-1972",
        "duration": null,
        "resolve": "archive"
       },
@@ -10262,17 +10262,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Nightmare Never Ends (1980) horror",
-       "logo": "https://archive.org/services/img/TheNightmareNeverEnds",
-       "url": "https://archive.org/details/TheNightmareNeverEnds",
-       "date": null,
-       "plot": "A cop (Cameron Mitchell) crosses paths with the seemingly ageless leader of a satanic cult.",
-       "page": "https://archive.org/details/TheNightmareNeverEnds",
-       "id": "TheNightmareNeverEnds",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Crucible Of Terror 1971",
        "logo": "https://archive.org/services/img/crucible-of-terror-1971",
        "url": "https://archive.org/details/crucible-of-terror-1971",
@@ -10280,6 +10269,17 @@
        "plot": "A deranged sculptor who creates particularly lifelike bronze sculptures edges to the brink of artistic success when the art market latches onto one of his masterpieces. No one realises that he is a maniac who uses real women as moulds for his sculptures, but lurking inside his latest work is a live model hell-bent on avenging her submersion in liquid bronze.",
        "page": "https://archive.org/details/crucible-of-terror-1971",
        "id": "crucible-of-terror-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Nightmare Never Ends (1980) horror",
+       "logo": "https://archive.org/services/img/TheNightmareNeverEnds",
+       "url": "https://archive.org/details/TheNightmareNeverEnds",
+       "date": null,
+       "plot": "A cop (Cameron Mitchell) crosses paths with the seemingly ageless leader of a satanic cult.",
+       "page": "https://archive.org/details/TheNightmareNeverEnds",
+       "id": "TheNightmareNeverEnds",
        "duration": null,
        "resolve": "archive"
       },
@@ -10449,17 +10449,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Curse Of The Doll People",
-       "logo": "https://archive.org/services/img/the-curse-of-the-doll-people",
-       "url": "https://archive.org/details/the-curse-of-the-doll-people",
-       "date": null,
-       "plot": "After witnessing a forbidden voodoo ritual, four mexican tourists are cursed by a witch doctor.",
-       "page": "https://archive.org/details/the-curse-of-the-doll-people",
-       "id": "the-curse-of-the-doll-people",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Doctor Of Doom (1963)",
        "logo": "https://archive.org/services/img/doctor-of-doom-1963-full-movie",
        "url": "https://archive.org/details/doctor-of-doom-1963-full-movie",
@@ -10467,6 +10456,17 @@
        "plot": "Through blood-spattered annals of the Dark Ages walk the undead.",
        "page": "https://archive.org/details/doctor-of-doom-1963-full-movie",
        "id": "doctor-of-doom-1963-full-movie",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Curse Of The Doll People",
+       "logo": "https://archive.org/services/img/the-curse-of-the-doll-people",
+       "url": "https://archive.org/details/the-curse-of-the-doll-people",
+       "date": null,
+       "plot": "After witnessing a forbidden voodoo ritual, four mexican tourists are cursed by a witch doctor.",
+       "page": "https://archive.org/details/the-curse-of-the-doll-people",
+       "id": "the-curse-of-the-doll-people",
        "duration": null,
        "resolve": "archive"
       },

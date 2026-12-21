@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-20 07:28",
+   "updated": "2026-12-21 08:16",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -4198,6 +4198,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Flash Gordon Series 54-55",
+       "logo": "https://archive.org/services/img/fg-1-12",
+       "url": "https://archive.org/details/fg-1-12",
+       "date": "1954-01-01",
+       "plot": "Diverging from the storyline of the comics, the series set Flash, Dale Arden and Dr. Zarkov in the year 3203. As agents of the Galactic Bureau of Investigation, the team travels the galaxy in their ship the Sky Flash , battling cosmic villains under the order of Commander Paul Richards",
+       "page": "https://archive.org/details/fg-1-12",
+       "id": "fg-1-12",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "1954 episode of \"The Perry Como Show\"",
        "logo": "https://archive.org/services/img/perrycomoshow",
        "url": "https://archive.org/details/perrycomoshow",
@@ -5266,17 +5277,6 @@
        "plot": "Episode 1.15 25 May 1949. Features Yul Brynner (with blonde hair!) as Dr Nestri. Contains original Westinghouse ads presented by Betty Furness.",
        "page": "https://archive.org/details/StudioOne_FlowersFromAStranger",
        "id": "StudioOne_FlowersFromAStranger",
-       "duration": "52 mins",
-       "resolve": "archive"
-      },
-      {
-       "name": "Studio One - Two Sharp Knives",
-       "logo": "https://archive.org/services/img/StudioOne_TwoSharpKnives",
-       "url": "https://archive.org/details/StudioOne_TwoSharpKnives",
-       "date": "1949-01-01",
-       "plot": "This is Season 2 Episode 10 Original Air Date 14 November 1949 Based on a story By Dashiell Hammet CAST Stanley Ridges Wynne Gibson Theodore Newton Peggy French Richard Purdy Hildy Parks Robert Emhardt Seth Arnold William Lee Tony Pellerin Paul Porter Richard Robbins Abe Vigoda Roland Wood Charles Kuhn Features original Westinghouse ads/demonstrations with Betty Furness",
-       "page": "https://archive.org/details/StudioOne_TwoSharpKnives",
-       "id": "StudioOne_TwoSharpKnives",
        "duration": "52 mins",
        "resolve": "archive"
       },
@@ -7024,17 +7024,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Electric Company - 1971-1977 TV Series (Incomplete)",
-       "logo": "https://archive.org/services/img/the-classic-electric-company-episode-166",
-       "url": "https://archive.org/details/the-classic-electric-company-episode-166",
-       "date": null,
-       "plot": "The Electric Company belongs to Sesame Workshop. This is a (work-in-progress) playlist of every episode of the classic Electric Company available for viewing. If you have any episodes you'd like to contribute, let me know in the reviews below! By the way, here are some episodes we have a little information on but don't have the whole thing yet. Do you have these, by any chance? Show 130 Features J, AR, OI/OY. Highlights include Silhouette Blends for J and the Wild Guess game show featuring \"far\". Show 161 Features double consonants. Highlights include the Very Short Book of Dick and Jane and a",
-       "page": "https://archive.org/details/the-classic-electric-company-episode-166",
-       "id": "the-classic-electric-company-episode-166",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "BATMAN S3 E1 \"Enter Batgirl, Exit Penguin\"",
        "logo": "https://archive.org/services/img/batman31",
        "url": "https://archive.org/details/batman31",
@@ -7042,6 +7031,17 @@
        "plot": "S3 E1 \"Enter Batgirl Exit Penguin\" Watch and Download all episodes! https://m4uhd.tv/watch-tvseries-batman-19661968-228671.html Direct Downloads! SEASON 1 https://streamm4u.club/f/myeg8a5-6wxen84 https://streamm4u.club/f/j-my8bdg28163g6 https://streamm4u.club/f/13k01bj2klzq2ry https://streamm4u.club/f/z7ek8ijgk8genp3 https://streamm4u.club/f/z7ek8ijgk8gk7py https://streamm4u.club/f/36ypzbmx3n0yrqg https://streamm4u.club/f/x4zpwi58kelx67l https://streamm4u.club/f/47z2miz6ndkyng- https://streamm4u.club/f/24zrki20jgl3jey https://streamm4u.club/f/w3kr8bngr5jll5j https://streamm4u.club/f/qyp38aeg3z",
        "page": "https://archive.org/details/batman31",
        "id": "batman31",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Electric Company - 1971-1977 TV Series (Incomplete)",
+       "logo": "https://archive.org/services/img/the-classic-electric-company-episode-166",
+       "url": "https://archive.org/details/the-classic-electric-company-episode-166",
+       "date": null,
+       "plot": "The Electric Company belongs to Sesame Workshop. This is a (work-in-progress) playlist of every episode of the classic Electric Company available for viewing. If you have any episodes you'd like to contribute, let me know in the reviews below! By the way, here are some episodes we have a little information on but don't have the whole thing yet. Do you have these, by any chance? Show 130 Features J, AR, OI/OY. Highlights include Silhouette Blends for J and the Wild Guess game show featuring \"far\". Show 161 Features double consonants. Highlights include the Very Short Book of Dick and Jane and a",
+       "page": "https://archive.org/details/the-classic-electric-company-episode-166",
+       "id": "the-classic-electric-company-episode-166",
        "duration": null,
        "resolve": "archive"
       },
@@ -7849,6 +7849,17 @@
        "resolve": "archive"
       },
       {
+       "name": "GEORGE & MILDRED (1976-79) (Full Series)",
+       "logo": "https://archive.org/services/img/george-mildred-1976-79",
+       "url": "https://archive.org/details/george-mildred-1976-79",
+       "date": null,
+       "plot": "George and Mildred Roper have just moved into a middle-class neighborhood.",
+       "page": "https://archive.org/details/george-mildred-1976-79",
+       "id": "george-mildred-1976-79",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "1958 NFL Championship",
        "logo": "https://archive.org/services/img/1958NflChampionship",
        "url": "https://archive.org/details/1958NflChampionship",
@@ -7878,17 +7889,6 @@
        "plot": "Beverly Hillbillies Ep12 The Great Feud",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep12_The_Great_Feud",
        "id": "Beverly_Hillbillies_Ep12_The_Great_Feud",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "GEORGE & MILDRED (1976-79) (Full Series)",
-       "logo": "https://archive.org/services/img/george-mildred-1976-79",
-       "url": "https://archive.org/details/george-mildred-1976-79",
-       "date": null,
-       "plot": "George and Mildred Roper have just moved into a middle-class neighborhood.",
-       "page": "https://archive.org/details/george-mildred-1976-79",
-       "id": "george-mildred-1976-79",
        "duration": null,
        "resolve": "archive"
       },
@@ -8110,6 +8110,17 @@
        "page": "https://archive.org/details/ClimaxCasinoRoyale",
        "id": "ClimaxCasinoRoyale",
        "duration": "51:49",
+       "resolve": "archive"
+      },
+      {
+       "name": "Firing Line - TV Show - 1966",
+       "logo": "https://archive.org/services/img/firing-line-tv-show-1966",
+       "url": "https://archive.org/details/firing-line-tv-show-1966",
+       "date": null,
+       "plot": "Firing Line - TV Show - 1966 Not complete Firing Line is an American public affairs show founded in and hosted by conservative author and columnist William F. Buckley Jr. from 1966 to 1999, and relaunched in 2018 with host Margaret Hoover. Under Buckley, 1,504 episodes over 33 years made Firing Line the longest-running public affairs show in television history with a single host. The program, which featured many influential public figures in the United States, won an Emmy Award in 1969.",
+       "page": "https://archive.org/details/firing-line-tv-show-1966",
+       "id": "firing-line-tv-show-1966",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8696,6 +8707,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
+       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "date": null,
+       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
+       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Guadalcanal",
        "logo": "https://archive.org/services/img/VAS_06_Guadalcanal",
        "url": "https://archive.org/details/VAS_06_Guadalcanal",
@@ -8791,17 +8813,6 @@
        "plot": "The Adventures Of Robin Hood ep 04 Friar Tuck",
        "page": "https://archive.org/details/Robin_Hood_04_Friar_Tuck",
        "id": "Robin_Hood_04_Friar_Tuck",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Doctor Who (Season 1 - first 13 episodes) (restored, colorized) (BBC sci-fi, 1963)",
-       "logo": "https://archive.org/services/img/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "url": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "date": null,
-       "plot": "Doctor Who is a British science fiction television series broadcast by the BBC since 1963. The series, created by Sydney Newman , C. E. Webber and Donald Wilson , depicts the adventures of an extraterrestrial being called the Doctor , part of a humanoid species called Time Lords . The Doctor travels in the universe and in time using a time travelling spaceship called the TARDIS , which externally appears as a British police box . While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes . The Doctor often travels with companions . Beginning with William ",
-       "page": "https://archive.org/details/doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
-       "id": "doctor-who-1963-s-1e-1-colorzied-serial-720p-hd",
        "duration": null,
        "resolve": "archive"
       },
@@ -9125,6 +9136,17 @@
        "resolve": "archive"
       },
       {
+       "name": "CH5 \"Survival\" Episodes (Apr 1997-1999)",
+       "logo": "https://archive.org/services/img/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "url": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "date": null,
+       "plot": "Natural History Documentaries",
+       "page": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
+       "id": "ch5polarodysseyparadoxoftheemperorsoct1998",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Johnny Carson Show",
        "logo": "https://archive.org/services/img/TheJohnnyCarsonShow",
        "url": "https://archive.org/details/TheJohnnyCarsonShow",
@@ -9133,6 +9155,17 @@
        "page": "https://archive.org/details/TheJohnnyCarsonShow",
        "id": "TheJohnnyCarsonShow",
        "duration": "18:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "Blake's 7 - The Making Of - Season 1 through 3 - MP4",
+       "logo": "https://archive.org/services/img/blakes-7-the-making-of-season-1-through-3-mp4",
+       "url": "https://archive.org/details/blakes-7-the-making-of-season-1-through-3-mp4",
+       "date": null,
+       "plot": "Blake's 7 - The Making Of - Season 1 through 3 - MP4 Video Size: 640x480 -- Blake's 7 (sometimes styled Blakes7) is a British science fiction television series produced by the BBC. Four 13-episode series were broadcast on BBC1 between 1978 and 1981. It was created by Terry Nation, produced by David Maloney (Seasons 1-3) and Vere Lorrimer (Season 4), and the script editor throughout its run was Chris Boucher. The main character, at least initially, was Roj Blake, played by Gareth Thomas. The series was inspired by various fictional media, including Robin Hood, Star Trek, Passage to Marseille, T",
+       "page": "https://archive.org/details/blakes-7-the-making-of-season-1-through-3-mp4",
+       "id": "blakes-7-the-making-of-season-1-through-3-mp4",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9187,17 +9220,6 @@
        "plot": "The Jack Benny Show from September 15 1953",
        "page": "https://archive.org/details/Jack_Benny_09_15_1953",
        "id": "Jack_Benny_09_15_1953",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "CH5 \"Survival\" Episodes (Apr 1997-1999)",
-       "logo": "https://archive.org/services/img/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "url": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "date": null,
-       "plot": "Natural History Documentaries",
-       "page": "https://archive.org/details/ch5polarodysseyparadoxoftheemperorsoct1998",
-       "id": "ch5polarodysseyparadoxoftheemperorsoct1998",
        "duration": null,
        "resolve": "archive"
       },
@@ -9576,6 +9598,17 @@
        "resolve": "archive"
       },
       {
+       "name": "DANGER UXB (1979) (Full Series)",
+       "logo": "https://archive.org/services/img/danger-uxb-1979",
+       "url": "https://archive.org/details/danger-uxb-1979",
+       "date": null,
+       "plot": "The series chronicles the exploits of the fictional Royal Engineer Tunnelling Company 97, which has been made a bomb disposal unit to deal with the thousands of unexploded bombs (\"UXBs\") in London during the Battle of Britain.",
+       "page": "https://archive.org/details/danger-uxb-1979",
+       "id": "danger-uxb-1979",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bob DIgs Rock And Roll",
        "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x33_Bob_DIgs_Rock_And_Roll",
        "url": "https://archive.org/details/Love_That_Bob_Ep4x33_Bob_DIgs_Rock_And_Roll",
@@ -9616,17 +9649,6 @@
        "plot": "The Jack Benny Show from April 19 1953",
        "page": "https://archive.org/details/Jack_Benny_04_19_1953",
        "id": "Jack_Benny_04_19_1953",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "DANGER UXB (1979) (Full Series)",
-       "logo": "https://archive.org/services/img/danger-uxb-1979",
-       "url": "https://archive.org/details/danger-uxb-1979",
-       "date": null,
-       "plot": "The series chronicles the exploits of the fictional Royal Engineer Tunnelling Company 97, which has been made a bomb disposal unit to deal with the thousands of unexploded bombs (\"UXBs\") in London during the Battle of Britain.",
-       "page": "https://archive.org/details/danger-uxb-1979",
-       "id": "danger-uxb-1979",
        "duration": null,
        "resolve": "archive"
       },
@@ -9862,6 +9884,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Cagney & Lacey Season 2",
+       "logo": "https://archive.org/services/img/cagney-and-lacey-season-2",
+       "url": "https://archive.org/details/cagney-and-lacey-season-2",
+       "date": null,
+       "plot": "The Complete Season 2 of Cagney and Lacey",
+       "page": "https://archive.org/details/cagney-and-lacey-season-2",
+       "id": "cagney-and-lacey-season-2",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Early Candid Camera",
        "logo": "https://archive.org/services/img/EarlyCandidCamera",
        "url": "https://archive.org/details/EarlyCandidCamera",
@@ -9924,17 +9957,6 @@
        "plot": "Love That Bob Ep 4x25 Bob Saves Harvey",
        "page": "https://archive.org/details/Love_That_Bob_Ep4x25_Bob_Saves_Harvey",
        "id": "Love_That_Bob_Ep4x25_Bob_Saves_Harvey",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Cagney & Lacey Season 2",
-       "logo": "https://archive.org/services/img/cagney-and-lacey-season-2",
-       "url": "https://archive.org/details/cagney-and-lacey-season-2",
-       "date": null,
-       "plot": "The Complete Season 2 of Cagney and Lacey",
-       "page": "https://archive.org/details/cagney-and-lacey-season-2",
-       "id": "cagney-and-lacey-season-2",
        "duration": null,
        "resolve": "archive"
       },
@@ -10258,17 +10280,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Adventures Of Ozzie And Harriet Season Three",
-       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-three",
-       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
-       "date": null,
-       "plot": "The Adventures Of Ozzie And Harriet Season Three",
-       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
-       "id": "the-adventures-of-ozzie-and-harriet-season-three",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Electra Woman and Dyna Girl \"The Spider Lady\"",
        "logo": "https://archive.org/services/img/electra-woman",
        "url": "https://archive.org/details/electra-woman",
@@ -10276,6 +10287,17 @@
        "plot": "Electra Woman and Dyna Girl \"The Spider Lady\"",
        "page": "https://archive.org/details/electra-woman",
        "id": "electra-woman",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Adventures Of Ozzie And Harriet Season Three",
+       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-three",
+       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
+       "date": null,
+       "plot": "The Adventures Of Ozzie And Harriet Season Three",
+       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-three",
+       "id": "the-adventures-of-ozzie-and-harriet-season-three",
        "duration": null,
        "resolve": "archive"
       },
@@ -10720,6 +10742,17 @@
        "resolve": "archive"
       },
       {
+       "name": "DUTY FREE (1984-86) (Full Series)",
+       "logo": "https://archive.org/services/img/duty-free-1984-86",
+       "url": "https://archive.org/details/duty-free-1984-86",
+       "date": null,
+       "plot": "David and Amy are on holiday in Spain, where they meet Robert and Linda, who are also holidaymakers. David and Linda spend their holiday trying to find some time alone together away from their spouses.",
+       "page": "https://archive.org/details/duty-free-1984-86",
+       "id": "duty-free-1984-86",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Youngest Outlaw",
        "logo": "https://archive.org/services/img/Robin_Hood_13_The_Youngest_Outlaw",
        "url": "https://archive.org/details/Robin_Hood_13_The_Youngest_Outlaw",
@@ -10727,17 +10760,6 @@
        "plot": "The Adventures Of Robin Hood ep 13 The Youngest Outlaw",
        "page": "https://archive.org/details/Robin_Hood_13_The_Youngest_Outlaw",
        "id": "Robin_Hood_13_The_Youngest_Outlaw",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Mickey Rooney Show Misc 09",
-       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_09",
-       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
-       "date": null,
-       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 09 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
-       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
-       "id": "The_Mickey_Rooney_Show_Misc_ep_09",
        "duration": null,
        "resolve": "archive"
       },
@@ -10750,6 +10772,17 @@
        "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
        "id": "SpacePatrol-theLaughingAlien1953",
        "duration": "29:23",
+       "resolve": "archive"
+      },
+      {
+       "name": "The Mickey Rooney Show Misc 09",
+       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_09",
+       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
+       "date": null,
+       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" misc 09 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
+       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
+       "id": "The_Mickey_Rooney_Show_Misc_ep_09",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10771,17 +10804,6 @@
        "plot": "The Midnight Special (1974) 1 Ike & Tina Turner Proud Mary 2 Barry White Can't Get Enough Of Your Love, Babe 3 Sly & The Family Stone Thank You (Falletinme Be Mice Elf Agin) 4 David Essex Rock On 5 The O'Jays Love Train 6 Marvin Gaye Let's Get It On 7 Golden Earring Radar Love 8 Bill Withers Ain't No Sunshine 9 James Brown The Payback Part 1 10 Gordon Lightfoot Sundown 11 Gladys Knight & B B King The Thrill Is Gone 12 Maria Muldaur Midnight At The Oasis 13 Neil Sedaka Laughter In The Rain 14 Redbone Come And Get Your Love 15 Aerosmith The Train Kept A Rollin'",
        "page": "https://archive.org/details/the-midnight-special-1974",
        "id": "the-midnight-special-1974",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "DUTY FREE (1984-86) (Full Series)",
-       "logo": "https://archive.org/services/img/duty-free-1984-86",
-       "url": "https://archive.org/details/duty-free-1984-86",
-       "date": null,
-       "plot": "David and Amy are on holiday in Spain, where they meet Robert and Linda, who are also holidaymakers. David and Linda spend their holiday trying to find some time alone together away from their spouses.",
-       "page": "https://archive.org/details/duty-free-1984-86",
-       "id": "duty-free-1984-86",
        "duration": null,
        "resolve": "archive"
       },
@@ -11035,28 +11057,6 @@
        "plot": "Love That Bob ep 5x13 Bob Plays Margaret's Game",
        "page": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
        "id": "Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "TIMESLIP (1970-71) (Full Series)",
-       "logo": "https://archive.org/services/img/timeslip-1970-71",
-       "url": "https://archive.org/details/timeslip-1970-71",
-       "date": null,
-       "plot": "Simon and Liz were teenage friends who fell into a time hole and found themselves trapped in various periods of the 20th century, where they encounter all sorts of adventures. Many of them involve the nefarious Commander Traynor, who is also traveling in time.",
-       "page": "https://archive.org/details/timeslip-1970-71",
-       "id": "timeslip-1970-71",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Intruders",
-       "logo": "https://archive.org/services/img/Robin_Hood_18_The_Intruders",
-       "url": "https://archive.org/details/Robin_Hood_18_The_Intruders",
-       "date": null,
-       "plot": "The Adventures of Robin Hood ep 18 The Intruders",
-       "page": "https://archive.org/details/Robin_Hood_18_The_Intruders",
-       "id": "Robin_Hood_18_The_Intruders",
        "duration": null,
        "resolve": "archive"
       }
