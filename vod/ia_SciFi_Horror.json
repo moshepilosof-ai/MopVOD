@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-21 08:16",
+   "updated": "2026-12-22 08:25",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -4063,17 +4063,6 @@
        "plot": "An aging widow hides a deadly secret which she will do anything to keep buried.",
        "page": "https://archive.org/details/what-ever-happened-to-aunt-alice-1969",
        "id": "what-ever-happened-to-aunt-alice-1969",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Destroy All Monsters (AIP version - HD reconstruction)",
-       "logo": "https://archive.org/services/img/DestroyAllMonstersRedMenace",
-       "url": "https://archive.org/details/DestroyAllMonstersRedMenace",
-       "date": "1969-05-23",
-       "plot": "2017 HD reconstruction of the AIP dubbed US cut of Destroy All Monsters by Red Menace. This version (v2.0) corrects several errors and problems with the original version, released in 2016.",
-       "page": "https://archive.org/details/DestroyAllMonstersRedMenace",
-       "id": "DestroyAllMonstersRedMenace",
        "duration": null,
        "resolve": "archive"
       },
@@ -10482,17 +10471,6 @@
        "resolve": "archive"
       },
       {
-       "name": "MILL OF THE STONE WOMEN",
-       "logo": "https://archive.org/services/img/mill-of-the-stone-women",
-       "url": "https://archive.org/details/mill-of-the-stone-women",
-       "date": null,
-       "plot": "In 19th century Holland, a professor of fine arts and an unlicensed surgeon run a secret lab where the professor's ill daughter receives blood-transfusions from kidnapped female victims who posthumously become macabre art.",
-       "page": "https://archive.org/details/mill-of-the-stone-women",
-       "id": "mill-of-the-stone-women",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "I Eat Your Skin horror movie",
        "logo": "https://archive.org/services/img/i-eat-your-skin",
        "url": "https://archive.org/details/i-eat-your-skin",
@@ -10500,6 +10478,17 @@
        "plot": "A writer (William Joyce) meets a girl (Heather Hewitt) whose mad-doctor father turns Caribbean islanders into zombies.",
        "page": "https://archive.org/details/i-eat-your-skin",
        "id": "i-eat-your-skin",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "MILL OF THE STONE WOMEN",
+       "logo": "https://archive.org/services/img/mill-of-the-stone-women",
+       "url": "https://archive.org/details/mill-of-the-stone-women",
+       "date": null,
+       "plot": "In 19th century Holland, a professor of fine arts and an unlicensed surgeon run a secret lab where the professor's ill daughter receives blood-transfusions from kidnapped female victims who posthumously become macabre art.",
+       "page": "https://archive.org/details/mill-of-the-stone-women",
+       "id": "mill-of-the-stone-women",
        "duration": null,
        "resolve": "archive"
       },

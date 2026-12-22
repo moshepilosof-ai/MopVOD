@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-21 08:16",
+   "updated": "2026-12-22 08:25",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -405,17 +405,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Die Harald Schmidt Show",
-       "logo": "https://archive.org/services/img/87577577",
-       "url": "https://archive.org/details/87577577",
-       "date": "1998-01-01",
-       "plot": "Hier findet ihr Folgen der Harald Schmidt Show aus dem Jahr 1998. Ich wünsche euch eine gute Unterhaltung und vor allem viel Spaß. Euer weitze45",
-       "page": "https://archive.org/details/87577577",
-       "id": "87577577",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Life of Birds (1998 TV documentary series)",
        "logo": "https://archive.org/services/img/thelifeofbirds1998BBC",
        "url": "https://archive.org/details/thelifeofbirds1998BBC",
@@ -423,6 +412,17 @@
        "plot": "David Attenborough's comprehensive and richly detailed study of birds, examining the variety of different species and their ways of life.",
        "page": "https://archive.org/details/thelifeofbirds1998BBC",
        "id": "thelifeofbirds1998BBC",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Die Harald Schmidt Show",
+       "logo": "https://archive.org/services/img/87577577",
+       "url": "https://archive.org/details/87577577",
+       "date": "1998-01-01",
+       "plot": "Hier findet ihr Folgen der Harald Schmidt Show aus dem Jahr 1998. Ich wünsche euch eine gute Unterhaltung und vor allem viel Spaß. Euer weitze45",
+       "page": "https://archive.org/details/87577577",
+       "id": "87577577",
        "duration": null,
        "resolve": "archive"
       },
@@ -2226,6 +2226,17 @@
        "plot": "Every episode of all three seasons of the classic Krofft 1974-1976 TV show \"Land of the Lost\" Subscribe to Land of the Lore on YouTube for Land of the lost content! ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ https://www.youtube.com/@LOTLore",
        "page": "https://archive.org/details/LotLFullSeries",
        "id": "LotLFullSeries",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Im Land Der Saurier - Land of the Lost German Dub",
+       "logo": "https://archive.org/services/img/im-land-der-saurier",
+       "url": "https://archive.org/details/im-land-der-saurier",
+       "date": "1974-01-01",
+       "plot": "Out of the 43 episodes of Land of the Lost only 7 of the German Dub \"Im Land der Saurier\" survive (in public circulation). Of These 7, only 5 have their German Dubbing completely intact. They are: Season 1 Episode 10 - The Paku Who Came to Dinner (Die Macht der Düfte) Season 1 Episode 14 - Stone Soup (Steinsuppe) Season 1 Episode 15 - Elsewhen (Begegnung mit der Zukunft) Season 1 Episode 16 - Hurricane (Der Wirbelsturm) - Missing German first half Season 1 Episode 17 - Circle (Die Grotte zum Zeittor) Season 2 Episode 9 - Nice Day (Gefährliche Pflanzen) Season 2 Episode 12 - Split Personality (",
+       "page": "https://archive.org/details/im-land-der-saurier",
+       "id": "im-land-der-saurier",
        "duration": null,
        "resolve": "archive"
       },
@@ -7376,6 +7387,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Hill street blues Season 5",
+       "logo": "https://archive.org/services/img/hill.street.blues.s-05",
+       "url": "https://archive.org/details/hill.street.blues.s-05",
+       "date": null,
+       "plot": "The Complete Season 5",
+       "page": "https://archive.org/details/hill.street.blues.s-05",
+       "id": "hill.street.blues.s-05",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Big Cast",
        "logo": "https://archive.org/services/img/Dragnet_TheBigCast",
        "url": "https://archive.org/details/Dragnet_TheBigCast",
@@ -7431,17 +7453,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Hill street blues Season 5",
-       "logo": "https://archive.org/services/img/hill.street.blues.s-05",
-       "url": "https://archive.org/details/hill.street.blues.s-05",
-       "date": null,
-       "plot": "The Complete Season 5",
-       "page": "https://archive.org/details/hill.street.blues.s-05",
-       "id": "hill.street.blues.s-05",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Batman the 1943 serials",
        "logo": "https://archive.org/services/img/Batman1943Chapter01TheElectricalBrain",
        "url": "https://archive.org/details/Batman1943Chapter01TheElectricalBrain",
@@ -7449,6 +7460,17 @@
        "plot": "These are a set of serials I found on a media computer hard drive",
        "page": "https://archive.org/details/Batman1943Chapter01TheElectricalBrain",
        "id": "Batman1943Chapter01TheElectricalBrain",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Hill street blues season 4",
+       "logo": "https://archive.org/services/img/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
+       "url": "https://archive.org/details/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
+       "date": null,
+       "plot": "The complete Season 4",
+       "page": "https://archive.org/details/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
+       "id": "hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
        "duration": null,
        "resolve": "archive"
       },
@@ -7461,17 +7483,6 @@
        "page": "https://archive.org/details/Bonanza_-_Badge_Without_Honor",
        "id": "Bonanza_-_Badge_Without_Honor",
        "duration": "49:23",
-       "resolve": "archive"
-      },
-      {
-       "name": "Hill street blues season 4",
-       "logo": "https://archive.org/services/img/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
-       "url": "https://archive.org/details/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
-       "date": null,
-       "plot": "The complete Season 4",
-       "page": "https://archive.org/details/hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
-       "id": "hill.street.blues.s-04e-01.heres.adventure.heres.romance.sdtv.x-264",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8549,6 +8560,17 @@
        "plot": "The Big False Make from the 1950's series Dragnet",
        "page": "https://archive.org/details/Dragnet_The_Big_False_Make",
        "id": "Dragnet_The_Big_False_Make",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Jon Stewart Show (1993-1995)",
+       "logo": "https://archive.org/services/img/the_john_stewart_show_1993-1995",
+       "url": "https://archive.org/details/the_john_stewart_show_1993-1995",
+       "date": null,
+       "plot": "The Jon Stewart Show is a late night talk show that was hosted by comedian Jon Stewart . The program premiered on MTV in 1993 as a 30-minute daily offering and became one of the network’s more popular shows. Through a series of events that began with Arsenio Hall stepping down from his late-night talk show and the acquisition of Paramount Communications by Viacom , the parent company of MTV at the time, The Jon Stewart Show was retooled and launched in daily syndication for the 1994-1995 season as a 60-minute program with the first episode airing on September 12, 1994. [1] It was canceled at t",
+       "page": "https://archive.org/details/the_john_stewart_show_1993-1995",
+       "id": "the_john_stewart_show_1993-1995",
        "duration": null,
        "resolve": "archive"
       },
@@ -10654,17 +10676,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Moonlighting S01",
-       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
-       "url": "https://archive.org/details/moonlighting-season-1-e-01",
-       "date": null,
-       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
-       "page": "https://archive.org/details/moonlighting-season-1-e-01",
-       "id": "moonlighting-season-1-e-01",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Quatermass II Episode 2 of 6",
        "logo": "https://archive.org/services/img/Quatermass_II_Episode_2of6_1955",
        "url": "https://archive.org/details/Quatermass_II_Episode_2of6_1955",
@@ -10764,14 +10775,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Space patrol - \"The Laughing Alien\" (1953)",
-       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
-       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "name": "Moonlighting S01",
+       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
+       "url": "https://archive.org/details/moonlighting-season-1-e-01",
        "date": null,
-       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
-       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
-       "id": "SpacePatrol-theLaughingAlien1953",
-       "duration": "29:23",
+       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
+       "page": "https://archive.org/details/moonlighting-season-1-e-01",
+       "id": "moonlighting-season-1-e-01",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10783,6 +10794,17 @@
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
        "id": "The_Mickey_Rooney_Show_Misc_ep_09",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Space patrol - \"The Laughing Alien\" (1953)",
+       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
+       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "date": null,
+       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
+       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "id": "SpacePatrol-theLaughingAlien1953",
+       "duration": "29:23",
        "resolve": "archive"
       },
       {
@@ -11035,28 +11057,6 @@
        "plot": "The Adventures of Robin Hood ep 17 The Brothers",
        "page": "https://archive.org/details/Robin_Hood_17_The_Brothers",
        "id": "Robin_Hood_17_The_Brothers",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Jack Gets Robbed",
-       "logo": "https://archive.org/services/img/Jack_Benny_-_Jack_Gets_Robbed",
-       "url": "https://archive.org/details/Jack_Benny_-_Jack_Gets_Robbed",
-       "date": null,
-       "plot": "Jack Benny ep Jack Gets Robbed",
-       "page": "https://archive.org/details/Jack_Benny_-_Jack_Gets_Robbed",
-       "id": "Jack_Benny_-_Jack_Gets_Robbed",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Bob Plays Margaret's Game",
-       "logo": "https://archive.org/services/img/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "url": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "date": null,
-       "plot": "Love That Bob ep 5x13 Bob Plays Margaret's Game",
-       "page": "https://archive.org/details/Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
-       "id": "Love_That_Bob-5x13_Bob_Plays_Margarets_Game",
        "duration": null,
        "resolve": "archive"
       }
