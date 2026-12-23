@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-22 08:25",
+   "updated": "2026-12-23 08:16",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -5651,17 +5651,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Black Sunday 1960",
-       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
-       "url": "https://archive.org/details/black-sunday-1960_202405",
-       "date": "1960-01-01",
-       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
-       "page": "https://archive.org/details/black-sunday-1960_202405",
-       "id": "black-sunday-1960_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Mill Of The Stone Women 1960",
        "logo": "https://archive.org/services/img/mill-of-the-stone-women-1960_202406",
        "url": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
@@ -5669,6 +5658,17 @@
        "plot": "In 19th century Holland a young man starts to research a famous but reclusive sculptor Professor Val. But he is shocked to find out about Val's horrifying activities when women begin to disappear.",
        "page": "https://archive.org/details/mill-of-the-stone-women-1960_202406",
        "id": "mill-of-the-stone-women-1960_202406",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Black Sunday 1960",
+       "logo": "https://archive.org/services/img/black-sunday-1960_202405",
+       "url": "https://archive.org/details/black-sunday-1960_202405",
+       "date": "1960-01-01",
+       "plot": "A vengeful witch and her fiendish servant return from the grave and begin a bloody campaign to possess the body of the witch's beautiful look-alike descendant.",
+       "page": "https://archive.org/details/black-sunday-1960_202405",
+       "id": "black-sunday-1960_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -6096,17 +6096,6 @@
        "resolve": "archive"
       },
       {
-       "name": "War of the Satellites",
-       "logo": "https://archive.org/services/img/WaroftheSatellites",
-       "url": "https://archive.org/details/WaroftheSatellites",
-       "date": "1958-01-01",
-       "plot": "Title: War of the Satellites Summary: An \"unknown force\" declares war against planet Earth when the United Nations disobeys warnings to cease and desist in its attempts at assembling the first satellite in the atmosphere. Directed by: Roger Corman Actors: Dick Miller, Susan Cabot, Richard Devon Production Company: Allied Artists Pictures Release Date: 18 May 1958 (USA) Aspect Ratio: 1.37 : 1 An \"unknown force\" declares war against planet Earth when the United Nations disobeys warnings to cease and desist in its attempts at assembling the first satellite in the atmosphere.",
-       "page": "https://archive.org/details/WaroftheSatellites",
-       "id": "WaroftheSatellites",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Lake of the Dead (1958)",
        "logo": "https://archive.org/services/img/lake.-of.-the.-dead.-1958",
        "url": "https://archive.org/details/lake.-of.-the.-dead.-1958",
@@ -6125,6 +6114,17 @@
        "plot": "The Hideous Sun Demon is a 1958 American science fiction horror film. It was produced, directed, and co-written by Robert Clarke, who also stars in the lead role. The story follows Dr. Gilbert \"Gil\" McKenna, a research scientist who, after being exposed to a radioactive isotope, transforms into a lizard-like creature whenever he is exposed to sunlight. This transformation leads to horrifying consequences, including violent behavior. The film explores themes of isolation and the struggle with one's darker nature.",
        "page": "https://archive.org/details/the.-hideous.-sun.-demon.-1958",
        "id": "the.-hideous.-sun.-demon.-1958",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "War of the Satellites",
+       "logo": "https://archive.org/services/img/WaroftheSatellites",
+       "url": "https://archive.org/details/WaroftheSatellites",
+       "date": "1958-01-01",
+       "plot": "Title: War of the Satellites Summary: An \"unknown force\" declares war against planet Earth when the United Nations disobeys warnings to cease and desist in its attempts at assembling the first satellite in the atmosphere. Directed by: Roger Corman Actors: Dick Miller, Susan Cabot, Richard Devon Production Company: Allied Artists Pictures Release Date: 18 May 1958 (USA) Aspect Ratio: 1.37 : 1 An \"unknown force\" declares war against planet Earth when the United Nations disobeys warnings to cease and desist in its attempts at assembling the first satellite in the atmosphere.",
+       "page": "https://archive.org/details/WaroftheSatellites",
+       "id": "WaroftheSatellites",
        "duration": null,
        "resolve": "archive"
       },
@@ -6783,17 +6783,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Invisible Man's Revenge",
-       "logo": "https://archive.org/services/img/the-invisible-mans-revenge",
-       "url": "https://archive.org/details/the-invisible-mans-revenge",
-       "date": "1944-01-01",
-       "plot": "An eccentric scientist helps a fugitive from the law become invisible, unwittingly giving him the power to exact revenge on his former friends.",
-       "page": "https://archive.org/details/the-invisible-mans-revenge",
-       "id": "the-invisible-mans-revenge",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Uninvited (1944)",
        "logo": "https://archive.org/services/img/the.-uninvited.-1944_202512",
        "url": "https://archive.org/details/the.-uninvited.-1944_202512",
@@ -6801,6 +6790,17 @@
        "plot": "\"The Uninvited\" is a classic supernatural horror film directed by Lewis Allen . This film is notable for its chilling atmosphere and engaging storytelling, making it one of the early standout haunted house films in American cinema. The story revolves around a brother and sister, Roderick (played by Ray Milland ) and Pamela (played by Gail Russell ), who purchase a beautiful but eerie mansion on the coast of England. Soon after moving in, they encounter supernatural occurrences and a haunting spirit, which they learn is tied to the tragic history of the house, specifically involving a young wom",
        "page": "https://archive.org/details/the.-uninvited.-1944_202512",
        "id": "the.-uninvited.-1944_202512",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Invisible Man's Revenge",
+       "logo": "https://archive.org/services/img/the-invisible-mans-revenge",
+       "url": "https://archive.org/details/the-invisible-mans-revenge",
+       "date": "1944-01-01",
+       "plot": "An eccentric scientist helps a fugitive from the law become invisible, unwittingly giving him the power to exact revenge on his former friends.",
+       "page": "https://archive.org/details/the-invisible-mans-revenge",
+       "id": "the-invisible-mans-revenge",
        "duration": null,
        "resolve": "archive"
       },
@@ -7146,17 +7146,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Dr. Cyclops",
-       "logo": "https://archive.org/services/img/dr.-cyclops",
-       "url": "https://archive.org/details/dr.-cyclops",
-       "date": "1940-01-01",
-       "plot": "A mad scientist working in the South American jungle miniaturizes his colleagues when he feels his megalomania is threatened.",
-       "page": "https://archive.org/details/dr.-cyclops",
-       "id": "dr.-cyclops",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Man with Nine Lives (1940)",
        "logo": "https://archive.org/services/img/the.-man.-with.-nine.-lives.-1940",
        "url": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
@@ -7164,6 +7153,17 @@
        "plot": "The Man with Nine Lives is a 1940 American horror science fiction film directed by Nick Grinde and starring Boris Karloff. Both The Man with Nine Lives and The Man They Could Not Hang were based in part on the real-life saga of Dr. Robert Cornish, a University of California professor who, in 1934, announced that he had restored life to a dog named Lazarus, which he had put to death by clinical means. The resulting publicity led to Cornish being booted off campus. Wikipedia In the film , Dr. Tim Mason discovers Dr. Leon Kravaal, who has been frozen for ten years due to his experiments with \"fro",
        "page": "https://archive.org/details/the.-man.-with.-nine.-lives.-1940",
        "id": "the.-man.-with.-nine.-lives.-1940",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Dr. Cyclops",
+       "logo": "https://archive.org/services/img/dr.-cyclops",
+       "url": "https://archive.org/details/dr.-cyclops",
+       "date": "1940-01-01",
+       "plot": "A mad scientist working in the South American jungle miniaturizes his colleagues when he feels his megalomania is threatened.",
+       "page": "https://archive.org/details/dr.-cyclops",
+       "id": "dr.-cyclops",
        "duration": null,
        "resolve": "archive"
       },
@@ -9965,17 +9965,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Count Schlockula's Shock Show Volume 10",
-       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume10",
-       "url": "https://archive.org/details/CountSchlockulasShockShowVolume10",
-       "date": null,
-       "plot": "Greetings. The COUNT Returns....with volume 10 of Shock Show. For our 10th official volume we have a special presentation of William Cameron Menzies Epic THINGS TO COME with Raymond Massey. Please have a good time.",
-       "page": "https://archive.org/details/CountSchlockulasShockShowVolume10",
-       "id": "CountSchlockulasShockShowVolume10",
-       "duration": "1:39:23",
-       "resolve": "archive"
-      },
-      {
        "name": "BOOTLEGGER'S DRIVE-IN SATURDAY NIGHT - NIGHT TIDE & HORROR HOTEL",
        "logo": "https://archive.org/services/img/nighttidehorrorhotel_201904",
        "url": "https://archive.org/details/nighttidehorrorhotel_201904",
@@ -9984,6 +9973,17 @@
        "page": "https://archive.org/details/nighttidehorrorhotel_201904",
        "id": "nighttidehorrorhotel_201904",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Count Schlockula's Shock Show Volume 10",
+       "logo": "https://archive.org/services/img/CountSchlockulasShockShowVolume10",
+       "url": "https://archive.org/details/CountSchlockulasShockShowVolume10",
+       "date": null,
+       "plot": "Greetings. The COUNT Returns....with volume 10 of Shock Show. For our 10th official volume we have a special presentation of William Cameron Menzies Epic THINGS TO COME with Raymond Massey. Please have a good time.",
+       "page": "https://archive.org/details/CountSchlockulasShockShowVolume10",
+       "id": "CountSchlockulasShockShowVolume10",
+       "duration": "1:39:23",
        "resolve": "archive"
       },
       {
@@ -10273,17 +10273,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
-       "logo": "https://archive.org/services/img/Week99",
-       "url": "https://archive.org/details/Week99",
-       "date": null,
-       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
-       "page": "https://archive.org/details/Week99",
-       "id": "Week99",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Patrick (1978)",
        "logo": "https://archive.org/services/img/patrick-1978",
        "url": "https://archive.org/details/patrick-1978",
@@ -10291,6 +10280,17 @@
        "plot": "A man in a coma has a way of killing using telekinesis and manipulates the life of others",
        "page": "https://archive.org/details/patrick-1978",
        "id": "patrick-1978",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shocker Internet Drive In - Week 99: \"Demons & The Dead\" Double Feature",
+       "logo": "https://archive.org/services/img/Week99",
+       "url": "https://archive.org/details/Week99",
+       "date": null,
+       "plot": "Hello and welcome back to everyone's favorite possessed picture palace. With the demon days of summer in full swing, what better way to beat the evening heat than in a haunted bed with a few good scary stories. First up, after the usual coming attractions and visit with Bugs Bunny, we present 1977's \"Death Bed\", a true wonder about a possessed bed that likes to eat people. Then, following a brief intermission, we finish up with 1978's \"House of the Dead\", a rather well done low budget anthology dealing with murder, ghosts and morality as told by a mortician to an adulterer. So the moral of thi",
+       "page": "https://archive.org/details/Week99",
+       "id": "Week99",
        "duration": null,
        "resolve": "archive"
       },
@@ -10471,17 +10471,6 @@
        "resolve": "archive"
       },
       {
-       "name": "I Eat Your Skin horror movie",
-       "logo": "https://archive.org/services/img/i-eat-your-skin",
-       "url": "https://archive.org/details/i-eat-your-skin",
-       "date": null,
-       "plot": "A writer (William Joyce) meets a girl (Heather Hewitt) whose mad-doctor father turns Caribbean islanders into zombies.",
-       "page": "https://archive.org/details/i-eat-your-skin",
-       "id": "i-eat-your-skin",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "MILL OF THE STONE WOMEN",
        "logo": "https://archive.org/services/img/mill-of-the-stone-women",
        "url": "https://archive.org/details/mill-of-the-stone-women",
@@ -10489,6 +10478,17 @@
        "plot": "In 19th century Holland, a professor of fine arts and an unlicensed surgeon run a secret lab where the professor's ill daughter receives blood-transfusions from kidnapped female victims who posthumously become macabre art.",
        "page": "https://archive.org/details/mill-of-the-stone-women",
        "id": "mill-of-the-stone-women",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "I Eat Your Skin horror movie",
+       "logo": "https://archive.org/services/img/i-eat-your-skin",
+       "url": "https://archive.org/details/i-eat-your-skin",
+       "date": null,
+       "plot": "A writer (William Joyce) meets a girl (Heather Hewitt) whose mad-doctor father turns Caribbean islanders into zombies.",
+       "page": "https://archive.org/details/i-eat-your-skin",
+       "id": "i-eat-your-skin",
        "duration": null,
        "resolve": "archive"
       },

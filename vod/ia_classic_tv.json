@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-22 08:25",
+   "updated": "2026-12-23 08:16",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -324,6 +324,17 @@
        "plot": "A collection of 165 Late Night with Conan O'Brien episodes from 1999. Varying quality as they would have been originally digitized from aged VHS tapes.",
        "page": "https://archive.org/details/late-night-with-conan-o-brien-1999",
        "id": "late-night-with-conan-o-brien-1999",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Now And Again (1999-2000) -all 22 eps - H.Matarazzo",
+       "logo": "https://archive.org/services/img/now-and-again-1999-2000",
+       "url": "https://archive.org/details/now-and-again-1999-2000",
+       "date": "1999-01-01",
+       "plot": "Now And Again (1999-2000) - all 22 eps - Heather Matarazzo -- Now and Again is an American science fiction comedy-drama television series created by Glenn Gordon Caron [1] that aired from September 24, 1999 until May 5, 2000 on CBS . The story revolves around the United States government engineering the perfect human body for use in espionage , but not being able to perfect the brain . In an attempt to get the project up and running, they take the brain of overweight family man Michael Wiseman, who is killed in a train accident. Given a new life, Michael is kept in an apartment where he is tra",
+       "page": "https://archive.org/details/now-and-again-1999-2000",
+       "id": "now-and-again-1999-2000",
        "duration": null,
        "resolve": "archive"
       },
@@ -753,6 +764,17 @@
        "plot": "",
        "page": "https://archive.org/details/116thoroughlymixedupmousetheoldmanofthemountainfoodfighterdvdripxvidphz",
        "id": "116thoroughlymixedupmousetheoldmanofthemountainfoodfighterdvdripxvidphz",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Models Inc. (1994–95) soap",
+       "logo": "https://archive.org/services/img/models-inc.-intro",
+       "url": "https://archive.org/details/models-inc.-intro",
+       "date": "1994-01-01",
+       "plot": "Models Inc. (1994–95) spin-off of Melrose Place - 29 eps Models Inc. is an American prime time soap opera that aired on Fox during the 1994–95 television season. A spin-off of Melrose Place, it is the third series in the Beverly Hills, 90210 franchise. Models Inc. revolves around a Los Angeles modeling agency run by Hillary Michaels, the mother of Melrose Place's Amanda Wood… Read more See more on Wikipedia Created by Charles Pratt Jr., Frank South. Linda Gray, Cameron Daddo, Brian Gaskill, David Goldsmith, Teresa Hill, Heather Medway, Carrie-Anne Moss, Cassidy Rae, Stephanie Romanov, Kylie Tr",
+       "page": "https://archive.org/details/models-inc.-intro",
+       "id": "models-inc.-intro",
        "duration": null,
        "resolve": "archive"
       },
@@ -1451,17 +1473,6 @@
        "plot": "The definitive adaptation of all twelve Miss Marple novels, starring Joan Hickson in the title role and featuring one of the all-time TV themes, composed by Ken Howard and Alan Blaikley. The series was produced by George Gallaccio, written by T. R. Bowen, Julia Jones, Alan Parker, Ken Taylor, and Jill Hyem, and co-stars David Horovitch and Ian Brimble as officers Slack and Lake. Over the course of the series it also features John Castle, Joan Sims, Sylvia Syms, Samantha Bond, Peter Davison, Timothy West, Tom Wilkinson, Paul Eddington, Cheryl Campbell, Maurice Denham, Donald Pleasence, Sophie W",
        "page": "https://archive.org/details/miss-marple-1984-92",
        "id": "miss-marple-1984-92",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Chocky (1984 - 86) Complete Series",
-       "logo": "https://archive.org/services/img/chocky-1984-86",
-       "url": "https://archive.org/details/chocky-1984-86",
-       "date": "1984-01-01",
-       "plot": "Trilogy of British children's sci-fi serials - Chocky (1984), Chocky's Children (1985), and Chocky's Challenge (1986) - written by Anthony Read and directed by Vic Hughes, based on the 1963 novel Chocky by John Wyndham. They follow Matthew Gore (Andrew Ellams), an intelligent boy chosen by a mysterious extraterrestrial visitor, Chocky (voiced by Glynis Brooks), to be a source of knowledge about life on Earth, which puts them both in danger from powerful forces who wish to acquire such power for themselves. All three serials were produced by Thames Television for ITV.",
-       "page": "https://archive.org/details/chocky-1984-86",
-       "id": "chocky-1984-86",
        "duration": null,
        "resolve": "archive"
       },
@@ -2774,6 +2785,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Old Westerns",
+       "logo": "https://archive.org/services/img/old-westerns",
+       "url": "https://archive.org/details/old-westerns",
+       "date": "1966-01-01",
+       "plot": "Old Westerns 1. The Monroes - 26-episode Western television series which originally aired on ABC during the 1966-1967 . Starring Michael Anderson Jr. Barbara Hershey Keith Schultz Kevin Schultz Tammy Locke - my video source - YouTube · Times Past Television",
+       "page": "https://archive.org/details/old-westerns",
+       "id": "old-westerns",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Batman 1966 Television Series Theme Song",
        "logo": "https://archive.org/services/img/batmanadam66",
        "url": "https://archive.org/details/batmanadam66",
@@ -3571,17 +3593,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Quatermass and the Pit - Episode Five",
-       "logo": "https://archive.org/services/img/QuatermassAndThePit-EpisodeFive",
-       "url": "https://archive.org/details/QuatermassAndThePit-EpisodeFive",
-       "date": "1958-01-01",
-       "plot": "The fifth episode of Nigel Kneale's third Quatermass serial from 1959. Other episodes can be viewed at the following links. Episode 1 (start) Episode 2 Episode 3 Episode 4 (previous) Episode 6 (next)",
-       "page": "https://archive.org/details/QuatermassAndThePit-EpisodeFive",
-       "id": "QuatermassAndThePit-EpisodeFive",
-       "duration": "35:47",
-       "resolve": "archive"
-      },
-      {
        "name": "Mister Ed Season 2",
        "logo": "https://archive.org/services/img/mister-ed-s-02-",
        "url": "https://archive.org/details/mister-ed-s-02-",
@@ -3590,6 +3601,17 @@
        "page": "https://archive.org/details/mister-ed-s-02-",
        "id": "mister-ed-s-02-",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Quatermass and the Pit - Episode Five",
+       "logo": "https://archive.org/services/img/QuatermassAndThePit-EpisodeFive",
+       "url": "https://archive.org/details/QuatermassAndThePit-EpisodeFive",
+       "date": "1958-01-01",
+       "plot": "The fifth episode of Nigel Kneale's third Quatermass serial from 1959. Other episodes can be viewed at the following links. Episode 1 (start) Episode 2 Episode 3 Episode 4 (previous) Episode 6 (next)",
+       "page": "https://archive.org/details/QuatermassAndThePit-EpisodeFive",
+       "id": "QuatermassAndThePit-EpisodeFive",
+       "duration": "35:47",
        "resolve": "archive"
       },
       {
@@ -3953,17 +3975,6 @@
        "page": "https://archive.org/details/Jackslade",
        "id": "Jackslade",
        "duration": "26",
-       "resolve": "archive"
-      },
-      {
-       "name": "''Stage 7'' - Billy and the Bride",
-       "logo": "https://archive.org/services/img/Stage7BillyandtheBride",
-       "url": "https://archive.org/details/Stage7BillyandtheBride",
-       "date": "1955-01-01",
-       "plot": "An episode of \"Stage 7\", a dramatic anthology series of the mid-1950s. This episode originally aired 8 May 1955 and stars Angela Lansbury and Hugh O'Brian. While \"Stage 7\" usually presented straight drama, this episode is more of a comedy, verging on slapstick, and is set in the 1880s. (note: this episode appears under the \"Star Performance\" syndication title)",
-       "page": "https://archive.org/details/Stage7BillyandtheBride",
-       "id": "Stage7BillyandtheBride",
-       "duration": "25:22",
        "resolve": "archive"
       },
       {
@@ -9356,6 +9367,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Mister Ed Season 4",
+       "logo": "https://archive.org/services/img/mister-ed-s-04",
+       "url": "https://archive.org/details/mister-ed-s-04",
+       "date": null,
+       "plot": "The Complete Season 4 of Mister Ed",
+       "page": "https://archive.org/details/mister-ed-s-04",
+       "id": "mister-ed-s-04",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "A Family Affair",
        "logo": "https://archive.org/services/img/FollowThatMan-RalphBellamy-4-26-AFamilyAffair",
        "url": "https://archive.org/details/FollowThatMan-RalphBellamy-4-26-AFamilyAffair",
@@ -9452,17 +9474,6 @@
        "page": "https://archive.org/details/DangerousAssignment-TheKeyStory",
        "id": "DangerousAssignment-TheKeyStory",
        "duration": "25:54",
-       "resolve": "archive"
-      },
-      {
-       "name": "Mister Ed Season 4",
-       "logo": "https://archive.org/services/img/mister-ed-s-04",
-       "url": "https://archive.org/details/mister-ed-s-04",
-       "date": null,
-       "plot": "The Complete Season 4 of Mister Ed",
-       "page": "https://archive.org/details/mister-ed-s-04",
-       "id": "mister-ed-s-04",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10324,6 +10335,17 @@
        "resolve": "archive"
       },
       {
+       "name": "\"Martin Kane, Private Eye\" - Black Pearls",
+       "logo": "https://archive.org/services/img/martinKanePrivateEyeBlackPearls",
+       "url": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
+       "date": null,
+       "plot": "Episode \"Black Pearls\" of the \"Live\" 50's TV series \"Martin Kane, Private Eye\", which ran from 1949 to 1954. Original Air Date: 27 March 1952 and starring Lloyd Nolan. \"Martin Kane\" was also played by William Gargan 1949-51, Lee Tracy 1952-53 and Mark Stevens 1953-54.",
+       "page": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
+       "id": "martinKanePrivateEyeBlackPearls",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Dead Ringer",
        "logo": "https://archive.org/services/img/OSB-33_Dead_Ringer",
        "url": "https://archive.org/details/OSB-33_Dead_Ringer",
@@ -10343,17 +10365,6 @@
        "page": "https://archive.org/details/Captain_Video_3_Uploaded_By_Yugi_Moto",
        "id": "Captain_Video_3_Uploaded_By_Yugi_Moto",
        "duration": "28:17",
-       "resolve": "archive"
-      },
-      {
-       "name": "\"Martin Kane, Private Eye\" - Black Pearls",
-       "logo": "https://archive.org/services/img/martinKanePrivateEyeBlackPearls",
-       "url": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
-       "date": null,
-       "plot": "Episode \"Black Pearls\" of the \"Live\" 50's TV series \"Martin Kane, Private Eye\", which ran from 1949 to 1954. Original Air Date: 27 March 1952 and starring Lloyd Nolan. \"Martin Kane\" was also played by William Gargan 1949-51, Lee Tracy 1952-53 and Mark Stevens 1953-54.",
-       "page": "https://archive.org/details/martinKanePrivateEyeBlackPearls",
-       "id": "martinKanePrivateEyeBlackPearls",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10665,6 +10676,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The New Addams Family (1998-1999) complete series",
+       "logo": "https://archive.org/services/img/newaddamsfamily",
+       "url": "https://archive.org/details/newaddamsfamily",
+       "date": null,
+       "plot": ".",
+       "page": "https://archive.org/details/newaddamsfamily",
+       "id": "newaddamsfamily",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Robin_Hood_66_-_The_York_Treasure",
        "logo": "https://archive.org/services/img/Robin_Hood_66_-_The_York_Treasure",
        "url": "https://archive.org/details/Robin_Hood_66_-_The_York_Treasure",
@@ -10672,6 +10694,17 @@
        "plot": "The Adventures Of Robin Hood season 2 ep27",
        "page": "https://archive.org/details/Robin_Hood_66_-_The_York_Treasure",
        "id": "Robin_Hood_66_-_The_York_Treasure",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Moonlighting S01",
+       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
+       "url": "https://archive.org/details/moonlighting-season-1-e-01",
+       "date": null,
+       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
+       "page": "https://archive.org/details/moonlighting-season-1-e-01",
+       "id": "moonlighting-season-1-e-01",
        "duration": null,
        "resolve": "archive"
       },
@@ -10775,14 +10808,14 @@
        "resolve": "archive"
       },
       {
-       "name": "Moonlighting S01",
-       "logo": "https://archive.org/services/img/moonlighting-season-1-e-01",
-       "url": "https://archive.org/details/moonlighting-season-1-e-01",
+       "name": "Space patrol - \"The Laughing Alien\" (1953)",
+       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
+       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
        "date": null,
-       "plot": "One of my fave drama in 80's era, dont know if they will remake this",
-       "page": "https://archive.org/details/moonlighting-season-1-e-01",
-       "id": "moonlighting-season-1-e-01",
-       "duration": null,
+       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
+       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "id": "SpacePatrol-theLaughingAlien1953",
+       "duration": "29:23",
        "resolve": "archive"
       },
       {
@@ -10794,17 +10827,6 @@
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
        "id": "The_Mickey_Rooney_Show_Misc_ep_09",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Space patrol - \"The Laughing Alien\" (1953)",
-       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
-       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
-       "date": null,
-       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
-       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
-       "id": "SpacePatrol-theLaughingAlien1953",
-       "duration": "29:23",
        "resolve": "archive"
       },
       {
@@ -11036,28 +11058,6 @@
        "page": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
        "id": "FrontierDoctorTheOutlawLegion",
        "duration": "26:04",
-       "resolve": "archive"
-      },
-      {
-       "name": "Grandpa Moves West",
-       "logo": "https://archive.org/services/img/LoveThatBob-5x14-1958-12-30-GrandpaMovesWest",
-       "url": "https://archive.org/details/LoveThatBob-5x14-1958-12-30-GrandpaMovesWest",
-       "date": null,
-       "plot": "Love That Bob ep 5x14 1958-12-30 - Grandpa Moves West",
-       "page": "https://archive.org/details/LoveThatBob-5x14-1958-12-30-GrandpaMovesWest",
-       "id": "LoveThatBob-5x14-1958-12-30-GrandpaMovesWest",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Brothers",
-       "logo": "https://archive.org/services/img/Robin_Hood_17_The_Brothers",
-       "url": "https://archive.org/details/Robin_Hood_17_The_Brothers",
-       "date": null,
-       "plot": "The Adventures of Robin Hood ep 17 The Brothers",
-       "page": "https://archive.org/details/Robin_Hood_17_The_Brothers",
-       "id": "Robin_Hood_17_The_Brothers",
-       "duration": null,
        "resolve": "archive"
       }
      ]
