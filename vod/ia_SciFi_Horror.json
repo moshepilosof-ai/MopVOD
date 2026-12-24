@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-23 08:16",
+   "updated": "2026-12-24 08:29",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -3765,6 +3765,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Fifth Cord 1971",
+       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
+       "url": "https://archive.org/details/the-fifth-cord-1971",
+       "date": "1971-01-01",
+       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
+       "page": "https://archive.org/details/the-fifth-cord-1971",
+       "id": "the-fifth-cord-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Devil's Nightmare 1971",
        "logo": "https://archive.org/services/img/the-devils-nightmare-1971",
        "url": "https://archive.org/details/the-devils-nightmare-1971",
@@ -3783,17 +3794,6 @@
        "plot": "Variation on the Exorcist craze of the 70's. The owner of a castles ancestors made a deal with the devil and now every generation produces a succubus. Erika Blanc plays the latest incarnation though her victims succumb more to the seven deadly sins. Dubbed English",
        "page": "https://archive.org/details/devils-nightmare-the-1971",
        "id": "devils-nightmare-the-1971",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Fifth Cord 1971",
-       "logo": "https://archive.org/services/img/the-fifth-cord-1971",
-       "url": "https://archive.org/details/the-fifth-cord-1971",
-       "date": "1971-01-01",
-       "plot": "An alcoholic journalist finds himself as a police suspect while on the trail of a murderer who's been targeting people around him.",
-       "page": "https://archive.org/details/the-fifth-cord-1971",
-       "id": "the-fifth-cord-1971",
        "duration": null,
        "resolve": "archive"
       },
@@ -3842,17 +3842,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Touch Of Satan 1971",
-       "logo": "https://archive.org/services/img/touch-of-satan-1971_202405",
-       "url": "https://archive.org/details/touch-of-satan-1971_202405",
-       "date": "1971-01-01",
-       "plot": "A man finds himself in a strange town where mysterious murders are happening and two mysterious sisters hide a sinister secret.",
-       "page": "https://archive.org/details/touch-of-satan-1971_202405",
-       "id": "touch-of-satan-1971_202405",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Case Of The Scorpion's Tail 1971",
        "logo": "https://archive.org/services/img/the-case-of-the-scorpions-tail-1971",
        "url": "https://archive.org/details/the-case-of-the-scorpions-tail-1971",
@@ -3860,6 +3849,17 @@
        "plot": "An insurance investigator tries to determine any irregularities in the policy of a heiress' dead husband, but soon finds himself suspected of her murder.",
        "page": "https://archive.org/details/the-case-of-the-scorpions-tail-1971",
        "id": "the-case-of-the-scorpions-tail-1971",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Touch Of Satan 1971",
+       "logo": "https://archive.org/services/img/touch-of-satan-1971_202405",
+       "url": "https://archive.org/details/touch-of-satan-1971_202405",
+       "date": "1971-01-01",
+       "plot": "A man finds himself in a strange town where mysterious murders are happening and two mysterious sisters hide a sinister secret.",
+       "page": "https://archive.org/details/touch-of-satan-1971_202405",
+       "id": "touch-of-satan-1971_202405",
        "duration": null,
        "resolve": "archive"
       },
@@ -4848,6 +4848,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Gorgon 1964",
+       "logo": "https://archive.org/services/img/the-gorgon-1964",
+       "url": "https://archive.org/details/the-gorgon-1964",
+       "date": "1964-01-01",
+       "plot": "When a professor investigating the alleged suicide of his son in a small Balkan village in the 1900th century also turns up dead and mysteriously turned to stone, his remaining son comes to seek the truth. Conspiracy and cover-ups by local doctors and police are only the tip of the iceberg when legend of an ancient deadly entity also come to light.",
+       "page": "https://archive.org/details/the-gorgon-1964",
+       "id": "the-gorgon-1964",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Masque of the Red Death (1964)",
        "logo": "https://archive.org/services/img/the.-masque.of.the.-red.-death.-1964",
        "url": "https://archive.org/details/the.-masque.of.the.-red.-death.-1964",
@@ -4866,17 +4877,6 @@
        "plot": "Janet is a young student at a private school; her nights are troubled by horrible dreams in which she sees her mother, who is in fact locked in an insane asylum, haunting her. Expelled because of her persistent nightmares, Janet is sent home where the nightmares continue.",
        "page": "https://archive.org/details/nightmare_202107",
        "id": "nightmare_202107",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Gorgon 1964",
-       "logo": "https://archive.org/services/img/the-gorgon-1964",
-       "url": "https://archive.org/details/the-gorgon-1964",
-       "date": "1964-01-01",
-       "plot": "When a professor investigating the alleged suicide of his son in a small Balkan village in the 1900th century also turns up dead and mysteriously turned to stone, his remaining son comes to seek the truth. Conspiracy and cover-ups by local doctors and police are only the tip of the iceberg when legend of an ancient deadly entity also come to light.",
-       "page": "https://archive.org/details/the-gorgon-1964",
-       "id": "the-gorgon-1964",
        "duration": null,
        "resolve": "archive"
       },
@@ -5453,17 +5453,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Devils Messenger (1961)",
-       "logo": "https://archive.org/services/img/the.devils.messenger",
-       "url": "https://archive.org/details/the.devils.messenger",
-       "date": "1961-01-01",
-       "plot": "The Devil's Messenger is a 1961 anthology horror film directed by Herbert L. Strock. It combines three episodes from the 1959 Swedish television series 13 Demon Street, which was never aired in the USA. The film features new scenes with notable actor Lon Chaney Jr., who plays the role of Satan. The film features a series of stories, including: A 50,000-year-old woman found frozen in ice. A man's death foretold through dreams. Satan's plan to destroy Earth with atomic weapons.",
-       "page": "https://archive.org/details/the.devils.messenger",
-       "id": "the.devils.messenger",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Shadow Of The Cat 1961",
        "logo": "https://archive.org/services/img/the-shadow-of-the-cat-1961",
        "url": "https://archive.org/details/the-shadow-of-the-cat-1961",
@@ -5471,6 +5460,17 @@
        "plot": "A house cat sees her mistress murdered by two servants under orders from her husband, and becomes ferociously bent on revenge.",
        "page": "https://archive.org/details/the-shadow-of-the-cat-1961",
        "id": "the-shadow-of-the-cat-1961",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Devils Messenger (1961)",
+       "logo": "https://archive.org/services/img/the.devils.messenger",
+       "url": "https://archive.org/details/the.devils.messenger",
+       "date": "1961-01-01",
+       "plot": "The Devil's Messenger is a 1961 anthology horror film directed by Herbert L. Strock. It combines three episodes from the 1959 Swedish television series 13 Demon Street, which was never aired in the USA. The film features new scenes with notable actor Lon Chaney Jr., who plays the role of Satan. The film features a series of stories, including: A 50,000-year-old woman found frozen in ice. A man's death foretold through dreams. Satan's plan to destroy Earth with atomic weapons.",
+       "page": "https://archive.org/details/the.devils.messenger",
+       "id": "the.devils.messenger",
        "duration": null,
        "resolve": "archive"
       },
@@ -5931,17 +5931,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jack the Ripper",
-       "logo": "https://archive.org/services/img/jtr55009355123",
-       "url": "https://archive.org/details/jtr55009355123",
-       "date": "1959-01-01",
-       "plot": "Title: Jack the Ripper Summary: A serial killer is murdering women in the Whitechapel district of London. An American policeman is brought in to help Scotland Yard solve the case. Directed by: Robert S. Baker, Monty Berman Actors: Production Company: Mid Century Film Productions Release Date: 1960 (Austria) Aspect Ratio: 1.66 : 1 In 1888, Jack the Ripper is on his killing spree. Scotland Yard Inspector O'Neill is pleased to welcome to London his old friend Sam Lowry, a New York City detective who has come to visit him and is only too happy to help out with the case. Sam becomes attracted to An",
-       "page": "https://archive.org/details/jtr55009355123",
-       "id": "jtr55009355123",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Monster of Piedras Blancas (1959)",
        "logo": "https://archive.org/services/img/the.monster.of.piedras.blancas.1959",
        "url": "https://archive.org/details/the.monster.of.piedras.blancas.1959",
@@ -5949,6 +5938,17 @@
        "plot": "The Monster of Piedras Blancas is a 1959 American horror film directed by Irvin Berwick. The story is set in a small California town where a lighthouse keeper, Sturges, is worried about his daughter and the safety of the community. He believes a sea monster, which he has been feeding, is responsible for a series of gruesome murders. As bodies begin to wash ashore, a local scientist identifies a scale from the creature, leading to a confrontation with the monster.",
        "page": "https://archive.org/details/the.monster.of.piedras.blancas.1959",
        "id": "the.monster.of.piedras.blancas.1959",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Jack the Ripper",
+       "logo": "https://archive.org/services/img/jtr55009355123",
+       "url": "https://archive.org/details/jtr55009355123",
+       "date": "1959-01-01",
+       "plot": "Title: Jack the Ripper Summary: A serial killer is murdering women in the Whitechapel district of London. An American policeman is brought in to help Scotland Yard solve the case. Directed by: Robert S. Baker, Monty Berman Actors: Production Company: Mid Century Film Productions Release Date: 1960 (Austria) Aspect Ratio: 1.66 : 1 In 1888, Jack the Ripper is on his killing spree. Scotland Yard Inspector O'Neill is pleased to welcome to London his old friend Sam Lowry, a New York City detective who has come to visit him and is only too happy to help out with the case. Sam becomes attracted to An",
+       "page": "https://archive.org/details/jtr55009355123",
+       "id": "jtr55009355123",
        "duration": null,
        "resolve": "archive"
       },
@@ -10438,17 +10438,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Doctor Of Doom (1963)",
-       "logo": "https://archive.org/services/img/doctor-of-doom-1963-full-movie",
-       "url": "https://archive.org/details/doctor-of-doom-1963-full-movie",
-       "date": null,
-       "plot": "Through blood-spattered annals of the Dark Ages walk the undead.",
-       "page": "https://archive.org/details/doctor-of-doom-1963-full-movie",
-       "id": "doctor-of-doom-1963-full-movie",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Curse Of The Doll People",
        "logo": "https://archive.org/services/img/the-curse-of-the-doll-people",
        "url": "https://archive.org/details/the-curse-of-the-doll-people",
@@ -10456,6 +10445,17 @@
        "plot": "After witnessing a forbidden voodoo ritual, four mexican tourists are cursed by a witch doctor.",
        "page": "https://archive.org/details/the-curse-of-the-doll-people",
        "id": "the-curse-of-the-doll-people",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Doctor Of Doom (1963)",
+       "logo": "https://archive.org/services/img/doctor-of-doom-1963-full-movie",
+       "url": "https://archive.org/details/doctor-of-doom-1963-full-movie",
+       "date": null,
+       "plot": "Through blood-spattered annals of the Dark Ages walk the undead.",
+       "page": "https://archive.org/details/doctor-of-doom-1963-full-movie",
+       "id": "doctor-of-doom-1963-full-movie",
        "duration": null,
        "resolve": "archive"
       },

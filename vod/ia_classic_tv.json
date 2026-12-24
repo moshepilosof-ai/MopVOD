@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-23 08:16",
+   "updated": "2026-12-24 08:29",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -130,6 +130,17 @@
     {
      "name": "2010-2019",
      "channels": [
+      {
+       "name": "The 17th Daytime Emmy Awards (1990)",
+       "logo": "https://archive.org/services/img/the17thdaytimeemmyawards1990pt.1",
+       "url": "https://archive.org/details/the17thdaytimeemmyawards1990pt.1",
+       "date": "2019-07-13",
+       "plot": "This 17th edition of the best in daytime TV was the last time that the ceremony aired on daytime television before moving to primetime the following year and eventually being moved to the Internet in the 2000s. Hosted by Oprah Winfrey, this ceremony honors the acting and productions from soap operas, game shows, talk shows, children's programming, and more.",
+       "page": "https://archive.org/details/the17thdaytimeemmyawards1990pt.1",
+       "id": "the17thdaytimeemmyawards1990pt.1",
+       "duration": null,
+       "resolve": "archive"
+      },
       {
        "name": "The Adventures of Pete & Pete (1989) [Complete Series + Extras]",
        "logo": "https://archive.org/services/img/the_adventures_of_pete_and_pete",
@@ -559,6 +570,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Journey of Allen Strange (partial series)",
+       "logo": "https://archive.org/services/img/season-2-episode-2-the-journey-of-allen-strange-partial-series",
+       "url": "https://archive.org/details/season-2-episode-2-the-journey-of-allen-strange-partial-series",
+       "date": "1997-01-01",
+       "plot": "Disclaimer: I do not own this series. The Journey of Allen Strange belongs to Paramount Global. The Journey of Allen Strange is a forgotten live-action Nickelodeon show from the late 1990s and early 2000s. The titular character is an alien from the planet Xela who was stranded on Earth, and, disguised as a black boy (since the first humans he encountered were black basketball players), befriends Roberta \"Robbie\" Stevenson and her brother Josh. He lives in their attic, where he sleeps in a cocoon. Missing episodes: Season 2 Episode 7, Season 2 Episode 15, Season 2 Episode 17, Season 2 Episode 2",
+       "page": "https://archive.org/details/season-2-episode-2-the-journey-of-allen-strange-partial-series",
+       "id": "season-2-episode-2-the-journey-of-allen-strange-partial-series",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Two Fat Ladies - Complete Series, HEVC",
        "logo": "https://archive.org/services/img/two.-fat.-ladies.-s-01-e-04.-cakes.and.-baking.-sdtv.x-265-aac",
        "url": "https://archive.org/details/two.-fat.-ladies.-s-01-e-04.-cakes.and.-baking.-sdtv.x-265-aac",
@@ -889,6 +911,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Swans Crossing (1992) soap, Sarah Michelle Gellar",
+       "logo": "https://archive.org/services/img/swans-crossing-1992",
+       "url": "https://archive.org/details/swans-crossing-1992",
+       "date": "1992-01-01",
+       "plot": "Swans Crossing (1992) soap ft Sarah Michelle Gellar - all 65 eps! An American teen drama television series created by Mardee Kravit and Ned Kandel. With Sarah Michelle Gellar, Brittany Daniel, Eddie Robinson, Stacey Moseley. Swans Crossing was a short-lived half-hour serial following the lives, loves, and intrigues of twelve wealthy teenagers who stir up scandal and excitement in their small town. Among them are: Sydney Rutledge, the mayor's scheming daughter; Garrett Booth, a manipulative charmer and Sydney's blackmailing ex-boyfriend; Mila Rosnovsky, a former television star; and Neil Atwate",
+       "page": "https://archive.org/details/swans-crossing-1992",
+       "id": "swans-crossing-1992",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "ALL MY CHILDREN 1992 #01 Jan thru May (16.8 GB)",
        "logo": "https://archive.org/services/img/AllMyChildren199201JanThruMay16.8Gb",
        "url": "https://archive.org/details/AllMyChildren199201JanThruMay16.8Gb",
@@ -929,17 +962,6 @@
        "plot": "BBC series based on the books by Mary Norton, written by Richard Carpenter and directed by John Henderson, about tiny people called \"Borrowers\" who live in the houses of regular-sized people. Stars Ian Holm as Pod Clock, Penelope Wilton as Homily Clock, and Rebecca Callard as Arrietty Clock. The second series is known in promotional materials as the Return of the Borrowers . The series has been AI upscaled to HD and originally uploaded to YouTube by Owen Davies: https://www.youtube.com/playlist?list=PLMD9ghErEvtzdkQ2_GYHl8bIwdR2kYwC9",
        "page": "https://archive.org/details/the-borrowers-1992-93",
        "id": "the-borrowers-1992-93",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Playboy Inside Out 1",
-       "logo": "https://archive.org/services/img/playboy-inside-out-1",
-       "url": "https://archive.org/details/playboy-inside-out-1",
-       "date": "1992-01-01",
-       "plot": "Episode 1 of Playboy’s more dramatic softcore vignette series, starring Barbara Alyn Woods, Cee Verrell, Marta Kober, Sherrie Rose, Chana Jael Chiesa, Kimberly Ryusaki, Neith Hunter, Serina Robinson, and Marie Chambers. Brush Strokes, story 1, is about a painter who chooses to paint a nude Terry (Barbara Alyn Woods). In Shrink Rap, Beth Hogan tells her Psychiatrist about a rape fantasy she has. In Doubletalk, Marta Kober and her co-star go on a date and go back to his place where they speak their thoughts. In Leda, an outer space prison ship features Sherri Rose cheating on her computer lover.",
-       "page": "https://archive.org/details/playboy-inside-out-1",
-       "id": "playboy-inside-out-1",
        "duration": null,
        "resolve": "archive"
       },
@@ -1554,6 +1576,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Dukes of Hazzard S03 E22 The Hack Of Hazzard",
+       "logo": "https://archive.org/services/img/the.-dukes.-of.-hazzard-s-03-e-22-the-hack-of-hazzard",
+       "url": "https://archive.org/details/the.-dukes.-of.-hazzard-s-03-e-22-the-hack-of-hazzard",
+       "date": "1982-05-22",
+       "plot": "To help out family friend Emma Tisdale when she goes on vacation, Bo and Luke take over daily operations of her taxicab service. The Duke boys' first clients are a pair of men who, on their way to an appointment with Boss, hide a stolen gold certificate in the seat of one of the taxicabs.",
+       "page": "https://archive.org/details/the.-dukes.-of.-hazzard-s-03-e-22-the-hack-of-hazzard",
+       "id": "the.-dukes.-of.-hazzard-s-03-e-22-the-hack-of-hazzard",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "St. Elsewhere (1982–88) medical drama -185 eps",
        "logo": "https://archive.org/services/img/st.-elsewhere",
        "url": "https://archive.org/details/st.-elsewhere",
@@ -1594,17 +1627,6 @@
        "plot": "The Complete Series 5 of Hart to Hart",
        "page": "https://archive.org/details/hart-to-hart-s05",
        "id": "hart-to-hart-s05",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Super Heroi Americano",
-       "logo": "https://archive.org/services/img/super-heroi-americano_202007",
-       "url": "https://archive.org/details/super-heroi-americano_202007",
-       "date": "1981-03-18",
-       "plot": "Super-Herói Americano é uma série norte-americana da rede ABC, que foi ao ar de 1981 a 1983. No Brasil, foi exibida em meados dos anos 80 no SBT. Apresentava as aventuras de Ralph Hinkley, um professor que havia sido presenteado por extraterrestres com um uniforme com poderes especiais.",
-       "page": "https://archive.org/details/super-heroi-americano_202007",
-       "id": "super-heroi-americano_202007",
        "duration": null,
        "resolve": "archive"
       },
@@ -1808,6 +1830,28 @@
        "plot": "Benson is an American sitcom television series that originally aired on ABC from September 13, 1979, to April 19, 1986. The show stars Robert Guillaume in the title role of Benson DuBois, the head of the household for Governor Eugene X. Gatling, played by James Noble. The show focused on the conflicts and relationships within the Governor's household, with Benson generally providing the sarcastic voice of reason. Inga Swenson, Missy Gold, Didi Conn, Ethan Phillips, and René Auberjonois all played long-term supporting roles. The series was a spin-off of Soap in which the character Benson first ",
        "page": "https://archive.org/details/benson-complete-tv-series-ctv",
        "id": "benson-complete-tv-series-ctv",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Dukes Of Hazzard S01 E04 Repo Men",
+       "logo": "https://archive.org/services/img/the-dukes-of-hazzard-s-01-e-04-repo-men",
+       "url": "https://archive.org/details/the-dukes-of-hazzard-s-01-e-04-repo-men",
+       "date": "1979-03-24",
+       "plot": "Bo and Luke are hired by a corrupt used car dealer to repossess a Rolls Royce so that he can sell the car to Boss (who plans to give the car to his wife, Lulu, as a present). The job is easier said than done, since the luxury car is owned by a gang of counterfeiters.",
+       "page": "https://archive.org/details/the-dukes-of-hazzard-s-01-e-04-repo-men",
+       "id": "the-dukes-of-hazzard-s-01-e-04-repo-men",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Dukes Of Hazzard S01 E02 Daisy's Song",
+       "logo": "https://archive.org/services/img/the-dukes-of-hazzard-s-01-e-02-daisys-song",
+       "url": "https://archive.org/details/the-dukes-of-hazzard-s-01-e-02-daisys-song",
+       "date": "1979-03-10",
+       "plot": "Daisy learns that Jessi Colter has recorded a song she wrote. One problem: Where's the royalties she's due? That's what Bo and Luke try to find out as they infiltrate Hazzard County Commissioner \"Boss\" J.D. Hogg's record piracy operation.",
+       "page": "https://archive.org/details/the-dukes-of-hazzard-s-01-e-02-daisys-song",
+       "id": "the-dukes-of-hazzard-s-01-e-02-daisys-song",
        "duration": null,
        "resolve": "archive"
       },
@@ -2406,17 +2450,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Jeannie Ep 1 Surf's Up (1973)",
-       "logo": "https://archive.org/services/img/jeannie-cartoon-series-e-01",
-       "url": "https://archive.org/details/jeannie-cartoon-series-e-01",
-       "date": "1973-01-01",
-       "plot": "Jeannie Ep 1 Surf's Up (1973)",
-       "page": "https://archive.org/details/jeannie-cartoon-series-e-01",
-       "id": "jeannie-cartoon-series-e-01",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Banacek - Complete Series 1972",
        "logo": "https://archive.org/services/img/banacek-complete-series-1972",
        "url": "https://archive.org/details/banacek-complete-series-1972",
@@ -2531,6 +2564,17 @@
     {
      "name": "שנות ה-60",
      "channels": [
+      {
+       "name": "Randall & Hopkirk ( Deceased) - Complete Series 1969",
+       "logo": "https://archive.org/services/img/randall-hopkirk-deceased-complete-series-1969",
+       "url": "https://archive.org/details/randall-hopkirk-deceased-complete-series-1969",
+       "date": "1969-09-19",
+       "plot": "Randall and Hopkirk (Deceased) is a British private detective television series , starring Mike Pratt and Kenneth Cope respectively as the private detectives Jeff Randall and Marty Hopkirk. The series was created by Dennis Spooner and produced by Monty Berman , and was first broadcast in 1969 and 1970. In the United States, it was given the title My Partner the Ghost . ITC Entertainment produced a single series of 26 episodes in 1968 and 1969, which was aired from September 1969 to March 1970. The pilot episode was first broadcast in the United Kingdom on 19 September 1969 by ATV in the Midlan",
+       "page": "https://archive.org/details/randall-hopkirk-deceased-complete-series-1969",
+       "id": "randall-hopkirk-deceased-complete-series-1969",
+       "duration": null,
+       "resolve": "archive"
+      },
       {
        "name": "UFO. (Complete Series)",
        "logo": "https://archive.org/services/img/UFO.complete",
@@ -3964,17 +4008,6 @@
        "page": "https://archive.org/details/Stage7-TheTimeOfTheDay",
        "id": "Stage7-TheTimeOfTheDay",
        "duration": "25:34",
-       "resolve": "archive"
-      },
-      {
-       "name": "Stories of the Century - Jack Slade",
-       "logo": "https://archive.org/services/img/Jackslade",
-       "url": "https://archive.org/details/Jackslade",
-       "date": "1955-01-01",
-       "plot": "Railroad investigator Matt Clark and his sidekick Margaret Jones must hunt down a shipment of railroad gold that was stolen by Pony Express employee Jack Slade . www.westernmania.com",
-       "page": "https://archive.org/details/Jackslade",
-       "id": "Jackslade",
-       "duration": "26",
        "resolve": "archive"
       },
       {
@@ -5451,6 +5484,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Tate (TV Series 1960)",
+       "logo": "https://archive.org/services/img/tateseason1",
+       "url": "https://archive.org/details/tateseason1",
+       "date": null,
+       "plot": "Tate TV series that only ran for one short season of 13 episodes that fell into the public domain.",
+       "page": "https://archive.org/details/tateseason1",
+       "id": "tateseason1",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Bonanza - The Stranger",
        "logo": "https://archive.org/services/img/Bonanza-TheStranger",
        "url": "https://archive.org/details/Bonanza-TheStranger",
@@ -5491,17 +5535,6 @@
        "plot": "Beverly Hillbillies Ep01 The Clampetts Strike Oil",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep01_The_Clampetts_Strike_Oil",
        "id": "Beverly_Hillbillies_Ep01_The_Clampetts_Strike_Oil",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Tate (TV Series 1960)",
-       "logo": "https://archive.org/services/img/tateseason1",
-       "url": "https://archive.org/details/tateseason1",
-       "date": null,
-       "plot": "Tate TV series that only ran for one short season of 13 episodes that fell into the public domain.",
-       "page": "https://archive.org/details/tateseason1",
-       "id": "tateseason1",
        "duration": null,
        "resolve": "archive"
       },
@@ -6584,17 +6617,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Robin_Hood_44_-_The_Goldmaker",
-       "logo": "https://archive.org/services/img/Robin_Hood_44_-_The_Goldmaker",
-       "url": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
-       "date": null,
-       "plot": "The Adventures Of Robin Hood season 2 ep05",
-       "page": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
-       "id": "Robin_Hood_44_-_The_Goldmaker",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "'Tales of Tomorrow' - The little black bag (1952)",
        "logo": "https://archive.org/services/img/talesOfTomorrow-TheLittleBlackBag1952",
        "url": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
@@ -6602,6 +6624,17 @@
        "plot": "Episode \"The little black bag\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 30 May 1952 (Season 1, Episode 35). Cast: Vicki Cumming, Joan Blondell Directed by: Charles S. Dubin Complete with original commercials.",
        "page": "https://archive.org/details/talesOfTomorrow-TheLittleBlackBag1952",
        "id": "talesOfTomorrow-TheLittleBlackBag1952",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Robin_Hood_44_-_The_Goldmaker",
+       "logo": "https://archive.org/services/img/Robin_Hood_44_-_The_Goldmaker",
+       "url": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
+       "date": null,
+       "plot": "The Adventures Of Robin Hood season 2 ep05",
+       "page": "https://archive.org/details/Robin_Hood_44_-_The_Goldmaker",
+       "id": "Robin_Hood_44_-_The_Goldmaker",
        "duration": null,
        "resolve": "archive"
       },
@@ -6628,17 +6661,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Robin_Hood_59_-_Ambush",
-       "logo": "https://archive.org/services/img/Robin_Hood_59_-_Ambush",
-       "url": "https://archive.org/details/Robin_Hood_59_-_Ambush",
-       "date": null,
-       "plot": "The Adventures of Robin Hood Season 2 ep20",
-       "page": "https://archive.org/details/Robin_Hood_59_-_Ambush",
-       "id": "Robin_Hood_59_-_Ambush",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "S02E01.Doctor",
        "logo": "https://archive.org/services/img/s01e01.Doctor",
        "url": "https://archive.org/details/s01e01.Doctor",
@@ -6646,6 +6668,17 @@
        "plot": "classic TV",
        "page": "https://archive.org/details/s01e01.Doctor",
        "id": "s01e01.Doctor",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Robin_Hood_59_-_Ambush",
+       "logo": "https://archive.org/services/img/Robin_Hood_59_-_Ambush",
+       "url": "https://archive.org/details/Robin_Hood_59_-_Ambush",
+       "date": null,
+       "plot": "The Adventures of Robin Hood Season 2 ep20",
+       "page": "https://archive.org/details/Robin_Hood_59_-_Ambush",
+       "id": "Robin_Hood_59_-_Ambush",
        "duration": null,
        "resolve": "archive"
       },
@@ -7464,6 +7497,17 @@
        "resolve": "archive"
       },
       {
+       "name": "'Tales of Tomorrow' - Blunder (1951)",
+       "logo": "https://archive.org/services/img/talesOfTomorrow-Blunder1951",
+       "url": "https://archive.org/details/talesOfTomorrow-Blunder1951",
+       "date": null,
+       "plot": "Episode \"Blunder\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 10 August 1951 (Season 1, Episode 2). Cast: Robert Allen, Ann Loring Directed by: Leonard Valenta Complete with original commercials.",
+       "page": "https://archive.org/details/talesOfTomorrow-Blunder1951",
+       "id": "talesOfTomorrow-Blunder1951",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Batman the 1943 serials",
        "logo": "https://archive.org/services/img/Batman1943Chapter01TheElectricalBrain",
        "url": "https://archive.org/details/Batman1943Chapter01TheElectricalBrain",
@@ -7504,17 +7548,6 @@
        "plot": "Car Commericals 1958-1960",
        "page": "https://archive.org/details/Car_Commericals_1956-1960page2",
        "id": "Car_Commericals_1956-1960page2",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "'Tales of Tomorrow' - Blunder (1951)",
-       "logo": "https://archive.org/services/img/talesOfTomorrow-Blunder1951",
-       "url": "https://archive.org/details/talesOfTomorrow-Blunder1951",
-       "date": null,
-       "plot": "Episode \"Blunder\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 10 August 1951 (Season 1, Episode 2). Cast: Robert Allen, Ann Loring Directed by: Leonard Valenta Complete with original commercials.",
-       "page": "https://archive.org/details/talesOfTomorrow-Blunder1951",
-       "id": "talesOfTomorrow-Blunder1951",
        "duration": null,
        "resolve": "archive"
       },
@@ -7592,6 +7625,17 @@
        "plot": "Death Valley Days featured stories of the old American West, primarily the Death Valley, California area. It began as a radio drama, which ran from 1930 until 1945. When it came to television, on March 1st, 1952, it became the longest running, most successful syndicated Western series ever, running to 558 episodes before ending on August 1st, 1975. The stories used in the series were based on actual events. It's sponsor was the familiar 20 mule team by the Pacific Coast Borax Company. It featured several hosts of the show throughout the years, starting with Stanley Andrews, Ronald Reagan, Robe",
        "page": "https://archive.org/details/Death_Valley_Days_-_Sego_Lillies",
        "id": "Death_Valley_Days_-_Sego_Lillies",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Evil Touch - TV Show - 1973",
+       "logo": "https://archive.org/services/img/the-evil-touch-tv-show-1973",
+       "url": "https://archive.org/details/the-evil-touch-tv-show-1973",
+       "date": null,
+       "plot": "The Evil Touch - TV Show - 1973 Not complete The Evil Touch - S01E01 - The Lake (Starring Robert Lansin) (1973-09-16) Higher Quality.mp4 The Evil Touch - S01E01 - The Lake (Starring Robert Lansin) (1973-09-16).avi The Evil Touch - S01E02 - Heart to Heart (1973.09.23).avi The Evil Touch - S01E04 - The Obituary (1973.10.07).avi The Evil Touch - S01E05 - Happy New Year Aunt Carrie (1973.10.14).avi The Evil Touch - S01E06 - A Game of Hearts (1973.10.21).avi The Evil Touch - S01E08 - The Upper Hand (1973.11.04).avi The Evil Touch - S01E09 - Murder is for the Birds (1973.11.11).avi The Evil Touch - ",
+       "page": "https://archive.org/details/the-evil-touch-tv-show-1973",
+       "id": "the-evil-touch-tv-show-1973",
        "duration": null,
        "resolve": "archive"
       },
@@ -7684,6 +7728,17 @@
        "resolve": "archive"
       },
       {
+       "name": "To The Manor Born - Season 1 of 3 - TV Series - 1979 - XviD AVI",
+       "logo": "https://archive.org/services/img/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
+       "url": "https://archive.org/details/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
+       "date": null,
+       "plot": "To The Manor Born - Season 1 of 3 - TV Series - 1979 - XviD AVI Video Size: 768x576 To the Manor Born is a BBC television sitcom that first aired on BBC1 from 1979 to 1981. A special edition appeared in 2007. Starring Penelope Keith and Peter Bowles , the first 20 episodes and the 2007 special were written by Peter Spence , the creator, while the final episode in 1981 was written by Christopher Bond, the script associate. The title is a play on the phrase \"to the manner born,\" from Shakespeare 's Hamlet (\"Though I am a native here and to the manner born, it is a custom more honoured in the bre",
+       "page": "https://archive.org/details/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
+       "id": "to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Sherlock Holmes 1954-55",
        "logo": "https://archive.org/services/img/SherlockHolmes1954-55",
        "url": "https://archive.org/details/SherlockHolmes1954-55",
@@ -7703,17 +7758,6 @@
        "page": "https://archive.org/details/DragnetTheBigChildren",
        "id": "DragnetTheBigChildren",
        "duration": "26:11",
-       "resolve": "archive"
-      },
-      {
-       "name": "To The Manor Born - Season 1 of 3 - TV Series - 1979 - XviD AVI",
-       "logo": "https://archive.org/services/img/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
-       "url": "https://archive.org/details/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
-       "date": null,
-       "plot": "To The Manor Born - Season 1 of 3 - TV Series - 1979 - XviD AVI Video Size: 768x576 To the Manor Born is a BBC television sitcom that first aired on BBC1 from 1979 to 1981. A special edition appeared in 2007. Starring Penelope Keith and Peter Bowles , the first 20 episodes and the 2007 special were written by Peter Spence , the creator, while the final episode in 1981 was written by Christopher Bond, the script associate. The title is a play on the phrase \"to the manner born,\" from Shakespeare 's Hamlet (\"Though I am a native here and to the manner born, it is a custom more honoured in the bre",
-       "page": "https://archive.org/details/to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
-       "id": "to-the-manor-born-season-1-of-3-tv-series-1979-xvid-avi",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -8267,17 +8311,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Evil Touch - TV Show - 1973",
-       "logo": "https://archive.org/services/img/the-evil-touch-tv-show-1973",
-       "url": "https://archive.org/details/the-evil-touch-tv-show-1973",
-       "date": null,
-       "plot": "The Evil Touch - TV Show - 1973 Not complete The Evil Touch - S01E01 - The Lake (Starring Robert Lansin) (1973-09-16) Higher Quality.mp4 The Evil Touch - S01E01 - The Lake (Starring Robert Lansin) (1973-09-16).avi The Evil Touch - S01E02 - Heart to Heart (1973.09.23).avi The Evil Touch - S01E04 - The Obituary (1973.10.07).avi The Evil Touch - S01E05 - Happy New Year Aunt Carrie (1973.10.14).avi The Evil Touch - S01E06 - A Game of Hearts (1973.10.21).avi The Evil Touch - S01E08 - The Upper Hand (1973.11.04).avi The Evil Touch - S01E09 - Murder is for the Birds (1973.11.11).avi The Evil Touch - ",
-       "page": "https://archive.org/details/the-evil-touch-tv-show-1973",
-       "id": "the-evil-touch-tv-show-1973",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Duke Steals A Wife",
        "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep22_Duke_Steals_A_Wife",
        "url": "https://archive.org/details/Beverly_Hillbillies_Ep22_Duke_Steals_A_Wife",
@@ -8641,17 +8674,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Garden Party",
-       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep47_The_Garden_Party",
-       "url": "https://archive.org/details/Beverly_Hillbillies_Ep47_The_Garden_Party",
-       "date": null,
-       "plot": "Beverly Hillbillies Ep 47 The Garden Party",
-       "page": "https://archive.org/details/Beverly_Hillbillies_Ep47_The_Garden_Party",
-       "id": "Beverly_Hillbillies_Ep47_The_Garden_Party",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "\"What's My Line\"",
        "logo": "https://archive.org/services/img/whatsMyLine",
        "url": "https://archive.org/details/whatsMyLine",
@@ -8659,6 +8681,17 @@
        "plot": "Early episode of the popular 50's Game Show \"What's My Line\" with original commercials for 'Stopette'. Mystery Guest: Bette Davis. Aired: October 5, 1952.",
        "page": "https://archive.org/details/whatsMyLine",
        "id": "whatsMyLine",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Garden Party",
+       "logo": "https://archive.org/services/img/Beverly_Hillbillies_Ep47_The_Garden_Party",
+       "url": "https://archive.org/details/Beverly_Hillbillies_Ep47_The_Garden_Party",
+       "date": null,
+       "plot": "Beverly Hillbillies Ep 47 The Garden Party",
+       "page": "https://archive.org/details/Beverly_Hillbillies_Ep47_The_Garden_Party",
+       "id": "Beverly_Hillbillies_Ep47_The_Garden_Party",
        "duration": null,
        "resolve": "archive"
       },
@@ -8905,17 +8938,6 @@
        "resolve": "archive"
       },
       {
-       "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
-       "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
-       "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
-       "date": null,
-       "plot": "Episode “The Double Switch\" of “The Gene Autry Show\", which aired on CBS on Aug. 27, 1950. With original \"Wrigley's\" commercials.",
-       "page": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
-       "id": "GeneAutryDoubleSwitch08271950",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "\"The old american barn dance\" (1953)",
        "logo": "https://archive.org/services/img/theOldAmericanBarnDance1953",
        "url": "https://archive.org/details/theOldAmericanBarnDance1953",
@@ -8923,6 +8945,17 @@
        "plot": "Re-upload of two episodes of the Country and Western series \"The old american barn dance\", which aired on DuMont from July to September 1953: 1. Host Bill Bailey sings the western swing number \"No Supper Tonight\". Performers on the first show include Kenny Roberts (\"Cry Baby Blues\"), Kay Brewer (\"Boogie Woogie Yodel\"), the house band The Saddle Pals (\"Stomp\"), Nancy Lee (\"I''m Dyin' For Someone To Love Me\"), Homer & Jethro (\"A Screwball's Love Song\"), The Candy Mountain Girls (\"Night Train To Memphis\") and Doc Hopkins (\"Honey In The Rock\"). 2. Host Bill Bailey. Performers on the second show in",
        "page": "https://archive.org/details/theOldAmericanBarnDance1953",
        "id": "theOldAmericanBarnDance1953",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "\"The Gene Autry Show\" - 27/August/1950 - Ep. \"The Double Switch\"",
+       "logo": "https://archive.org/services/img/GeneAutryDoubleSwitch08271950",
+       "url": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
+       "date": null,
+       "plot": "Episode “The Double Switch\" of “The Gene Autry Show\", which aired on CBS on Aug. 27, 1950. With original \"Wrigley's\" commercials.",
+       "page": "https://archive.org/details/GeneAutryDoubleSwitch08271950",
+       "id": "GeneAutryDoubleSwitch08271950",
        "duration": null,
        "resolve": "archive"
       },
@@ -8949,6 +8982,17 @@
        "resolve": "archive"
       },
       {
+       "name": "To The Manor Born - Season 2 of 3 - TV Series - 1979 - XviD AVI",
+       "logo": "https://archive.org/services/img/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
+       "url": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
+       "date": null,
+       "plot": "To The Manor Born - Season 2 of 3 - TV Series - 1979 - XviD AVI Video Size: 768x576 To the Manor Born is a BBC television sitcom that first aired on BBC1 from 1979 to 1981. A special edition appeared in 2007. Starring Penelope Keith and Peter Bowles, the first 20 episodes and the 2007 special were written by Peter Spence, the creator, while the final episode in 1981 was written by Christopher Bond, the script associate. The title is a play on the phrase \"to the manner born,\" from Shakespeare's Hamlet (\"Though I am a native here and to the manner born, it is a custom more honoured in the breach",
+       "page": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
+       "id": "to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "''Frontier Doctor'' - Queen Of The Cimarron",
        "logo": "https://archive.org/services/img/FrontierDoctorQueenOfTheCimarron",
        "url": "https://archive.org/details/FrontierDoctorQueenOfTheCimarron",
@@ -8968,17 +9012,6 @@
        "page": "https://archive.org/details/TheAdventuresOfOzzieHarriet_264",
        "id": "TheAdventuresOfOzzieHarriet_264",
        "duration": "24:56",
-       "resolve": "archive"
-      },
-      {
-       "name": "To The Manor Born - Season 2 of 3 - TV Series - 1979 - XviD AVI",
-       "logo": "https://archive.org/services/img/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
-       "url": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
-       "date": null,
-       "plot": "To The Manor Born - Season 2 of 3 - TV Series - 1979 - XviD AVI Video Size: 768x576 To the Manor Born is a BBC television sitcom that first aired on BBC1 from 1979 to 1981. A special edition appeared in 2007. Starring Penelope Keith and Peter Bowles, the first 20 episodes and the 2007 special were written by Peter Spence, the creator, while the final episode in 1981 was written by Christopher Bond, the script associate. The title is a play on the phrase \"to the manner born,\" from Shakespeare's Hamlet (\"Though I am a native here and to the manner born, it is a custom more honoured in the breach",
-       "page": "https://archive.org/details/to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
-       "id": "to-the-manor-born-season-2-of-3-tv-series-1979-xvid-avi",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9037,17 +9070,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Bob Goes To The Moon",
-       "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
-       "url": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
-       "date": null,
-       "plot": "Love That Bob Season 4 Episode 27 Bob Goes To The Moon",
-       "page": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
-       "id": "Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "'Tales of Tomorrow' - What you need (1952)",
        "logo": "https://archive.org/services/img/talesOfTomorrow-WhatYouNeed1952",
        "url": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
@@ -9055,6 +9077,17 @@
        "plot": "Episode \"What you need\" of the \"Live\" 50's TV series 'Tales of Tomorrow'. This episode originally aired 8 February 1952 (Season 1, Episode 19). Cast: Billy Redfield, Edgar Stehli Directed by: Charles S. Dubin A 1959 'Twilight Zone' episode was also based on this short story by Lewis Padgett. Complete with original commercials.",
        "page": "https://archive.org/details/talesOfTomorrow-WhatYouNeed1952",
        "id": "talesOfTomorrow-WhatYouNeed1952",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Bob Goes To The Moon",
+       "logo": "https://archive.org/services/img/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
+       "url": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
+       "date": null,
+       "plot": "Love That Bob Season 4 Episode 27 Bob Goes To The Moon",
+       "page": "https://archive.org/details/Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
+       "id": "Love_That_Bob_Ep4x27_Bob_Goes_To_The_Moon",
        "duration": null,
        "resolve": "archive"
       },
@@ -9114,6 +9147,17 @@
        "resolve": "archive"
       },
       {
+       "name": "I LOVE LUCY DISK 1",
+       "logo": "https://archive.org/services/img/vts-01-1_20220124_0030",
+       "url": "https://archive.org/details/vts-01-1_20220124_0030",
+       "date": null,
+       "plot": "HERE IS DISK 1 OF I LOVE LUCY",
+       "page": "https://archive.org/details/vts-01-1_20220124_0030",
+       "id": "vts-01-1_20220124_0030",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Outer Limits – Complete Season 2 (17 Episodes) (restored, colorized) (1964, TV Series)",
        "logo": "https://archive.org/services/img/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
        "url": "https://archive.org/details/the-outer-limits-s-2e-3-1964-colorized-576p-sd",
@@ -9143,17 +9187,6 @@
        "plot": "Beverly Hillbillies Ep 28 Jed Pays His Income Tax",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep28_Jed_Pays_His_Income_Tax",
        "id": "Beverly_Hillbillies_Ep28_Jed_Pays_His_Income_Tax",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "I LOVE LUCY DISK 1",
-       "logo": "https://archive.org/services/img/vts-01-1_20220124_0030",
-       "url": "https://archive.org/details/vts-01-1_20220124_0030",
-       "date": null,
-       "plot": "HERE IS DISK 1 OF I LOVE LUCY",
-       "page": "https://archive.org/details/vts-01-1_20220124_0030",
-       "id": "vts-01-1_20220124_0030",
        "duration": null,
        "resolve": "archive"
       },
@@ -9209,6 +9242,17 @@
        "plot": "Beverly Hillbillies Ep 53 The Girl From Home",
        "page": "https://archive.org/details/Beverly_Hillbillies_Ep53_The_Girl_From_Home",
        "id": "Beverly_Hillbillies_Ep53_The_Girl_From_Home",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Shadow Raiders Complete Series (1998)",
+       "logo": "https://archive.org/services/img/shadow-raiders-complete-series-1998",
+       "url": "https://archive.org/details/shadow-raiders-complete-series-1998",
+       "date": null,
+       "plot": "Shadow Raiders is a Canadian animated television series produced by Mainframe Entertainment and syndicated by The Summit Media Group, that aired from September 16, 1998, to June 23, 1999. The show was loosely based on the Trendmasters toy line, War Planets. The original character designs were created by ReBoot designer, Brendan McCarthy. The series focused on the four warring planets of a solar system called the Cluster as they were forced to set aside their differences and form a coalition against the menace of the Beast Planet.",
+       "page": "https://archive.org/details/shadow-raiders-complete-series-1998",
+       "id": "shadow-raiders-complete-series-1998",
        "duration": null,
        "resolve": "archive"
       },
@@ -9297,17 +9341,6 @@
        "plot": "The Cisco Kid ep Ghost Story",
        "page": "https://archive.org/details/Cisco_Kid_-_Ghost_Story",
        "id": "Cisco_Kid_-_Ghost_Story",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Shadow Raiders Complete Series (1998)",
-       "logo": "https://archive.org/services/img/shadow-raiders-complete-series-1998",
-       "url": "https://archive.org/details/shadow-raiders-complete-series-1998",
-       "date": null,
-       "plot": "Shadow Raiders is a Canadian animated television series produced by Mainframe Entertainment and syndicated by The Summit Media Group, that aired from September 16, 1998, to June 23, 1999. The show was loosely based on the Trendmasters toy line, War Planets. The original character designs were created by ReBoot designer, Brendan McCarthy. The series focused on the four warring planets of a solar system called the Cluster as they were forced to set aside their differences and form a coalition against the menace of the Beast Planet.",
-       "page": "https://archive.org/details/shadow-raiders-complete-series-1998",
-       "id": "shadow-raiders-complete-series-1998",
        "duration": null,
        "resolve": "archive"
       },
@@ -9576,6 +9609,17 @@
        "resolve": "archive"
       },
       {
+       "name": "ROBIN'S NEST (1977-81)",
+       "logo": "https://archive.org/services/img/robins-nest-1977-81",
+       "url": "https://archive.org/details/robins-nest-1977-81",
+       "date": null,
+       "plot": "Now a qualified chef, Robin from \"Man About the House\" (1973) sets up home with his girlfriend, and a business with his girlfriend's father.",
+       "page": "https://archive.org/details/robins-nest-1977-81",
+       "id": "robins-nest-1977-81",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Pilot Episode",
        "logo": "https://archive.org/services/img/FMAM_TV_PILOT",
        "url": "https://archive.org/details/FMAM_TV_PILOT",
@@ -9595,17 +9639,6 @@
        "page": "https://archive.org/details/TheAlienSmugglerStory",
        "id": "TheAlienSmugglerStory",
        "duration": "24:25",
-       "resolve": "archive"
-      },
-      {
-       "name": "ROBIN'S NEST (1977-81)",
-       "logo": "https://archive.org/services/img/robins-nest-1977-81",
-       "url": "https://archive.org/details/robins-nest-1977-81",
-       "date": null,
-       "plot": "Now a qualified chef, Robin from \"Man About the House\" (1973) sets up home with his girlfriend, and a business with his girlfriend's father.",
-       "page": "https://archive.org/details/robins-nest-1977-81",
-       "id": "robins-nest-1977-81",
-       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9862,6 +9895,17 @@
        "resolve": "archive"
       },
       {
+       "name": "The Adventures Of Ozzie And Harriet Season Two",
+       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-two",
+       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
+       "date": null,
+       "plot": "The Adventures Of Ozzie And Harriet Season Two",
+       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
+       "id": "the-adventures-of-ozzie-and-harriet-season-two",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Striptease: An Intimate Act (1996)",
        "logo": "https://archive.org/services/img/StripteaseAnIntimateAct1996",
        "url": "https://archive.org/details/StripteaseAnIntimateAct1996",
@@ -9884,17 +9928,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Adventures Of Ozzie And Harriet Season Two",
-       "logo": "https://archive.org/services/img/the-adventures-of-ozzie-and-harriet-season-two",
-       "url": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
-       "date": null,
-       "plot": "The Adventures Of Ozzie And Harriet Season Two",
-       "page": "https://archive.org/details/the-adventures-of-ozzie-and-harriet-season-two",
-       "id": "the-adventures-of-ozzie-and-harriet-season-two",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Dog Story",
        "logo": "https://archive.org/services/img/Cisco_Kid_-_Dog_Story",
        "url": "https://archive.org/details/Cisco_Kid_-_Dog_Story",
@@ -9914,6 +9947,17 @@
        "page": "https://archive.org/details/Dragnet-TheBigDeal1956",
        "id": "Dragnet-TheBigDeal1956",
        "duration": "26:17",
+       "resolve": "archive"
+      },
+      {
+       "name": "\"School House\" (1949)",
+       "logo": "https://archive.org/services/img/schoolHouse1949",
+       "url": "https://archive.org/details/schoolHouse1949",
+       "date": null,
+       "plot": "Episode of \"School House\", a short-lived series on the DuMont Television Network which aired in early 1949. Among the 'pupils' in Kenny Delmar's class are Arnold Stang and Wally Cox. Title credits of this print are missing.",
+       "page": "https://archive.org/details/schoolHouse1949",
+       "id": "schoolHouse1949",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -9957,17 +10001,6 @@
        "plot": "Love That Bob Ep 5x02 Bob and the Dumb Blonde",
        "page": "https://archive.org/details/Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
        "id": "Love_That_Bob-5x02-Bob_and_the_Dumb_Blonde",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "\"School House\" (1949)",
-       "logo": "https://archive.org/services/img/schoolHouse1949",
-       "url": "https://archive.org/details/schoolHouse1949",
-       "date": null,
-       "plot": "Episode of \"School House\", a short-lived series on the DuMont Television Network which aired in early 1949. Among the 'pupils' in Kenny Delmar's class are Arnold Stang and Wally Cox. Title credits of this print are missing.",
-       "page": "https://archive.org/details/schoolHouse1949",
-       "id": "schoolHouse1949",
        "duration": null,
        "resolve": "archive"
       },
@@ -10049,17 +10082,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Carrier Pigeon",
-       "logo": "https://archive.org/services/img/Cisco_Kid_-_Carrier_Pigeon",
-       "url": "https://archive.org/details/Cisco_Kid_-_Carrier_Pigeon",
-       "date": null,
-       "plot": "The Cisco Kid ep Carrier Pigeon",
-       "page": "https://archive.org/details/Cisco_Kid_-_Carrier_Pigeon",
-       "id": "Cisco_Kid_-_Carrier_Pigeon",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "The Dick Van Dyke Show - Season 5 of 5 - MKV",
        "logo": "https://archive.org/services/img/the-dick-van-dyke-show-season-5-of-5-mkv",
        "url": "https://archive.org/details/the-dick-van-dyke-show-season-5-of-5-mkv",
@@ -10067,6 +10089,17 @@
        "plot": "The Dick Van Dyke Show - Season 5 of 5 - MKV Blu-Ray Source Video Size: 720x480 The Dick Van Dyke Show is an American television sitcom that initially aired on CBS from October 3, 1961, to June 1, 1966, with a total of 158 half-hour episodes spanning five seasons. It was produced by Calvada Productions in association with the CBS Television Network and Desilu Studios. The show was created by Carl Reiner and starred Dick Van Dyke, Rose Marie, Morey Amsterdam, Larry Mathews, and Mary Tyler Moore. It centered on the work and home life of television comedy writer Rob Petrie (Van Dyke). The show wa",
        "page": "https://archive.org/details/the-dick-van-dyke-show-season-5-of-5-mkv",
        "id": "the-dick-van-dyke-show-season-5-of-5-mkv",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Carrier Pigeon",
+       "logo": "https://archive.org/services/img/Cisco_Kid_-_Carrier_Pigeon",
+       "url": "https://archive.org/details/Cisco_Kid_-_Carrier_Pigeon",
+       "date": null,
+       "plot": "The Cisco Kid ep Carrier Pigeon",
+       "page": "https://archive.org/details/Cisco_Kid_-_Carrier_Pigeon",
+       "id": "Cisco_Kid_-_Carrier_Pigeon",
        "duration": null,
        "resolve": "archive"
       },
@@ -10115,6 +10148,17 @@
        "resolve": "archive"
       },
       {
+       "name": "SPECIAL BRANCH (1969-73) (Full Series)",
+       "logo": "https://archive.org/services/img/special-branch-1969-73",
+       "url": "https://archive.org/details/special-branch-1969-73",
+       "date": null,
+       "plot": "Groundbreaking British police drama series following the exploits of the Special Branch of the Metropolitan Police: an elite group of officers tasked with protecting London from spies, terrorists, and subversives.",
+       "page": "https://archive.org/details/special-branch-1969-73",
+       "id": "special-branch-1969-73",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "Man With a Camera - Black Light",
        "logo": "https://archive.org/services/img/ManWithACamera-BlackLight",
        "url": "https://archive.org/details/ManWithACamera-BlackLight",
@@ -10123,6 +10167,17 @@
        "page": "https://archive.org/details/ManWithACamera-BlackLight",
        "id": "ManWithACamera-BlackLight",
        "duration": "26:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "Veronica's Closet (1997-2000) complete series",
+       "logo": "https://archive.org/services/img/veronicascloset",
+       "url": "https://archive.org/details/veronicascloset",
+       "date": null,
+       "plot": "Veronica's Closet (1997-2000) complete series",
+       "page": "https://archive.org/details/veronicascloset",
+       "id": "veronicascloset",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10177,28 +10232,6 @@
        "plot": "The Adventures Of Robin Hood ep 22 Richard The Lion-Heart",
        "page": "https://archive.org/details/Robin_Hood_22_Richard_The_Lion-Heart",
        "id": "Robin_Hood_22_Richard_The_Lion-Heart",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Veronica's Closet (1997-2000) complete series",
-       "logo": "https://archive.org/services/img/veronicascloset",
-       "url": "https://archive.org/details/veronicascloset",
-       "date": null,
-       "plot": "Veronica's Closet (1997-2000) complete series",
-       "page": "https://archive.org/details/veronicascloset",
-       "id": "veronicascloset",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "SPECIAL BRANCH (1969-73) (Full Series)",
-       "logo": "https://archive.org/services/img/special-branch-1969-73",
-       "url": "https://archive.org/details/special-branch-1969-73",
-       "date": null,
-       "plot": "Groundbreaking British police drama series following the exploits of the Special Branch of the Metropolitan Police: an elite group of officers tasked with protecting London from spies, terrorists, and subversives.",
-       "page": "https://archive.org/details/special-branch-1969-73",
-       "id": "special-branch-1969-73",
        "duration": null,
        "resolve": "archive"
       },
@@ -10365,6 +10398,17 @@
        "page": "https://archive.org/details/Captain_Video_3_Uploaded_By_Yugi_Moto",
        "id": "Captain_Video_3_Uploaded_By_Yugi_Moto",
        "duration": "28:17",
+       "resolve": "archive"
+      },
+      {
+       "name": "'Tales of Tomorrow' Miraculous serum (1952)",
+       "logo": "https://archive.org/services/img/talesOfTomorrowMiraculousSerum1952",
+       "url": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
+       "date": null,
+       "plot": "Episode 'The miraculous serum' of series \"Tales of tomorrow\", originally aired June 20, 1952 (Season 1, Episode 38). Featuring: Richard Derr, Louis Hector, Peggy Allison and Lola Albright. Directed by: Don Medford. Original commercials by \"Kreisler\".",
+       "page": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
+       "id": "talesOfTomorrowMiraculousSerum1952",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10610,17 +10654,6 @@
        "resolve": "archive"
       },
       {
-       "name": "'Tales of Tomorrow' Miraculous serum (1952)",
-       "logo": "https://archive.org/services/img/talesOfTomorrowMiraculousSerum1952",
-       "url": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
-       "date": null,
-       "plot": "Episode 'The miraculous serum' of series \"Tales of tomorrow\", originally aired June 20, 1952 (Season 1, Episode 38). Featuring: Richard Derr, Louis Hector, Peggy Allison and Lola Albright. Directed by: Don Medford. Original commercials by \"Kreisler\".",
-       "page": "https://archive.org/details/talesOfTomorrowMiraculousSerum1952",
-       "id": "talesOfTomorrowMiraculousSerum1952",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "I'm A Fool (GE Theater)",
        "logo": "https://archive.org/services/img/ImAFoolgeTheater",
        "url": "https://archive.org/details/ImAFoolgeTheater",
@@ -10673,6 +10706,17 @@
        "page": "https://archive.org/details/StudioOne-TwelveAngryMen",
        "id": "StudioOne-TwelveAngryMen",
        "duration": "50:41",
+       "resolve": "archive"
+      },
+      {
+       "name": "'Rocky Jones, Space Ranger' - Beyond the curtain of space (1954)",
+       "logo": "https://archive.org/services/img/rockyJonesSpaceRangerBeyondTheCurtainOfSpace1954",
+       "url": "https://archive.org/details/rockyJonesSpaceRangerBeyondTheCurtainOfSpace1954",
+       "date": null,
+       "plot": "'Rocky Jones, Space Ranger' - Beyond the curtain of space (1954) Chapter I, II & III aired weekly beginning April 10th, 1954. Reedited into feature length TV film \"Beyond the moon\". Half hour episodes were usually grouped into stories that consisted of three 'chapters' that were broadcast on successive weeks. A few of the stories were complete in one episode. Thirty six of these were grouped into 12 three-episode stories, and three were complete in one episode. Many of the three-episode stories were edited into feature length films for television. (Wikipedia)",
+       "page": "https://archive.org/details/rockyJonesSpaceRangerBeyondTheCurtainOfSpace1954",
+       "id": "rockyJonesSpaceRangerBeyondTheCurtainOfSpace1954",
+       "duration": null,
        "resolve": "archive"
       },
       {
@@ -10738,6 +10782,17 @@
        "plot": "Love That Bob Ep 5x09 Bob becomes A Stage Uncle",
        "page": "https://archive.org/details/Love_That_Bob-5x09_Bob_becomes_A_Stage_Uncle",
        "id": "Love_That_Bob-5x09_Bob_becomes_A_Stage_Uncle",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "s01-19-20-20-freedownloadvideo.net",
+       "logo": "https://archive.org/services/img/s01-19-20-20-freedownloadvideo.net_20230314",
+       "url": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
+       "date": null,
+       "plot": "Gunsmoke Season 1 All Episodes",
+       "page": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
+       "id": "s01-19-20-20-freedownloadvideo.net_20230314",
        "duration": null,
        "resolve": "archive"
       },
@@ -10852,17 +10907,6 @@
        "resolve": "archive"
       },
       {
-       "name": "s01-19-20-20-freedownloadvideo.net",
-       "logo": "https://archive.org/services/img/s01-19-20-20-freedownloadvideo.net_20230314",
-       "url": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
-       "date": null,
-       "plot": "Gunsmoke Season 1 All Episodes",
-       "page": "https://archive.org/details/s01-19-20-20-freedownloadvideo.net_20230314",
-       "id": "s01-19-20-20-freedownloadvideo.net_20230314",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Mare Nostrum",
        "logo": "https://archive.org/services/img/VAS_08_Mare_Nostrum",
        "url": "https://archive.org/details/VAS_08_Mare_Nostrum",
@@ -10962,6 +11006,17 @@
        "resolve": "archive"
       },
       {
+       "name": "TIMESLIP (1970-71) (Full Series)",
+       "logo": "https://archive.org/services/img/timeslip-1970-71",
+       "url": "https://archive.org/details/timeslip-1970-71",
+       "date": null,
+       "plot": "Simon and Liz were teenage friends who fell into a time hole and found themselves trapped in various periods of the 20th century, where they encounter all sorts of adventures. Many of them involve the nefarious Commander Traynor, who is also traveling in time.",
+       "page": "https://archive.org/details/timeslip-1970-71",
+       "id": "timeslip-1970-71",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "The Honest Man",
        "logo": "https://archive.org/services/img/GE_Theater_The_Honest_Man",
        "url": "https://archive.org/details/GE_Theater_The_Honest_Man",
@@ -11003,61 +11058,6 @@
        "page": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
        "id": "Love_That_Bob-5x11_Collins_The_Crooner",
        "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "The Captain's Guests",
-       "logo": "https://archive.org/services/img/OSB-19_The_Captains_Guests",
-       "url": "https://archive.org/details/OSB-19_The_Captains_Guests",
-       "date": null,
-       "plot": "One Step Beyond: The Captain's Guests Season 1 Episode 19 First Aired 5/26/1959",
-       "page": "https://archive.org/details/OSB-19_The_Captains_Guests",
-       "id": "OSB-19_The_Captains_Guests",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "'You Bet Your Life' (1955) - Secret Word: Face",
-       "logo": "https://archive.org/services/img/youBetYourLife1955-SecretWordFace",
-       "url": "https://archive.org/details/youBetYourLife1955-SecretWordFace",
-       "date": null,
-       "plot": "\"You Bet Your Life\" episode from Feb. 24, 1955, secret word \"Face\". Starring Groucho Marx. With original commercials.",
-       "page": "https://archive.org/details/youBetYourLife1955-SecretWordFace",
-       "id": "youBetYourLife1955-SecretWordFace",
-       "duration": "29:21",
-       "resolve": "archive"
-      },
-      {
-       "name": "The Mickey Rooney Show Misc 16",
-       "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_16",
-       "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_16",
-       "date": null,
-       "plot": "The Mickey Rooney Show aka \"Hey Mulligan\" Misc 16 I have no titles or broadcast dates for this series. If you have any Info on this show please use the reviews to add the info here.",
-       "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_16",
-       "id": "The_Mickey_Rooney_Show_Misc_ep_16",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Sherlock Holmes - The Case of the Winthrop Legend",
-       "logo": "https://archive.org/services/img/SherlockHolmes-TheCaseOfTheWinthropLegend",
-       "url": "https://archive.org/details/SherlockHolmes-TheCaseOfTheWinthropLegend",
-       "date": null,
-       "plot": "Sherlock Holmes - Season 1, Episode 7",
-       "page": "https://archive.org/details/SherlockHolmes-TheCaseOfTheWinthropLegend",
-       "id": "SherlockHolmes-TheCaseOfTheWinthropLegend",
-       "duration": "26:56",
-       "resolve": "archive"
-      },
-      {
-       "name": "''Frontier Doctor'' - The Outlaw Legion",
-       "logo": "https://archive.org/services/img/FrontierDoctorTheOutlawLegion",
-       "url": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
-       "date": null,
-       "plot": "1950s Western TV series starring Rex Allen as Dr. Bill Baxter. In this episode, the doctor is asked to treat Butch Cassidy (played by Joe Sawyer).",
-       "page": "https://archive.org/details/FrontierDoctorTheOutlawLegion",
-       "id": "FrontierDoctorTheOutlawLegion",
-       "duration": "26:04",
        "resolve": "archive"
       }
      ]
