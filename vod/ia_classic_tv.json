@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-24 08:29",
+   "updated": "2026-12-25 08:33",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -3476,17 +3476,6 @@
        "id": "Bonanza_Denver-McKee_3d",
        "duration": "49:41",
        "resolve": "archive"
-      },
-      {
-       "name": "The Slowest Gun in the West",
-       "logo": "https://archive.org/services/img/slowestguninthewest1960",
-       "url": "https://archive.org/details/slowestguninthewest1960",
-       "date": "1960-01-01",
-       "plot": "A 1960 television film starring Phil Silvers and guest starring Jack Benny. It is a spoof of TV westerns. Notice the interestingly used laugh-track. Note: This is a television special, not a pilot.",
-       "page": "https://archive.org/details/slowestguninthewest1960",
-       "id": "slowestguninthewest1960",
-       "duration": "53:08",
-       "resolve": "archive"
       }
      ]
     },
@@ -4228,6 +4217,17 @@
        "page": "https://archive.org/details/Yugi-Moto_likes-to_Fart",
        "id": "Yugi-Moto_likes-to_Fart",
        "duration": "Approx 30 Minutes",
+       "resolve": "archive"
+      },
+      {
+       "name": "1954 Episode of the TV series \"Super Circus\"",
+       "logo": "https://archive.org/services/img/1954circus",
+       "url": "https://archive.org/details/1954circus",
+       "date": "1954-01-01",
+       "plot": "\"Super Circus\" was a popular 50's kids show featuring typical acts that perform at a circus. It featured 3 clowns who added comic relief to the show. This episode contains a Trapeze act, A trainer with a Leopard, and some elephants doing tricks. Also, This episode contains the original commercials.",
+       "page": "https://archive.org/details/1954circus",
+       "id": "1954circus",
+       "duration": "Approx 30 minutes",
        "resolve": "archive"
       },
       {
@@ -9323,6 +9323,17 @@
        "resolve": "archive"
       },
       {
+       "name": "'You Bet Your Life' (1955) - Secret Word: Book",
+       "logo": "https://archive.org/services/img/youBetYourLife1955-SecretWordBook",
+       "url": "https://archive.org/details/youBetYourLife1955-SecretWordBook",
+       "date": null,
+       "plot": "\"You Bet Your Life\" episode from Nov. 17, 1955, secret word \"Book\". Starring Groucho Marx. One of the contestants is Emmett Ashford, who went on to become the first African American umpire in Major League Baseball. With original commercials.",
+       "page": "https://archive.org/details/youBetYourLife1955-SecretWordBook",
+       "id": "youBetYourLife1955-SecretWordBook",
+       "duration": "29:31",
+       "resolve": "archive"
+      },
+      {
        "name": "Shick (1994-99)",
        "logo": "https://archive.org/services/img/shick-1",
        "url": "https://archive.org/details/shick-1",
@@ -9573,6 +9584,17 @@
        "page": "https://archive.org/details/DragnetTheBigFraud",
        "id": "DragnetTheBigFraud",
        "duration": "26:00",
+       "resolve": "archive"
+      },
+      {
+       "name": "'You Bet Your Life' (1955) - Secret Word: Face",
+       "logo": "https://archive.org/services/img/youBetYourLife1955-SecretWordFace",
+       "url": "https://archive.org/details/youBetYourLife1955-SecretWordFace",
+       "date": null,
+       "plot": "\"You Bet Your Life\" episode from Feb. 24, 1955, secret word \"Face\". Starring Groucho Marx. With original commercials.",
+       "page": "https://archive.org/details/youBetYourLife1955-SecretWordFace",
+       "id": "youBetYourLife1955-SecretWordFace",
+       "duration": "29:21",
        "resolve": "archive"
       },
       {
@@ -10544,6 +10566,17 @@
        "resolve": "archive"
       },
       {
+       "name": "'You Bet Your Life' (1956) - Secret Word: Door",
+       "logo": "https://archive.org/services/img/youBetYourLife1956-SecretWordDoor",
+       "url": "https://archive.org/details/youBetYourLife1956-SecretWordDoor",
+       "date": null,
+       "plot": "\"You Bet Your Life\" episode from February 9, 1956, secret word \"Door\". Starring Groucho Marx. The first contestant to play 'You bet your life' is a Mrs. Helen Schwartz, the mother of movie actor Tony Curtis.",
+       "page": "https://archive.org/details/youBetYourLife1956-SecretWordDoor",
+       "id": "youBetYourLife1956-SecretWordDoor",
+       "duration": "25:59",
+       "resolve": "archive"
+      },
+      {
        "name": "Lock Up: The Case of Joe Slade",
        "logo": "https://archive.org/services/img/LockUpTheCaseOfJoeSlade",
        "url": "https://archive.org/details/LockUpTheCaseOfJoeSlade",
@@ -11024,39 +11057,6 @@
        "plot": "General Electric Theater ep The Honest Man",
        "page": "https://archive.org/details/GE_Theater_The_Honest_Man",
        "id": "GE_Theater_The_Honest_Man",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Invisible Man - Crisis in the Desert 1958",
-       "logo": "https://archive.org/services/img/InvisibleMan-CrisisInTheDesert1958",
-       "url": "https://archive.org/details/InvisibleMan-CrisisInTheDesert1958",
-       "date": null,
-       "plot": "Episode Two of the 1958 British television series \"H.G. Wells' The Invisible Man\". Not really anything to do with the Novel, the series is a fantasy-espionage series - like Danger Man or the Avengers with the added invisibility gimick.",
-       "page": "https://archive.org/details/InvisibleMan-CrisisInTheDesert1958",
-       "id": "InvisibleMan-CrisisInTheDesert1958",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Car Commericals 1956-1957",
-       "logo": "https://archive.org/services/img/Car_Commericals_1956-1960",
-       "url": "https://archive.org/details/Car_Commericals_1956-1960",
-       "date": null,
-       "plot": "Car Commericals 1956-1957",
-       "page": "https://archive.org/details/Car_Commericals_1956-1960",
-       "id": "Car_Commericals_1956-1960",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
-       "name": "Collins The Crooner",
-       "logo": "https://archive.org/services/img/Love_That_Bob-5x11_Collins_The_Crooner",
-       "url": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
-       "date": null,
-       "plot": "Love That Bob Ep 5x11 Collins The Crooner",
-       "page": "https://archive.org/details/Love_That_Bob-5x11_Collins_The_Crooner",
-       "id": "Love_That_Bob-5x11_Collins_The_Crooner",
        "duration": null,
        "resolve": "archive"
       }

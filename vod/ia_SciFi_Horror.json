@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/SciFi_Horror",
    "program_url": "https://archive.org/details/SciFi_Horror",
-   "updated": "2026-12-24 08:29",
+   "updated": "2026-12-25 08:33",
    "sub_categories": [
     {
      "name": "2010-2019",
@@ -5530,6 +5530,17 @@
        "resolve": "archive"
       },
       {
+       "name": "Last Woman On Earth",
+       "logo": "https://archive.org/services/img/last_woman_on_earth1960",
+       "url": "https://archive.org/details/last_woman_on_earth1960",
+       "date": "1960-01-01",
+       "plot": "You can find more information regarding this film on its IMDb page .",
+       "page": "https://archive.org/details/last_woman_on_earth1960",
+       "id": "last_woman_on_earth1960",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "City of the Dead/Horror Hotel",
        "logo": "https://archive.org/services/img/Horror_Hotel",
        "url": "https://archive.org/details/Horror_Hotel",
@@ -8293,6 +8304,17 @@
        "resolve": "archive"
       },
       {
+       "name": "SPIDER BABY 1964",
+       "logo": "https://archive.org/services/img/SPIDERBABY1964_0",
+       "url": "https://archive.org/details/SPIDERBABY1964_0",
+       "date": null,
+       "plot": "CLASSIC HORROR FILM WITH LON CHANEY",
+       "page": "https://archive.org/details/SPIDERBABY1964_0",
+       "id": "SPIDERBABY1964_0",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
        "name": "A Bucket of Blood",
        "logo": "https://archive.org/services/img/ABucketofBlood",
        "url": "https://archive.org/details/ABucketofBlood",
@@ -9261,17 +9283,6 @@
        "resolve": "archive"
       },
       {
-       "name": "The Brain That Wouldn't Die - extended version (1962)",
-       "logo": "https://archive.org/services/img/TheBrainThatWouldntDie-ExtendedVersion1962",
-       "url": "https://archive.org/details/TheBrainThatWouldntDie-ExtendedVersion1962",
-       "date": null,
-       "plot": "I'm calling this the \"extended version\" because whether it's \"uncut\" or not is anybody's guess. The \"neck rip\" scene is intact. However, please note the picture quality is a bit washed out in some places but still watchable in my opinion.",
-       "page": "https://archive.org/details/TheBrainThatWouldntDie-ExtendedVersion1962",
-       "id": "TheBrainThatWouldntDie-ExtendedVersion1962",
-       "duration": "1:22:17",
-       "resolve": "archive"
-      },
-      {
        "name": "Primitif ( 1980) Indonesian Dub",
        "logo": "https://archive.org/services/img/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
        "url": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
@@ -9280,6 +9291,17 @@
        "page": "https://archive.org/details/y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
        "id": "y-2-mate.is-primitive-a.-k.-a-savage-terror-1980-indonesian-dub-1-rrx-9aa-3wmo-720p-1637822852457",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "The Brain That Wouldn't Die - extended version (1962)",
+       "logo": "https://archive.org/services/img/TheBrainThatWouldntDie-ExtendedVersion1962",
+       "url": "https://archive.org/details/TheBrainThatWouldntDie-ExtendedVersion1962",
+       "date": null,
+       "plot": "I'm calling this the \"extended version\" because whether it's \"uncut\" or not is anybody's guess. The \"neck rip\" scene is intact. However, please note the picture quality is a bit washed out in some places but still watchable in my opinion.",
+       "page": "https://archive.org/details/TheBrainThatWouldntDie-ExtendedVersion1962",
+       "id": "TheBrainThatWouldntDie-ExtendedVersion1962",
+       "duration": "1:22:17",
        "resolve": "archive"
       },
       {
@@ -10196,17 +10218,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Night Of The Devils 1972",
-       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
-       "url": "https://archive.org/details/night-of-the-devils-1972",
-       "date": null,
-       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
-       "page": "https://archive.org/details/night-of-the-devils-1972",
-       "id": "night-of-the-devils-1972",
-       "duration": null,
-       "resolve": "archive"
-      },
-      {
        "name": "Zombie ' 90 Extreme Pestilence (1991)",
        "logo": "https://archive.org/services/img/zombie-90-extreme-pestilence-1991",
        "url": "https://archive.org/details/zombie-90-extreme-pestilence-1991",
@@ -10214,6 +10225,17 @@
        "plot": "Zombie '90: Extreme Pestilence (1991)",
        "page": "https://archive.org/details/zombie-90-extreme-pestilence-1991",
        "id": "zombie-90-extreme-pestilence-1991",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Night Of The Devils 1972",
+       "logo": "https://archive.org/services/img/night-of-the-devils-1972",
+       "url": "https://archive.org/details/night-of-the-devils-1972",
+       "date": null,
+       "plot": "A mentally ill man has flashbacks to when he encountered a strange family living remotely in the countryside in total terror of an evil presence that slowly invaded their homes and lives.",
+       "page": "https://archive.org/details/night-of-the-devils-1972",
+       "id": "night-of-the-devils-1972",
        "duration": null,
        "resolve": "archive"
       },
