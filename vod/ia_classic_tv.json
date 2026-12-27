@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-25 08:33",
+   "updated": "2026-12-27 08:12",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -10896,17 +10896,6 @@
        "resolve": "archive"
       },
       {
-       "name": "Space patrol - \"The Laughing Alien\" (1953)",
-       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
-       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
-       "date": null,
-       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
-       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
-       "id": "SpacePatrol-theLaughingAlien1953",
-       "duration": "29:23",
-       "resolve": "archive"
-      },
-      {
        "name": "The Mickey Rooney Show Misc 09",
        "logo": "https://archive.org/services/img/The_Mickey_Rooney_Show_Misc_ep_09",
        "url": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
@@ -10915,6 +10904,17 @@
        "page": "https://archive.org/details/The_Mickey_Rooney_Show_Misc_ep_09",
        "id": "The_Mickey_Rooney_Show_Misc_ep_09",
        "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Space patrol - \"The Laughing Alien\" (1953)",
+       "logo": "https://archive.org/services/img/SpacePatrol-theLaughingAlien1953",
+       "url": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "date": null,
+       "plot": "Another episode of the Science-fiction series \"Space patrol\", aired live on March 28, 1953. Ed Kemmer is \"Commander Buzz Corry\" and Lyn Osborn is \"Cadet Happy\". Includes original commercials for \"Wheat Chex\" and \"Rice Chex\".",
+       "page": "https://archive.org/details/SpacePatrol-theLaughingAlien1953",
+       "id": "SpacePatrol-theLaughingAlien1953",
+       "duration": "29:23",
        "resolve": "archive"
       },
       {
