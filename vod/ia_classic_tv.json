@@ -10,7 +10,7 @@
    "resolve": "archive",
    "logo": "https://archive.org/services/img/classic_tv",
    "program_url": "https://archive.org/details/classic_tv",
-   "updated": "2026-12-28 09:14",
+   "updated": "2026-12-29 09:11",
    "sub_categories": [
     {
      "name": "2020-2029",
@@ -2564,17 +2564,6 @@
     {
      "name": "שנות ה-60",
      "channels": [
-      {
-       "name": "Randall & Hopkirk ( Deceased) - Complete Series 1969",
-       "logo": "https://archive.org/services/img/randall-hopkirk-deceased-complete-series-1969",
-       "url": "https://archive.org/details/randall-hopkirk-deceased-complete-series-1969",
-       "date": "1969-09-19",
-       "plot": "Randall and Hopkirk (Deceased) is a British private detective television series , starring Mike Pratt and Kenneth Cope respectively as the private detectives Jeff Randall and Marty Hopkirk. The series was created by Dennis Spooner and produced by Monty Berman , and was first broadcast in 1969 and 1970. In the United States, it was given the title My Partner the Ghost . ITC Entertainment produced a single series of 26 episodes in 1968 and 1969, which was aired from September 1969 to March 1970. The pilot episode was first broadcast in the United Kingdom on 19 September 1969 by ATV in the Midlan",
-       "page": "https://archive.org/details/randall-hopkirk-deceased-complete-series-1969",
-       "id": "randall-hopkirk-deceased-complete-series-1969",
-       "duration": null,
-       "resolve": "archive"
-      },
       {
        "name": "UFO. (Complete Series)",
        "logo": "https://archive.org/services/img/UFO.complete",
@@ -11057,6 +11046,17 @@
        "plot": "General Electric Theater ep The Honest Man",
        "page": "https://archive.org/details/GE_Theater_The_Honest_Man",
        "id": "GE_Theater_The_Honest_Man",
+       "duration": null,
+       "resolve": "archive"
+      },
+      {
+       "name": "Invisible Man - Crisis in the Desert 1958",
+       "logo": "https://archive.org/services/img/InvisibleMan-CrisisInTheDesert1958",
+       "url": "https://archive.org/details/InvisibleMan-CrisisInTheDesert1958",
+       "date": null,
+       "plot": "Episode Two of the 1958 British television series \"H.G. Wells' The Invisible Man\". Not really anything to do with the Novel, the series is a fantasy-espionage series - like Danger Man or the Avengers with the added invisibility gimick.",
+       "page": "https://archive.org/details/InvisibleMan-CrisisInTheDesert1958",
+       "id": "InvisibleMan-CrisisInTheDesert1958",
        "duration": null,
        "resolve": "archive"
       }
